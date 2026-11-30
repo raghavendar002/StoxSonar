@@ -1,16 +1,16 @@
 {
- "as_of": "2026-11-27",
+ "as_of": "2026-11-30",
  "engine_version": "0.2.0",
  "site_url": "https://raghavendar002.github.io/StoxSonar/",
- "regime": "Weak",
- "buys_allowed": false,
- "benchmark_above_rising_sma200": false,
- "stocks": 1313,
+ "regime": "Healthy",
+ "buys_allowed": true,
+ "benchmark_above_rising_sma200": true,
+ "stocks": 1318,
  "breadth": {
-  "Basing": 17.0,
-  "Advancing": 48.4,
-  "Topping": 10.7,
-  "Declining": 23.9
+  "Basing": 17.1,
+  "Advancing": 48.2,
+  "Topping": 10.5,
+  "Declining": 24.2
  },
  "breakouts": [],
  "breakdowns": [],
@@ -22,7 +22,7 @@
    "trigger_date": "2026-11-19",
    "stage": 3,
    "stage_now": 4,
-   "stage_age": 2,
+   "stage_age": 3,
    "template": 1,
    "rs_rank": 5,
    "base_len": 17,
@@ -31,8 +31,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 10.9,
-   "sessions": 5,
-   "move_pct": 2.9,
+   "sessions": 6,
+   "move_pct": 1.2,
    "source": "live",
    "plan": null
   },
@@ -43,7 +43,7 @@
    "trigger_date": "2026-11-18",
    "stage": 3,
    "stage_now": 3,
-   "stage_age": 29,
+   "stage_age": 30,
    "template": 2,
    "rs_rank": 26,
    "base_len": 17,
@@ -52,8 +52,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 8.5,
-   "sessions": 6,
-   "move_pct": 1.7,
+   "sessions": 7,
+   "move_pct": 3.9,
    "source": "live",
    "plan": null
   },
@@ -64,7 +64,7 @@
    "trigger_date": "2026-11-16",
    "stage": 4,
    "stage_now": 4,
-   "stage_age": 297,
+   "stage_age": 298,
    "template": 0,
    "rs_rank": 3,
    "base_len": 15,
@@ -73,8 +73,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 10.3,
-   "sessions": 8,
-   "move_pct": -0.3,
+   "sessions": 9,
+   "move_pct": -1.5,
    "source": "live",
    "plan": null
   }
@@ -107,10 +107,10 @@
   },
   {
    "grade": "C",
-   "signals": 28,
-   "closed": 21,
-   "confirmed_pct": 57.1,
-   "failed_pct": 9.5,
+   "signals": 32,
+   "closed": 24,
+   "confirmed_pct": 58.3,
+   "failed_pct": 8.3,
    "measured_21": 1,
    "avg_excess_21_pct": -4.4,
    "median_excess_21_pct": -4.4,
@@ -159,7 +159,7 @@
  "track_record_live_shadow": [
   {
    "grade": "A",
-   "signals": 0,
+   "signals": 1,
    "closed": 0,
    "confirmed_pct": NaN,
    "failed_pct": NaN,
@@ -171,7 +171,7 @@
   },
   {
    "grade": "B",
-   "signals": 5,
+   "signals": 6,
    "closed": 4,
    "confirmed_pct": 100.0,
    "failed_pct": 0.0,
@@ -183,10 +183,10 @@
   },
   {
    "grade": "C",
-   "signals": 30,
-   "closed": 24,
-   "confirmed_pct": 50.0,
-   "failed_pct": 8.3,
+   "signals": 32,
+   "closed": 27,
+   "confirmed_pct": 51.9,
+   "failed_pct": 7.4,
    "measured_21": 1,
    "avg_excess_21_pct": -4.4,
    "median_excess_21_pct": -4.4,
@@ -194,7 +194,7 @@
    "avg_r_21": 0.56
   }
  ],
- "live_signals": 59,
+ "live_signals": 63,
  "books": [
   {
    "book": "debated",
@@ -223,9 +223,9 @@
   {
    "book": "twin",
    "direction": "up",
-   "picks": 35,
+   "picks": 39,
    "closed": 4,
-   "open": 30,
+   "open": 31,
    "skipped": 0,
    "avg_r": -0.7,
    "median_r": -1.07,
