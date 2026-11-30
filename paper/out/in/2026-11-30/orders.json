@@ -1,0 +1,85 @@
+{
+ "decided": "2026-11-30T04:04:56+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "GODFRYPHLP",
+   "side": "long",
+   "trigger": 1915.66,
+   "stop": 1831.6,
+   "target": 2083.77,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "ENRIN",
+   "side": "long",
+   "trigger": 3355.88,
+   "stop": 3208.7,
+   "target": 3650.23,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "PETRONET",
+   "side": "long",
+   "trigger": 329.1,
+   "stop": 327.1,
+   "target": 332.2,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "ADANIENT",
+    "side": "short",
+    "trigger": 2652.07,
+    "stop": 2669.2,
+    "target": 2617.82,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "LUPIN",
+    "side": "long",
+    "trigger": 2045.72,
+    "stop": 2023.8,
+    "target": 2089.57,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "GODFRYPHLP",
+    "side": "long",
+    "trigger": 1915.66,
+    "stop": 1831.6,
+    "target": 2083.77,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "ENRIN",
+    "side": "long",
+    "trigger": 3355.88,
+    "stop": 3208.7,
+    "target": 3650.23,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
