@@ -1,0 +1,17 @@
+{
+ "decided": "2026-12-01T14:47:38+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "JNJ",
+   "side": "long",
+   "trigger": 273.25,
+   "stop": 271.3,
+   "target": 277.14,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
