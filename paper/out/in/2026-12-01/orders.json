@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-01T04:04:22+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "DRREDDY",
+   "side": "long",
+   "trigger": 1401.7,
+   "stop": 1379.8,
+   "target": 1445.5,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "PRESTIGE",
+   "side": "short",
+   "trigger": 1824.19,
+   "stop": 1886.2,
+   "target": 1700.16,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "DRREDDY",
+    "side": "long",
+    "trigger": 1401.7,
+    "stop": 1379.8,
+    "target": 1445.5,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "POWERGRID",
+    "side": "short",
+    "trigger": 274.61,
+    "stop": 281.7,
+    "target": 260.44,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "DRREDDY",
+    "side": "long",
+    "trigger": 1401.7,
+    "stop": 1379.8,
+    "target": 1445.5,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "PRESTIGE",
+    "side": "short",
+    "trigger": 1824.19,
+    "stop": 1886.2,
+    "target": 1700.16,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
