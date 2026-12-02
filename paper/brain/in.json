@@ -16,7 +16,8 @@
     "2026-11-20 TECHM",
     "2026-11-25 BRIGADE",
     "2026-11-25 SOBHA"
-   ]
+   ],
+   "dropped": "2026-12-02"
   },
   {
    "id": 2,
@@ -35,6 +36,30 @@
     "2026-11-23 CANBK",
     "2026-11-23 ADANIENT",
     "2026-11-25 APLAPOLLO"
+   ],
+   "dropped": "2026-12-02"
+  },
+  {
+   "id": 3,
+   "version": 2,
+   "text": "Take shorts when the index is down and the stock is also down on the day; the rule plan made money in all 10 such filled cases, yet the Judge refused two of them. Pass on shorts when the index is up or the stock is green on the day, because the rule plan lost or went flat in all four such filled cases.",
+   "n_cases": 14,
+   "added": "2026-12-02",
+   "cases": [
+    "2026-11-16 COALINDIA",
+    "2026-11-16 BRITANNIA",
+    "2026-11-18 MUTHOOTFIN",
+    "2026-11-18 SBIN",
+    "2026-11-18 INDUSINDBK",
+    "2026-11-23 INDUSINDBK",
+    "2026-11-23 AXISBANK",
+    "2026-11-23 CANBK",
+    "2026-11-23 ADANIENT",
+    "2026-11-25 APLAPOLLO",
+    "2026-11-27 ADANIENT",
+    "2026-11-27 HYUNDAI",
+    "2026-12-02 ABCAPITAL",
+    "2026-12-02 BIOCON"
    ]
   }
  ],
@@ -49,6 +74,19 @@
    "rejected": [],
    "summary": "The Judge was right on moderate longs it took near VWAP (13) and on shorts taken with a falling index (8, 21), and it correctly refused shorts against a rising index or on a stock that was up (3, 7, 22). It refused too much: it passed five longs sitting just above VWAP that the rule plan made money on (0, 5, 11, 12) and one short in a down market (20), all at conviction 2. It lost on longs that were already stretched above VWAP or up a lot on the day (15, 23, 25), and its own tighter levels turned rule-plan winners into losses on two down-market shorts (18, 19).",
    "cost_usd": 0.0589
+  },
+  {
+   "created_utc": "2026-12-02T10:16:46+00:00",
+   "version": 2,
+   "n_scored": 31,
+   "status": "done",
+   "added": 1,
+   "dropped": 2,
+   "rejected": [
+    "not one or two sentences: On longs sitting 0% to 0.5% above VWAP and up less than about 2.3% on the day, take the trade instead of refusing; the r"
+   ],
+   "summary": "The Judge was right on shorts taken with the index and the stock both down, and right to pass on stretched longs and on shorts against a rising index or a green stock. It was wrong to refuse modest longs sitting just above VWAP: four of those refusals missed rule-plan winners. It was also wrong to take high-conviction, stretched longs far above VWAP, all of which lost, so the two current lessons are restated with the larger sample, which still supports them.",
+   "cost_usd": 0.06947
   }
  ]
 }
