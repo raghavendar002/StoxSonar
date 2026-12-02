@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-01",
+ "as_of": "2026-12-02",
  "engine_version": "0.2.0",
  "site_url": "https://raghavendar002.github.io/StoxSonar/",
  "regime": "Healthy",
@@ -7,12 +7,46 @@
  "benchmark_above_rising_sma200": true,
  "stocks": 1318,
  "breadth": {
-  "Basing": 16.7,
-  "Advancing": 47.7,
-  "Topping": 10.8,
-  "Declining": 24.7
+  "Basing": 16.5,
+  "Advancing": 47.4,
+  "Topping": 10.9,
+  "Declining": 25.2
  },
  "breakouts": [
+  {
+   "symbol": "MACPOWER",
+   "grade": "A",
+   "direction": "up",
+   "trigger_date": "2026-12-02",
+   "stage": 2,
+   "stage_now": 2,
+   "stage_age": 151,
+   "template": 8,
+   "rs_rank": 99,
+   "base_len": 15,
+   "depth_pct": 25.1,
+   "vol_ratio": 4.3,
+   "status": "Active",
+   "score": 1.51,
+   "stop_pct": -13.9,
+   "sessions": 0,
+   "move_pct": 0.0,
+   "source": "live",
+   "plan": {
+    "qty": 1,
+    "max_buy": 2697.67,
+    "stop": 2201.12,
+    "value_rs": 2556,
+    "risk_rs": 355,
+    "worst_risk_rs": 497,
+    "max_buy_pct": 5.6,
+    "stop_pct": -13.9,
+    "exit_by": "2026-12-31"
+   }
+  }
+ ],
+ "breakdowns": [],
+ "open_signals": [
   {
    "symbol": "WOCKPHARMA",
    "grade": "B",
@@ -20,7 +54,7 @@
    "trigger_date": "2026-12-01",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 123,
+   "stage_age": 124,
    "template": 8,
    "rs_rank": 91,
    "base_len": 45,
@@ -29,8 +63,8 @@
    "status": "Active",
    "score": 0.24,
    "stop_pct": -9.6,
-   "sessions": 0,
-   "move_pct": 0.0,
+   "sessions": 1,
+   "move_pct": -2.5,
    "source": "live",
    "plan": {
     "qty": 2,
@@ -43,10 +77,7 @@
     "stop_pct": -9.6,
     "exit_by": "2026-12-30"
    }
-  }
- ],
- "breakdowns": [],
- "open_signals": [
+  },
   {
    "symbol": "CREDITACC",
    "grade": "A",
@@ -54,7 +85,7 @@
    "trigger_date": "2026-11-19",
    "stage": 3,
    "stage_now": 4,
-   "stage_age": 4,
+   "stage_age": 5,
    "template": 1,
    "rs_rank": 5,
    "base_len": 17,
@@ -63,8 +94,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 10.9,
-   "sessions": 7,
-   "move_pct": 1.7,
+   "sessions": 8,
+   "move_pct": 0.2,
    "source": "live",
    "plan": null
   },
@@ -75,7 +106,7 @@
    "trigger_date": "2026-11-18",
    "stage": 3,
    "stage_now": 3,
-   "stage_age": 31,
+   "stage_age": 32,
    "template": 2,
    "rs_rank": 26,
    "base_len": 17,
@@ -84,8 +115,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 8.5,
-   "sessions": 8,
-   "move_pct": 3.7,
+   "sessions": 9,
+   "move_pct": 3.3,
    "source": "live",
    "plan": null
   }
@@ -94,7 +125,7 @@
  "track_record_live": [
   {
    "grade": "A",
-   "signals": 0,
+   "signals": 1,
    "closed": 0,
    "confirmed_pct": NaN,
    "failed_pct": NaN,
@@ -194,7 +225,7 @@
   },
   {
    "grade": "C",
-   "signals": 33,
+   "signals": 34,
    "closed": 27,
    "confirmed_pct": 51.9,
    "failed_pct": 7.4,
@@ -205,7 +236,7 @@
    "avg_r_21": 0.3
   }
  ],
- "live_signals": 66,
+ "live_signals": 67,
  "books": [
   {
    "book": "debated",
@@ -220,11 +251,23 @@
    "avg_excess_pct": -10.7
   },
   {
-   "book": "raw",
+   "book": "debated",
    "direction": "up",
    "picks": 1,
    "closed": 0,
-   "open": 0,
+   "open": 1,
+   "skipped": 0,
+   "avg_r": null,
+   "median_r": null,
+   "win_pct": null,
+   "avg_excess_pct": null
+  },
+  {
+   "book": "raw",
+   "direction": "up",
+   "picks": 2,
+   "closed": 0,
+   "open": 1,
    "skipped": 0,
    "avg_r": null,
    "median_r": null,
@@ -246,14 +289,14 @@
   {
    "book": "twin",
    "direction": "up",
-   "picks": 40,
-   "closed": 6,
+   "picks": 41,
+   "closed": 7,
    "open": 33,
    "skipped": 0,
-   "avg_r": -0.33,
-   "median_r": -0.59,
-   "win_pct": 33.3,
-   "avg_excess_pct": -10.1
+   "avg_r": -0.44,
+   "median_r": -1.06,
+   "win_pct": 28.6,
+   "avg_excess_pct": -10.3
   }
  ]
 }
