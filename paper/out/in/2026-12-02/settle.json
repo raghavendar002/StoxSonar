@@ -1,0 +1,250 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 980.6073244628906,
+    "entry_t": "2026-12-02 09:35:00+05:30",
+    "exit": 949.9462756347656,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "TECHNOE",
+    "side": "long",
+    "qty": 6.0,
+    "costs": 6.12,
+    "pnl": -190.09,
+    "r_mult": -0.41
+   },
+   {
+    "status": "closed",
+    "entry": 418.480655,
+    "entry_t": "2026-12-02 10:42:00+05:30",
+    "exit": 414.207,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "ABCAPITAL",
+    "side": "short",
+    "qty": 102.0,
+    "costs": 44.99,
+    "pnl": 390.92,
+    "r_mult": 0.79
+   }
+  ],
+  "end_cash": 100200.84
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 418.480655,
+    "entry_t": "2026-12-02 10:42:00+05:30",
+    "exit": 414.207,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "ABCAPITAL",
+    "side": "short",
+    "qty": 119.0,
+    "costs": 52.48,
+    "pnl": 456.08,
+    "r_mult": 0.98
+   },
+   {
+    "status": "closed",
+    "entry": 370.66457500000007,
+    "entry_t": "2026-12-02 09:44:00+05:30",
+    "exit": 366.28305610656736,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "BIOCON",
+    "side": "short",
+    "qty": 134.0,
+    "costs": 52.3,
+    "pnl": 534.82,
+    "r_mult": 1.48
+   }
+  ],
+  "end_cash": 100990.91
+ },
+ "shadow": [
+  {
+   "sym": "TECHNOE",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 980.6073244628906,
+    "entry_t": "2026-12-02 09:35:00+05:30",
+    "exit": 949.9462756347656,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "TECHNOE",
+    "side": "long",
+    "qty": 6.0,
+    "costs": 6.12,
+    "pnl": -190.09,
+    "r_mult": -0.41
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 979.1393494262695,
+    "entry_t": "2026-12-02 09:35:00+05:30",
+    "exit": 1003.498,
+    "exit_t": "2026-12-02 09:55:00+05:30",
+    "reason": "target",
+    "sym": "TECHNOE",
+    "side": "long",
+    "qty": 27.0,
+    "costs": 28.46,
+    "pnl": 629.22,
+    "r_mult": 1.29
+   }
+  },
+  {
+   "sym": "ABCAPITAL",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 418.480655,
+    "entry_t": "2026-12-02 10:42:00+05:30",
+    "exit": 414.207,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "ABCAPITAL",
+    "side": "short",
+    "qty": 102.0,
+    "costs": 44.99,
+    "pnl": 390.92,
+    "r_mult": 0.79
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 418.480655,
+    "entry_t": "2026-12-02 10:42:00+05:30",
+    "exit": 414.207,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "ABCAPITAL",
+    "side": "short",
+    "qty": 119.0,
+    "costs": 52.48,
+    "pnl": 456.08,
+    "r_mult": 0.98
+   }
+  },
+  {
+   "sym": "BIOCON",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 370.67457,
+    "entry_t": "2026-12-02 09:44:00+05:30",
+    "exit": 366.28305610656736,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "BIOCON",
+    "side": "short",
+    "qty": 108.0,
+    "costs": 42.15,
+    "pnl": 432.13,
+    "r_mult": 0.87
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 370.66457500000007,
+    "entry_t": "2026-12-02 09:44:00+05:30",
+    "exit": 366.28305610656736,
+    "exit_t": "2026-12-02 13:40:00+05:30",
+    "reason": "time",
+    "sym": "BIOCON",
+    "side": "short",
+    "qty": 134.0,
+    "costs": 52.3,
+    "pnl": 534.82,
+    "r_mult": 1.48
+   }
+  },
+  {
+   "sym": "OBEROIRLTY",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "OBEROIRLTY",
+    "side": "long",
+    "qty": 13.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "OBEROIRLTY",
+    "side": "long",
+    "qty": 25.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 5390.60335,
+     "entry_t": "2026-12-02 09:38:00+05:30",
+     "exit": 5449.7235,
+     "exit_t": "2026-12-02 12:25:00+05:30",
+     "reason": "stop",
+     "sym": "HAL",
+     "side": "short",
+     "qty": 9.0,
+     "costs": 51.79,
+     "pnl": -583.87,
+     "r_mult": -1.21
+    },
+    {
+     "status": "closed",
+     "entry": 294.95245000000006,
+     "entry_t": "2026-12-02 09:37:00+05:30",
+     "exit": 290.99543110656737,
+     "exit_t": "2026-12-02 13:40:00+05:30",
+     "reason": "time",
+     "sym": "BPCL",
+     "side": "short",
+     "qty": 90.0,
+     "costs": 27.92,
+     "pnl": 328.21,
+     "r_mult": 0.66
+    }
+   ],
+   "end_cash": 99744.34
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 980.6073244628906,
+     "entry_t": "2026-12-02 09:35:00+05:30",
+     "exit": 949.9462756347656,
+     "exit_t": "2026-12-02 13:40:00+05:30",
+     "reason": "time",
+     "sym": "TECHNOE",
+     "side": "long",
+     "qty": 6.0,
+     "costs": 6.12,
+     "pnl": -190.09,
+     "r_mult": -0.41
+    },
+    {
+     "status": "closed",
+     "entry": 418.480655,
+     "entry_t": "2026-12-02 10:42:00+05:30",
+     "exit": 414.207,
+     "exit_t": "2026-12-02 13:40:00+05:30",
+     "reason": "time",
+     "sym": "ABCAPITAL",
+     "side": "short",
+     "qty": 102.0,
+     "costs": 44.99,
+     "pnl": 390.92,
+     "r_mult": 0.79
+    }
+   ],
+   "end_cash": 100200.84
+  }
+ }
+}
