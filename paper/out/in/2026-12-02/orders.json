@@ -1,0 +1,109 @@
+{
+ "decided": "2026-12-02T04:04:15+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "TECHNOE",
+   "side": "long",
+   "trigger": 975.99,
+   "stop": 898.6,
+   "target": 1130.76,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  },
+  {
+   "sym": "ABCAPITAL",
+   "side": "short",
+   "trigger": 418.69,
+   "stop": 423.55,
+   "target": 408.97,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "ABCAPITAL",
+   "side": "short",
+   "trigger": 418.69,
+   "stop": 422.6,
+   "target": 411.0,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "BIOCON",
+   "side": "short",
+   "trigger": 370.85,
+   "stop": 373.55,
+   "target": 365.5,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "OBEROIRLTY",
+   "side": "long",
+   "trigger": 1992.9,
+   "stop": 1978.0,
+   "target": 2016.0,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "HAL",
+    "side": "short",
+    "trigger": 5393.3,
+    "stop": 5447.0,
+    "target": 5285.91,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "BPCL",
+    "side": "short",
+    "trigger": 295.1,
+    "stop": 300.65,
+    "target": 284.0,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "TECHNOE",
+    "side": "long",
+    "trigger": 975.99,
+    "stop": 898.6,
+    "target": 1130.76,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   },
+   {
+    "sym": "ABCAPITAL",
+    "side": "short",
+    "trigger": 418.69,
+    "stop": 423.55,
+    "target": 408.97,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
