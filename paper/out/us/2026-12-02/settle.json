@@ -1,0 +1,137 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 172.714536,
+    "entry_t": "2026-12-02 10:00:00-05:00",
+    "exit": 173.925208,
+    "exit_t": "2026-12-02 12:05:00-05:00",
+    "reason": "target",
+    "sym": "PG",
+    "side": "long",
+    "qty": 2.8955,
+    "costs": 0.0145,
+    "pnl": 3.49,
+    "r_mult": 1.88
+   },
+   {
+    "status": "closed",
+    "entry": 483.8692459533691,
+    "entry_t": "2026-12-02 09:49:00-05:00",
+    "exit": 483.9132077636719,
+    "exit_t": "2026-12-02 12:29:00-05:00",
+    "reason": "time",
+    "sym": "AMGN",
+    "side": "long",
+    "qty": 0.4205,
+    "costs": 0.0057,
+    "pnl": 0.01,
+    "r_mult": 0.0
+   }
+  ],
+  "end_cash": 1003.5
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "PG",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 172.714536,
+    "entry_t": "2026-12-02 10:00:00-05:00",
+    "exit": 173.925208,
+    "exit_t": "2026-12-02 12:05:00-05:00",
+    "reason": "target",
+    "sym": "PG",
+    "side": "long",
+    "qty": 2.8955,
+    "costs": 0.0145,
+    "pnl": 3.49,
+    "r_mult": 1.88
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 172.714536,
+    "entry_t": "2026-12-02 10:00:00-05:00",
+    "exit": 172.26554000000002,
+    "exit_t": "2026-12-02 10:08:00-05:00",
+    "reason": "stop",
+    "sym": "PG",
+    "side": "long",
+    "qty": 2.8955,
+    "costs": 0.0143,
+    "pnl": -1.31,
+    "r_mult": -1.19
+   }
+  },
+  {
+   "sym": "AMGN",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 483.8692459533691,
+    "entry_t": "2026-12-02 09:49:00-05:00",
+    "exit": 483.9132077636719,
+    "exit_t": "2026-12-02 12:29:00-05:00",
+    "reason": "time",
+    "sym": "AMGN",
+    "side": "long",
+    "qty": 0.4205,
+    "costs": 0.0057,
+    "pnl": 0.01,
+    "r_mult": 0.0
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 484.19682,
+    "entry_t": "2026-12-02 09:49:00-05:00",
+    "exit": 483.9132077636719,
+    "exit_t": "2026-12-02 12:29:00-05:00",
+    "reason": "time",
+    "sym": "AMGN",
+    "side": "long",
+    "qty": 1.0328,
+    "costs": 0.0141,
+    "pnl": -0.31,
+    "r_mult": -0.08
+   }
+  },
+  {
+   "sym": "LLY",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 1419.4787852783202,
+    "entry_t": "2026-12-02 09:49:00-05:00",
+    "exit": 1412.0075810546875,
+    "exit_t": "2026-12-02 12:29:00-05:00",
+    "reason": "time",
+    "sym": "LLY",
+    "side": "long",
+    "qty": 0.1775,
+    "costs": 0.007,
+    "pnl": -1.33,
+    "r_mult": -0.27
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1421.2842,
+    "entry_t": "2026-12-02 10:17:00-05:00",
+    "exit": 1412.0075810546875,
+    "exit_t": "2026-12-02 12:29:00-05:00",
+    "reason": "time",
+    "sym": "LLY",
+    "side": "long",
+    "qty": 0.2941,
+    "costs": 0.0116,
+    "pnl": -2.74,
+    "r_mult": -0.55
+   }
+  }
+ ]
+}

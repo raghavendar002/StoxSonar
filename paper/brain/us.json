@@ -1,0 +1,35 @@
+{
+ "lessons": [
+  {
+   "id": 1,
+   "version": 1,
+   "text": "On long breakouts, relative volume of 2x or more was not an edge: every scored case at that level lost under the rule plan. Do not treat high relative volume alone as a reason to take the trade; refuse unless another number clearly argues for it.",
+   "n_cases": 9,
+   "added": "2026-12-02",
+   "cases": [
+    "2026-11-17 DUK",
+    "2026-11-18 TGT",
+    "2026-11-18 SCHW",
+    "2026-11-20 BMY",
+    "2026-11-20 MRK",
+    "2026-11-20 IBM",
+    "2026-11-24 MDT",
+    "2026-11-24 RTX",
+    "2026-11-27 MRK"
+   ]
+  }
+ ],
+ "reviews": [
+  {
+   "created_utc": "2026-12-02T17:29:18+00:00",
+   "version": 1,
+   "n_scored": 20,
+   "status": "done",
+   "added": 1,
+   "dropped": 0,
+   "rejected": [],
+   "summary": "The Judge's heavy refusal stance was mostly right: the rule plan lost an average of -0.34R and won only 20% of the time, and 13 of 23 passes avoided losses, including every scored case with relative volume of 2x or more. Its wrong calls were four refusals where the rule plan made money (cases 0, 15, 18 and 22), plus the taken trade in case 2, which lost. These four missed winners share no clear pattern in the visible numbers, and with only two trades taken the record is too thin for a second lesson.",
+   "cost_usd": 0.04233
+  }
+ ]
+}
