@@ -1,0 +1,26 @@
+{
+ "decided": "2026-12-02T14:48:23+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "PG",
+   "side": "long",
+   "trigger": 172.68,
+   "stop": 172.04,
+   "target": 173.96,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  },
+  {
+   "sym": "AMGN",
+   "side": "long",
+   "trigger": 483.67,
+   "stop": 471.78,
+   "target": 507.45,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
