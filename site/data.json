@@ -1,18 +1,20 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "engine_version": "0.2.0",
  "site_url": "https://raghavendar002.github.io/StoxSonar/",
  "regime": "Healthy",
  "buys_allowed": true,
  "benchmark_above_rising_sma200": true,
- "stocks": 1318,
+ "stocks": 1316,
  "breadth": {
-  "Basing": 16.5,
-  "Advancing": 47.4,
-  "Topping": 10.9,
-  "Declining": 25.2
+  "Basing": 16.0,
+  "Advancing": 47.3,
+  "Topping": 11.1,
+  "Declining": 25.5
  },
- "breakouts": [
+ "breakouts": [],
+ "breakdowns": [],
+ "open_signals": [
   {
    "symbol": "MACPOWER",
    "grade": "A",
@@ -20,7 +22,7 @@
    "trigger_date": "2026-12-02",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 151,
+   "stage_age": 152,
    "template": 8,
    "rs_rank": 99,
    "base_len": 15,
@@ -29,8 +31,8 @@
    "status": "Active",
    "score": 1.51,
    "stop_pct": -13.9,
-   "sessions": 0,
-   "move_pct": 0.0,
+   "sessions": 1,
+   "move_pct": -2.0,
    "source": "live",
    "plan": {
     "qty": 1,
@@ -43,10 +45,7 @@
     "stop_pct": -13.9,
     "exit_by": "2026-12-31"
    }
-  }
- ],
- "breakdowns": [],
- "open_signals": [
+  },
   {
    "symbol": "WOCKPHARMA",
    "grade": "B",
@@ -54,7 +53,7 @@
    "trigger_date": "2026-12-01",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 124,
+   "stage_age": 125,
    "template": 8,
    "rs_rank": 91,
    "base_len": 45,
@@ -63,8 +62,8 @@
    "status": "Active",
    "score": 0.24,
    "stop_pct": -9.6,
-   "sessions": 1,
-   "move_pct": -2.5,
+   "sessions": 2,
+   "move_pct": -2.6,
    "source": "live",
    "plan": {
     "qty": 2,
@@ -85,7 +84,7 @@
    "trigger_date": "2026-11-19",
    "stage": 3,
    "stage_now": 4,
-   "stage_age": 5,
+   "stage_age": 6,
    "template": 1,
    "rs_rank": 5,
    "base_len": 17,
@@ -94,29 +93,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 10.9,
-   "sessions": 8,
-   "move_pct": 0.2,
-   "source": "live",
-   "plan": null
-  },
-  {
-   "symbol": "POLYCAB",
-   "grade": "A",
-   "direction": "down",
-   "trigger_date": "2026-11-18",
-   "stage": 3,
-   "stage_now": 3,
-   "stage_age": 32,
-   "template": 2,
-   "rs_rank": 26,
-   "base_len": 17,
-   "depth_pct": 12.3,
-   "vol_ratio": 2.0,
-   "status": "Active",
-   "score": null,
-   "stop_pct": 8.5,
    "sessions": 9,
-   "move_pct": 3.3,
+   "move_pct": -1.1,
    "source": "live",
    "plan": null
   }
@@ -253,9 +231,9 @@
   {
    "book": "debated",
    "direction": "up",
-   "picks": 1,
+   "picks": 2,
    "closed": 0,
-   "open": 1,
+   "open": 2,
    "skipped": 0,
    "avg_r": null,
    "median_r": null,
@@ -267,7 +245,7 @@
    "direction": "up",
    "picks": 2,
    "closed": 0,
-   "open": 1,
+   "open": 2,
    "skipped": 0,
    "avg_r": null,
    "median_r": null,
@@ -291,7 +269,7 @@
    "direction": "up",
    "picks": 41,
    "closed": 7,
-   "open": 33,
+   "open": 34,
    "skipped": 0,
    "avg_r": -0.44,
    "median_r": -1.06,
