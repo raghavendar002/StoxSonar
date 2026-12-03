@@ -1,0 +1,59 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 85.1870321685791,
+    "entry_t": "2026-12-03 09:48:00-05:00",
+    "exit": 85.18295694885254,
+    "exit_t": "2026-12-03 15:50:00-05:00",
+    "reason": "time",
+    "sym": "CVS",
+    "side": "long",
+    "qty": 3.9062,
+    "costs": 0.0099,
+    "pnl": -0.03,
+    "r_mult": -0.01
+   }
+  ],
+  "end_cash": 999.97
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "CVS",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 85.1870321685791,
+    "entry_t": "2026-12-03 09:48:00-05:00",
+    "exit": 85.18295694885254,
+    "exit_t": "2026-12-03 15:50:00-05:00",
+    "reason": "time",
+    "sym": "CVS",
+    "side": "long",
+    "qty": 3.9062,
+    "costs": 0.0099,
+    "pnl": -0.03,
+    "r_mult": -0.01
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 85.1870321685791,
+    "entry_t": "2026-12-03 09:48:00-05:00",
+    "exit": 84.38312,
+    "exit_t": "2026-12-03 10:07:00-05:00",
+    "reason": "stop",
+    "sym": "CVS",
+    "side": "long",
+    "qty": 5.8713,
+    "costs": 0.0147,
+    "pnl": -4.73,
+    "r_mult": -1.06
+   }
+  }
+ ]
+}
