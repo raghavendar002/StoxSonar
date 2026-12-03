@@ -1,0 +1,17 @@
+{
+ "decided": "2026-12-03T14:47:45+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "CVS",
+   "side": "long",
+   "trigger": 85.13,
+   "stop": 83.85,
+   "target": 87.7,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
