@@ -1,0 +1,85 @@
+{
+ "decided": "2026-12-03T04:04:04+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "THERMAX",
+   "side": "long",
+   "trigger": 2875.24,
+   "stop": 2736.0,
+   "target": 3153.71,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.001
+  },
+  {
+   "sym": "UNOMINDA",
+   "side": "long",
+   "trigger": 1428.71,
+   "stop": 1391.2,
+   "target": 1503.74,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "BHARATFORG",
+   "side": "long",
+   "trigger": 1847.0,
+   "stop": 1833.5,
+   "target": 1875.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "HAVELLS",
+    "side": "long",
+    "trigger": 1149.17,
+    "stop": 1122.92,
+    "target": 1201.67,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "LUPIN",
+    "side": "long",
+    "trigger": 2126.86,
+    "stop": 2106.5,
+    "target": 2167.59,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "THERMAX",
+    "side": "long",
+    "trigger": 2875.24,
+    "stop": 2736.0,
+    "target": 3153.71,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.001
+   },
+   {
+    "sym": "UNOMINDA",
+    "side": "long",
+    "trigger": 1428.71,
+    "stop": 1391.2,
+    "target": 1503.74,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
