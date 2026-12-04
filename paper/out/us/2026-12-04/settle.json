@@ -1,0 +1,35 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "AAPL",
+    "side": "long",
+    "qty": 1.4241
+   }
+  ],
+  "end_cash": 1000.0
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "AAPL",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "AAPL",
+    "side": "long",
+    "qty": 1.4241
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "AAPL",
+    "side": "long",
+    "qty": 1.4241
+   }
+  }
+ ]
+}
