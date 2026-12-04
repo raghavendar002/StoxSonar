@@ -1,0 +1,85 @@
+{
+ "decided": "2026-12-04T04:05:23+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "TATAELXSI",
+   "side": "long",
+   "trigger": 3876.54,
+   "stop": 3764.7,
+   "target": 4100.21,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "BLS",
+   "side": "long",
+   "trigger": 236.51,
+   "stop": 230.57,
+   "target": 248.38,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "judge": [
+  {
+   "sym": "GILLETTE",
+   "side": "long",
+   "trigger": 7494.75,
+   "stop": 7445.0,
+   "target": 7575.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "HINDUNILVR",
+    "side": "long",
+    "trigger": 2218.01,
+    "stop": 2171.43,
+    "target": 2311.16,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "TECHM",
+    "side": "long",
+    "trigger": 919.46,
+    "stop": 905.35,
+    "target": 947.68,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "TATAELXSI",
+    "side": "long",
+    "trigger": 3876.54,
+    "stop": 3764.7,
+    "target": 4100.21,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "BLS",
+    "side": "long",
+    "trigger": 236.51,
+    "stop": 230.57,
+    "target": 248.38,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   }
+  ]
+ }
+}
