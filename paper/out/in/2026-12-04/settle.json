@@ -1,0 +1,192 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "TATAELXSI",
+    "side": "long",
+    "qty": 4.0
+   },
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "BLS",
+    "side": "long",
+    "qty": 84.0
+   }
+  ],
+  "end_cash": 100000.0
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 7509.7395,
+    "entry_t": "2026-12-04 09:40:00+05:30",
+    "exit": 7559.85,
+    "exit_t": "2026-12-04 09:42:00+05:30",
+    "reason": "target",
+    "sym": "GILLETTE",
+    "side": "long",
+    "qty": 6.0,
+    "costs": 47.97,
+    "pnl": 252.69,
+    "r_mult": 0.85
+   }
+  ],
+  "end_cash": 100252.69
+ },
+ "shadow": [
+  {
+   "sym": "TATAELXSI",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "TATAELXSI",
+    "side": "long",
+    "qty": 4.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "TATAELXSI",
+    "side": "long",
+    "qty": 12.0
+   }
+  },
+  {
+   "sym": "BLS",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "BLS",
+    "side": "long",
+    "qty": 84.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "BLS",
+    "side": "long",
+    "qty": 191.0
+   }
+  },
+  {
+   "sym": "HINDUNILVR",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 2219.119005,
+    "entry_t": "2026-12-04 11:00:00+05:30",
+    "exit": 2207.5956011962894,
+    "exit_t": "2026-12-04 15:15:00+05:30",
+    "reason": "time",
+    "sym": "HINDUNILVR",
+    "side": "long",
+    "qty": 8.0,
+    "costs": 18.77,
+    "pnl": -110.96,
+    "r_mult": -0.25
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 2219.109,
+    "entry_t": "2026-12-04 11:00:00+05:30",
+    "exit": 2207.5956011962894,
+    "exit_t": "2026-12-04 15:15:00+05:30",
+    "reason": "time",
+    "sym": "HINDUNILVR",
+    "side": "long",
+    "qty": 22.0,
+    "costs": 51.61,
+    "pnl": -304.9,
+    "r_mult": -0.63
+   }
+  },
+  {
+   "sym": "GILLETTE",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 7509.7395,
+    "entry_t": "2026-12-04 09:40:00+05:30",
+    "exit": 7539.391,
+    "exit_t": "2026-12-04 15:15:00+05:30",
+    "reason": "time",
+    "sym": "GILLETTE",
+    "side": "long",
+    "qty": 3.0,
+    "costs": 23.95,
+    "pnl": 65.0,
+    "r_mult": 0.17
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 7498.497375,
+    "entry_t": "2026-12-04 09:40:00+05:30",
+    "exit": 7571.212500000001,
+    "exit_t": "2026-12-04 09:42:00+05:30",
+    "reason": "target",
+    "sym": "GILLETTE",
+    "side": "long",
+    "qty": 6.0,
+    "costs": 47.99,
+    "pnl": 388.3,
+    "r_mult": 1.3
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 2219.119005,
+     "entry_t": "2026-12-04 11:00:00+05:30",
+     "exit": 2207.5956011962894,
+     "exit_t": "2026-12-04 15:15:00+05:30",
+     "reason": "time",
+     "sym": "HINDUNILVR",
+     "side": "long",
+     "qty": 10.0,
+     "costs": 23.46,
+     "pnl": -138.69,
+     "r_mult": -0.3
+    },
+    {
+     "status": "closed",
+     "entry": 919.91973,
+     "entry_t": "2026-12-04 09:36:00+05:30",
+     "exit": 916.4415744018555,
+     "exit_t": "2026-12-04 15:14:00+05:30",
+     "reason": "time",
+     "sym": "TECHM",
+     "side": "long",
+     "qty": 35.0,
+     "costs": 34.07,
+     "pnl": -155.81,
+     "r_mult": -0.32
+    }
+   ],
+   "end_cash": 99705.5
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "not_triggered",
+     "sym": "TATAELXSI",
+     "side": "long",
+     "qty": 4.0
+    },
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "BLS",
+     "side": "long",
+     "qty": 84.0
+    }
+   ],
+   "end_cash": 100000.0
+  }
+ }
+}
