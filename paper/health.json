@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-04T09:11:52+00:00",
+ "checked_utc": "2026-12-04T11:20:28+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
@@ -64,13 +64,16 @@
      "scanned": true,
      "replayed": false,
      "candidates": 4,
-     "settled": false,
-     "state": "not_settled"
+     "settled": true,
+     "scored": 4,
+     "twin_trades": 0,
+     "judge_trades": 1,
+     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-03",
-   "last_learned": "2026-12-03"
+   "last_ok": "2026-12-04",
+   "last_learned": "2026-12-04"
   },
   "us-intra": {
    "name": "US intraday",
