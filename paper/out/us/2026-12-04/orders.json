@@ -1,0 +1,17 @@
+{
+ "decided": "2026-12-04T14:47:37+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "AAPL",
+   "side": "long",
+   "trigger": 351.1,
+   "stop": 348.1,
+   "target": 357.09,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
