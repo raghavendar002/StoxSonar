@@ -1,0 +1,181 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "TATAELXSI",
+    "side": "long",
+    "qty": 3.0
+   },
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "REDINGTON",
+    "side": "long",
+    "qty": 33.0
+   }
+  ],
+  "end_cash": 100000.0
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "TATAELXSI",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "TATAELXSI",
+    "side": "long",
+    "qty": 3.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "TATAELXSI",
+    "side": "long",
+    "qty": 12.0
+   }
+  },
+  {
+   "sym": "REDINGTON",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "REDINGTON",
+    "side": "long",
+    "qty": 33.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "REDINGTON",
+    "side": "long",
+    "qty": 152.0
+   }
+  },
+  {
+   "sym": "LTM",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 4481.2395,
+    "entry_t": "2026-12-07 09:35:00+05:30",
+    "exit": 4476.7605,
+    "exit_t": "2026-12-07 15:15:00+05:30",
+    "reason": "time",
+    "sym": "LTM",
+    "side": "long",
+    "qty": 2.0,
+    "costs": 9.5,
+    "pnl": -18.46,
+    "r_mult": -0.05
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 4481.2395,
+    "entry_t": "2026-12-07 09:35:00+05:30",
+    "exit": 4476.7605,
+    "exit_t": "2026-12-07 15:15:00+05:30",
+    "reason": "time",
+    "sym": "LTM",
+    "side": "long",
+    "qty": 7.0,
+    "costs": 33.24,
+    "pnl": -64.59,
+    "r_mult": -0.14
+   }
+  },
+  {
+   "sym": "TECHM",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 941.49051,
+    "entry_t": "2026-12-07 09:35:00+05:30",
+    "exit": 961.519,
+    "exit_t": "2026-12-07 15:15:00+05:30",
+    "reason": "time",
+    "sym": "TECHM",
+    "side": "long",
+    "qty": 25.0,
+    "costs": 25.28,
+    "pnl": 475.43,
+    "r_mult": 0.97
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 941.4704999999999,
+    "entry_t": "2026-12-07 09:35:00+05:30",
+    "exit": 950.02475,
+    "exit_t": "2026-12-07 09:46:00+05:30",
+    "reason": "target",
+    "sym": "TECHM",
+    "side": "long",
+    "qty": 53.0,
+    "costs": 53.2,
+    "pnl": 400.18,
+    "r_mult": 1.26
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 1417.918605,
+     "entry_t": "2026-12-07 09:50:00+05:30",
+     "exit": 1434.2825,
+     "exit_t": "2026-12-07 15:15:00+05:30",
+     "reason": "time",
+     "sym": "DRREDDY",
+     "side": "long",
+     "qty": 22.0,
+     "costs": 33.31,
+     "pnl": 326.7,
+     "r_mult": 0.66
+    },
+    {
+     "status": "closed",
+     "entry": 3045.522,
+     "entry_t": "2026-12-07 09:35:00+05:30",
+     "exit": 3081.4585,
+     "exit_t": "2026-12-07 15:15:00+05:30",
+     "reason": "time",
+     "sym": "GRASIM",
+     "side": "long",
+     "qty": 16.0,
+     "costs": 52.04,
+     "pnl": 522.94,
+     "r_mult": 1.19
+    }
+   ],
+   "end_cash": 100849.64
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "TATAELXSI",
+     "side": "long",
+     "qty": 3.0
+    },
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "REDINGTON",
+     "side": "long",
+     "qty": 33.0
+    }
+   ],
+   "end_cash": 100000.0
+  }
+ }
+}

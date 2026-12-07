@@ -1,0 +1,4082 @@
+{
+ "market": "in",
+ "built_on": "2026-12-07",
+ "built_utc": "2026-12-07T10:18:59+00:00",
+ "build_s": 135,
+ "nifty500": 495,
+ "after_lists": 494,
+ "with_daily": 494,
+ "after_liquidity": 451,
+ "members": [
+  {
+   "sym": "HDFCBANK",
+   "fo": true,
+   "close": 869.0,
+   "turnover_cr": 2977.7,
+   "or_vol_norm": 2678869.7,
+   "dma20": 834.68,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ICICIBANK",
+   "fo": true,
+   "close": 1652.2,
+   "turnover_cr": 2461.5,
+   "or_vol_norm": 740325.0,
+   "dma20": 1615.42,
+   "slip": 0.0005
+  },
+  {
+   "sym": "RELIANCE",
+   "fo": true,
+   "close": 1339.0,
+   "turnover_cr": 2205.0,
+   "or_vol_norm": 678697.9,
+   "dma20": 1355.43,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SBIN",
+   "fo": true,
+   "close": 1129.8,
+   "turnover_cr": 1671.3,
+   "or_vol_norm": 914561.95,
+   "dma20": 1114.06,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BHARTIARTL",
+   "fo": true,
+   "close": 2055.0,
+   "turnover_cr": 1374.2,
+   "or_vol_norm": 274731.2,
+   "dma20": 2104.39,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BSE",
+   "fo": true,
+   "close": 4078.9,
+   "turnover_cr": 1211.2,
+   "or_vol_norm": 249145.6,
+   "dma20": 3913.62,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INFY",
+   "fo": true,
+   "close": 1221.9,
+   "turnover_cr": 1158.2,
+   "or_vol_norm": 541523.45,
+   "dma20": 1149.34,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KALYANKJIL",
+   "fo": true,
+   "close": 689.0,
+   "turnover_cr": 1005.3,
+   "or_vol_norm": 1771219.9,
+   "dma20": 666.73,
+   "slip": 0.0005
+  },
+  {
+   "sym": "AXISBANK",
+   "fo": true,
+   "close": 1454.0,
+   "turnover_cr": 1004.5,
+   "or_vol_norm": 385200.3,
+   "dma20": 1382.58,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BAJFINANCE",
+   "fo": true,
+   "close": 1087.9,
+   "turnover_cr": 991.7,
+   "or_vol_norm": 329373.0,
+   "dma20": 1095.78,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KOTAKBANK",
+   "fo": true,
+   "close": 522.4,
+   "turnover_cr": 873.9,
+   "or_vol_norm": 538485.4,
+   "dma20": 503.67,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HINDALCO",
+   "fo": true,
+   "close": 925.9,
+   "turnover_cr": 851.2,
+   "or_vol_norm": 550588.35,
+   "dma20": 925.72,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MCX",
+   "fo": true,
+   "close": 4072.0,
+   "turnover_cr": 849.5,
+   "or_vol_norm": 162388.7,
+   "dma20": 3771.3,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DIVISLAB",
+   "fo": true,
+   "close": 12875.0,
+   "turnover_cr": 845.0,
+   "or_vol_norm": 55670.9,
+   "dma20": 11653.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "M&M",
+   "fo": true,
+   "close": 3370.0,
+   "turnover_cr": 826.1,
+   "or_vol_norm": 131324.0,
+   "dma20": 3417.82,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TCS",
+   "fo": true,
+   "close": 2664.6,
+   "turnover_cr": 823.5,
+   "or_vol_norm": 207788.55,
+   "dma20": 2492.71,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GROWW",
+   "fo": false,
+   "close": 236.34,
+   "turnover_cr": 757.8,
+   "or_vol_norm": 4794276.6,
+   "dma20": 224.3,
+   "slip": 0.001
+  },
+  {
+   "sym": "MARUTI",
+   "fo": true,
+   "close": 13591.0,
+   "turnover_cr": 755.9,
+   "or_vol_norm": 30589.4,
+   "dma20": 13399.05,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LT",
+   "fo": true,
+   "close": 4150.0,
+   "turnover_cr": 734.6,
+   "or_vol_norm": 60364.85,
+   "dma20": 4151.1,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ETERNAL",
+   "fo": true,
+   "close": 379.0,
+   "turnover_cr": 672.3,
+   "or_vol_norm": 1062852.0,
+   "dma20": 368.93,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TATASTEEL",
+   "fo": true,
+   "close": 162.5,
+   "turnover_cr": 612.1,
+   "or_vol_norm": 2918119.45,
+   "dma20": 173.11,
+   "slip": 0.0005
+  },
+  {
+   "sym": "COFORGE",
+   "fo": true,
+   "close": 2252.0,
+   "turnover_cr": 593.7,
+   "or_vol_norm": 201680.25,
+   "dma20": 2069.37,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SHRIRAMFIN",
+   "fo": true,
+   "close": 899.95,
+   "turnover_cr": 581.7,
+   "or_vol_norm": 477534.1,
+   "dma20": 955.9,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LAURUSLABS",
+   "fo": true,
+   "close": 2752.0,
+   "turnover_cr": 550.8,
+   "or_vol_norm": 165897.85,
+   "dma20": 2446.48,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PNB",
+   "fo": true,
+   "close": 151.8,
+   "turnover_cr": 537.2,
+   "or_vol_norm": 2538362.15,
+   "dma20": 146.23,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PAYTM",
+   "fo": true,
+   "close": 1735.0,
+   "turnover_cr": 534.7,
+   "or_vol_norm": 214497.05,
+   "dma20": 1799.77,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ITC",
+   "fo": true,
+   "close": 304.5,
+   "turnover_cr": 519.0,
+   "or_vol_norm": 933165.95,
+   "dma20": 297.55,
+   "slip": 0.0005
+  },
+  {
+   "sym": "APLAPOLLO",
+   "fo": true,
+   "close": 1560.0,
+   "turnover_cr": 508.8,
+   "or_vol_norm": 761067.8,
+   "dma20": 1879.11,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TITAN",
+   "fo": true,
+   "close": 4668.4,
+   "turnover_cr": 504.4,
+   "or_vol_norm": 87561.2,
+   "dma20": 4754.12,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MEESHO",
+   "fo": false,
+   "close": 268.65,
+   "turnover_cr": 495.3,
+   "or_vol_norm": 1249252.3,
+   "dma20": 255.45,
+   "slip": 0.001
+  },
+  {
+   "sym": "POWERINDIA",
+   "fo": true,
+   "close": 31250.0,
+   "turnover_cr": 489.2,
+   "or_vol_norm": 13141.5,
+   "dma20": 30669.0,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HCLTECH",
+   "fo": true,
+   "close": 1512.0,
+   "turnover_cr": 474.9,
+   "or_vol_norm": 146497.15,
+   "dma20": 1399.64,
+   "slip": 0.0005
+  },
+  {
+   "sym": "EICHERMOT",
+   "fo": true,
+   "close": 8110.0,
+   "turnover_cr": 469.0,
+   "or_vol_norm": 40231.9,
+   "dma20": 7935.1,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HAL",
+   "fo": true,
+   "close": 5445.0,
+   "turnover_cr": 416.6,
+   "or_vol_norm": 43178.65,
+   "dma20": 5027.6,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LICI",
+   "fo": true,
+   "close": 408.9,
+   "turnover_cr": 413.3,
+   "or_vol_norm": 504003.9,
+   "dma20": 404.27,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ASHOKLEY",
+   "fo": true,
+   "close": 150.2,
+   "turnover_cr": 410.0,
+   "or_vol_norm": 1312673.45,
+   "dma20": 160.47,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BAJAJ-AUTO",
+   "fo": true,
+   "close": 10150.0,
+   "turnover_cr": 408.5,
+   "or_vol_norm": 16433.8,
+   "dma20": 10632.0,
+   "slip": 0.0005
+  },
+  {
+   "sym": "APOLLOHOSP",
+   "fo": true,
+   "close": 9348.0,
+   "turnover_cr": 395.2,
+   "or_vol_norm": 29282.7,
+   "dma20": 8955.77,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INDIGO",
+   "fo": true,
+   "close": 5580.0,
+   "turnover_cr": 381.4,
+   "or_vol_norm": 43185.0,
+   "dma20": 5573.17,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SUNPHARMA",
+   "fo": true,
+   "close": 1915.0,
+   "turnover_cr": 381.1,
+   "or_vol_norm": 67374.85,
+   "dma20": 1893.46,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TECHM",
+   "fo": true,
+   "close": 963.05,
+   "turnover_cr": 374.4,
+   "or_vol_norm": 179106.6,
+   "dma20": 901.9,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DIXON",
+   "fo": true,
+   "close": 13477.0,
+   "turnover_cr": 374.1,
+   "or_vol_norm": 17999.1,
+   "dma20": 12994.8,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ADANIPORTS",
+   "fo": true,
+   "close": 1922.5,
+   "turnover_cr": 373.9,
+   "or_vol_norm": 375592.9,
+   "dma20": 1909.5,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HEROMOTOCO",
+   "fo": true,
+   "close": 5415.0,
+   "turnover_cr": 373.0,
+   "or_vol_norm": 32276.65,
+   "dma20": 5476.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INDHOTEL",
+   "fo": true,
+   "close": 906.9,
+   "turnover_cr": 371.3,
+   "or_vol_norm": 140706.4,
+   "dma20": 895.92,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ADANIENT",
+   "fo": true,
+   "close": 2613.9,
+   "turnover_cr": 354.5,
+   "or_vol_norm": 140763.1,
+   "dma20": 2671.91,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CANBK",
+   "fo": true,
+   "close": 134.0,
+   "turnover_cr": 353.9,
+   "or_vol_norm": 1569862.55,
+   "dma20": 132.17,
+   "slip": 0.0005
+  },
+  {
+   "sym": "POLICYBZR",
+   "fo": true,
+   "close": 1209.0,
+   "turnover_cr": 353.6,
+   "or_vol_norm": 261322.9,
+   "dma20": 1099.46,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HINDUNILVR",
+   "fo": true,
+   "close": 2227.9,
+   "turnover_cr": 350.1,
+   "or_vol_norm": 68626.25,
+   "dma20": 2079.6,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BEL",
+   "fo": true,
+   "close": 420.9,
+   "turnover_cr": 347.6,
+   "or_vol_norm": 433235.5,
+   "dma20": 406.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "POLYCAB",
+   "fo": true,
+   "close": 7309.0,
+   "turnover_cr": 344.5,
+   "or_vol_norm": 26350.45,
+   "dma20": 7609.75,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NETWEB",
+   "fo": false,
+   "close": 4355.2,
+   "turnover_cr": 334.5,
+   "or_vol_norm": 117963.65,
+   "dma20": 4136.27,
+   "slip": 0.001
+  },
+  {
+   "sym": "BHEL",
+   "fo": true,
+   "close": 433.95,
+   "turnover_cr": 330.7,
+   "or_vol_norm": 400518.75,
+   "dma20": 430.35,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ATHERENERG",
+   "fo": true,
+   "close": 1936.7,
+   "turnover_cr": 330.3,
+   "or_vol_norm": 109020.05,
+   "dma20": 1922.11,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CUMMINSIND",
+   "fo": true,
+   "close": 4320.0,
+   "turnover_cr": 326.9,
+   "or_vol_norm": 36797.45,
+   "dma20": 4191.99,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ADANIGREEN",
+   "fo": true,
+   "close": 1205.0,
+   "turnover_cr": 325.9,
+   "or_vol_norm": 190012.9,
+   "dma20": 1348.58,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TDPOWERSYS",
+   "fo": false,
+   "close": 682.25,
+   "turnover_cr": 325.1,
+   "or_vol_norm": 935632.05,
+   "dma20": 630.95,
+   "slip": 0.001
+  },
+  {
+   "sym": "BANKBARODA",
+   "fo": true,
+   "close": 292.35,
+   "turnover_cr": 321.3,
+   "or_vol_norm": 644202.9,
+   "dma20": 276.3,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CUPID",
+   "fo": false,
+   "close": 453.75,
+   "turnover_cr": 318.9,
+   "or_vol_norm": 1980226.55,
+   "dma20": 385.77,
+   "slip": 0.001
+  },
+  {
+   "sym": "ANGELONE",
+   "fo": true,
+   "close": 384.5,
+   "turnover_cr": 310.3,
+   "or_vol_norm": 637267.2,
+   "dma20": 357.91,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TVSMOTOR",
+   "fo": true,
+   "close": 4365.0,
+   "turnover_cr": 310.3,
+   "or_vol_norm": 30550.05,
+   "dma20": 4489.64,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TMCV",
+   "fo": false,
+   "close": 424.8,
+   "turnover_cr": 307.6,
+   "or_vol_norm": 399806.95,
+   "dma20": 435.85,
+   "slip": 0.001
+  },
+  {
+   "sym": "ULTRACEMCO",
+   "fo": true,
+   "close": 12070.0,
+   "turnover_cr": 306.3,
+   "or_vol_norm": 8461.4,
+   "dma20": 12438.05,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LENSKART",
+   "fo": false,
+   "close": 719.6,
+   "turnover_cr": 302.7,
+   "or_vol_norm": 294061.65,
+   "dma20": 725.9,
+   "slip": 0.001
+  },
+  {
+   "sym": "NTPC",
+   "fo": true,
+   "close": 328.75,
+   "turnover_cr": 301.7,
+   "or_vol_norm": 239189.8,
+   "dma20": 323.47,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MUTHOOTFIN",
+   "fo": true,
+   "close": 2548.4,
+   "turnover_cr": 301.3,
+   "or_vol_norm": 81480.75,
+   "dma20": 2657.49,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SWIGGY",
+   "fo": true,
+   "close": 177.0,
+   "turnover_cr": 298.2,
+   "or_vol_norm": 845463.8,
+   "dma20": 184.27,
+   "slip": 0.0005
+  },
+  {
+   "sym": "UNIONBANK",
+   "fo": true,
+   "close": 212.2,
+   "turnover_cr": 297.5,
+   "or_vol_norm": 825255.55,
+   "dma20": 207.86,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ADANIPOWER",
+   "fo": true,
+   "close": 197.76,
+   "turnover_cr": 296.8,
+   "or_vol_norm": 1133851.6,
+   "dma20": 204.77,
+   "slip": 0.0005
+  },
+  {
+   "sym": "COALINDIA",
+   "fo": true,
+   "close": 390.5,
+   "turnover_cr": 288.6,
+   "or_vol_norm": 248719.0,
+   "dma20": 393.21,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MOTHERSON",
+   "fo": true,
+   "close": 167.0,
+   "turnover_cr": 285.3,
+   "or_vol_norm": 730397.9,
+   "dma20": 164.98,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CHOLAFIN",
+   "fo": true,
+   "close": 1716.8,
+   "turnover_cr": 283.1,
+   "or_vol_norm": 68616.65,
+   "dma20": 1820.7,
+   "slip": 0.0005
+  },
+  {
+   "sym": "FEDERALBNK",
+   "fo": true,
+   "close": 358.5,
+   "turnover_cr": 279.9,
+   "or_vol_norm": 375774.0,
+   "dma20": 359.46,
+   "slip": 0.0005
+  },
+  {
+   "sym": "POWERGRID",
+   "fo": true,
+   "close": 265.3,
+   "turnover_cr": 273.2,
+   "or_vol_norm": 481350.8,
+   "dma20": 264.36,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INDUSINDBK",
+   "fo": true,
+   "close": 932.0,
+   "turnover_cr": 267.3,
+   "or_vol_norm": 137029.05,
+   "dma20": 935.98,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GVT&D",
+   "fo": true,
+   "close": 4145.0,
+   "turnover_cr": 264.9,
+   "or_vol_norm": 42635.2,
+   "dma20": 4262.53,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MAXHEALTH",
+   "fo": true,
+   "close": 1088.7,
+   "turnover_cr": 263.0,
+   "or_vol_norm": 210547.8,
+   "dma20": 1030.21,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CGPOWER",
+   "fo": true,
+   "close": 810.0,
+   "turnover_cr": 262.9,
+   "or_vol_norm": 229440.1,
+   "dma20": 805.52,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PERSISTENT",
+   "fo": true,
+   "close": 6401.0,
+   "turnover_cr": 261.9,
+   "or_vol_norm": 25426.05,
+   "dma20": 6119.82,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TRENT",
+   "fo": true,
+   "close": 3321.1,
+   "turnover_cr": 258.0,
+   "or_vol_norm": 27618.15,
+   "dma20": 3254.24,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KAYNES",
+   "fo": true,
+   "close": 2723.0,
+   "turnover_cr": 248.3,
+   "or_vol_norm": 101436.5,
+   "dma20": 2942.89,
+   "slip": 0.0005
+  },
+  {
+   "sym": "JSWSTEEL",
+   "fo": true,
+   "close": 1346.9,
+   "turnover_cr": 247.2,
+   "or_vol_norm": 98913.6,
+   "dma20": 1330.48,
+   "slip": 0.0005
+  },
+  {
+   "sym": "JIOFIN",
+   "fo": true,
+   "close": 217.4,
+   "turnover_cr": 244.3,
+   "or_vol_norm": 606028.75,
+   "dma20": 224.65,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TMPV",
+   "fo": true,
+   "close": 260.65,
+   "turnover_cr": 244.3,
+   "or_vol_norm": 953594.6,
+   "dma20": 269.47,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TATAPOWER",
+   "fo": true,
+   "close": 329.0,
+   "turnover_cr": 243.9,
+   "or_vol_norm": 331730.95,
+   "dma20": 336.93,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CIPLA",
+   "fo": true,
+   "close": 1488.0,
+   "turnover_cr": 242.1,
+   "or_vol_norm": 40171.95,
+   "dma20": 1427.85,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ONGC",
+   "fo": true,
+   "close": 225.98,
+   "turnover_cr": 242.1,
+   "or_vol_norm": 543042.35,
+   "dma20": 225.21,
+   "slip": 0.0005
+  },
+  {
+   "sym": "VAML",
+   "fo": false,
+   "close": 412.85,
+   "turnover_cr": 237.1,
+   "or_vol_norm": 293900.2,
+   "dma20": 381.53,
+   "slip": 0.001
+  },
+  {
+   "sym": "VEDL",
+   "fo": true,
+   "close": 246.0,
+   "turnover_cr": 235.0,
+   "or_vol_norm": 699751.85,
+   "dma20": 247.16,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ADANIENSOL",
+   "fo": true,
+   "close": 1335.0,
+   "turnover_cr": 234.1,
+   "or_vol_norm": 141605.1,
+   "dma20": 1413.28,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MANAPPURAM",
+   "fo": true,
+   "close": 268.85,
+   "turnover_cr": 233.2,
+   "or_vol_norm": 781251.95,
+   "dma20": 286.09,
+   "slip": 0.0005
+  },
+  {
+   "sym": "IIFL",
+   "fo": false,
+   "close": 540.75,
+   "turnover_cr": 232.8,
+   "or_vol_norm": 907711.75,
+   "dma20": 609.1,
+   "slip": 0.001
+  },
+  {
+   "sym": "AUROPHARMA",
+   "fo": true,
+   "close": 1915.0,
+   "turnover_cr": 230.3,
+   "or_vol_norm": 41895.8,
+   "dma20": 1828.98,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NATIONALUM",
+   "fo": true,
+   "close": 305.85,
+   "turnover_cr": 230.0,
+   "or_vol_norm": 381175.3,
+   "dma20": 311.11,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DLF",
+   "fo": true,
+   "close": 786.0,
+   "turnover_cr": 226.5,
+   "or_vol_norm": 107985.9,
+   "dma20": 780.74,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PFC",
+   "fo": true,
+   "close": 324.9,
+   "turnover_cr": 226.0,
+   "or_vol_norm": 306392.3,
+   "dma20": 330.59,
+   "slip": 0.0005
+  },
+  {
+   "sym": "APARINDS",
+   "fo": true,
+   "close": 15424.0,
+   "turnover_cr": 218.6,
+   "or_vol_norm": 11175.3,
+   "dma20": 14518.8,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GRASIM",
+   "fo": true,
+   "close": 3075.0,
+   "turnover_cr": 218.3,
+   "or_vol_norm": 17505.45,
+   "dma20": 3115.1,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MAHABANK",
+   "fo": true,
+   "close": 98.9,
+   "turnover_cr": 217.9,
+   "or_vol_norm": 1374401.45,
+   "dma20": 95.53,
+   "slip": 0.0005
+  },
+  {
+   "sym": "WIPRO",
+   "fo": true,
+   "close": 200.9,
+   "turnover_cr": 215.8,
+   "or_vol_norm": 728115.9,
+   "dma20": 192.91,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NAVINFLUOR",
+   "fo": true,
+   "close": 11049.0,
+   "turnover_cr": 214.3,
+   "or_vol_norm": 10738.7,
+   "dma20": 10164.85,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DATAPATTNS",
+   "fo": true,
+   "close": 4390.0,
+   "turnover_cr": 212.3,
+   "or_vol_norm": 58992.1,
+   "dma20": 4217.52,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GAIL",
+   "fo": true,
+   "close": 196.41,
+   "turnover_cr": 210.7,
+   "or_vol_norm": 431367.5,
+   "dma20": 189.14,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CDSL",
+   "fo": true,
+   "close": 1416.0,
+   "turnover_cr": 210.4,
+   "or_vol_norm": 122436.3,
+   "dma20": 1424.4,
+   "slip": 0.0005
+  },
+  {
+   "sym": "IDFCFIRSTB",
+   "fo": true,
+   "close": 83.98,
+   "turnover_cr": 209.7,
+   "or_vol_norm": 1356320.7,
+   "dma20": 84.17,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BHARATFORG",
+   "fo": true,
+   "close": 1842.0,
+   "turnover_cr": 206.5,
+   "or_vol_norm": 38986.75,
+   "dma20": 1760.53,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ABB",
+   "fo": true,
+   "close": 7435.0,
+   "turnover_cr": 202.9,
+   "or_vol_norm": 23383.85,
+   "dma20": 7076.07,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ASIANPAINT",
+   "fo": true,
+   "close": 2553.0,
+   "turnover_cr": 202.9,
+   "or_vol_norm": 41541.7,
+   "dma20": 2568.66,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BANKINDIA",
+   "fo": true,
+   "close": 175.29,
+   "turnover_cr": 200.4,
+   "or_vol_norm": 772112.9,
+   "dma20": 158.85,
+   "slip": 0.0005
+  },
+  {
+   "sym": "WELCORP",
+   "fo": false,
+   "close": 2391.4,
+   "turnover_cr": 196.9,
+   "or_vol_norm": 55905.9,
+   "dma20": 2253.7,
+   "slip": 0.001
+  },
+  {
+   "sym": "SAIL",
+   "fo": true,
+   "close": 162.5,
+   "turnover_cr": 196.8,
+   "or_vol_norm": 654007.15,
+   "dma20": 165.87,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LICHSGFIN",
+   "fo": true,
+   "close": 612.55,
+   "turnover_cr": 194.8,
+   "or_vol_norm": 99666.4,
+   "dma20": 594.56,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DRREDDY",
+   "fo": true,
+   "close": 1437.0,
+   "turnover_cr": 193.9,
+   "or_vol_norm": 67437.75,
+   "dma20": 1387.26,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GLENMARK",
+   "fo": true,
+   "close": 2977.0,
+   "turnover_cr": 192.8,
+   "or_vol_norm": 47532.9,
+   "dma20": 2743.57,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SOLARINDS",
+   "fo": true,
+   "close": 19865.0,
+   "turnover_cr": 191.8,
+   "or_vol_norm": 6402.25,
+   "dma20": 19198.35,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KEI",
+   "fo": true,
+   "close": 3716.6,
+   "turnover_cr": 191.2,
+   "or_vol_norm": 26575.75,
+   "dma20": 3835.35,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HYUNDAI",
+   "fo": true,
+   "close": 1930.0,
+   "turnover_cr": 187.9,
+   "or_vol_norm": 42699.25,
+   "dma20": 2071.89,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MARICO",
+   "fo": true,
+   "close": 941.75,
+   "turnover_cr": 185.9,
+   "or_vol_norm": 62563.05,
+   "dma20": 920.83,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HINDZINC",
+   "fo": true,
+   "close": 552.8,
+   "turnover_cr": 185.8,
+   "or_vol_norm": 236072.5,
+   "dma20": 545.57,
+   "slip": 0.0005
+  },
+  {
+   "sym": "AMBER",
+   "fo": true,
+   "close": 6834.0,
+   "turnover_cr": 185.7,
+   "or_vol_norm": 25291.95,
+   "dma20": 6603.35,
+   "slip": 0.0005
+  },
+  {
+   "sym": "FORCEMOT",
+   "fo": true,
+   "close": 22720.0,
+   "turnover_cr": 183.9,
+   "or_vol_norm": 6669.7,
+   "dma20": 20617.05,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BRITANNIA",
+   "fo": true,
+   "close": 4944.0,
+   "turnover_cr": 183.5,
+   "or_vol_norm": 17008.25,
+   "dma20": 4877.23,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ACUTAAS",
+   "fo": true,
+   "close": 4337.0,
+   "turnover_cr": 182.3,
+   "or_vol_norm": 33636.8,
+   "dma20": 4018.91,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LODHA",
+   "fo": true,
+   "close": 1200.2,
+   "turnover_cr": 176.3,
+   "or_vol_norm": 112695.2,
+   "dma20": 1222.16,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HINDCOPPER",
+   "fo": false,
+   "close": 407.65,
+   "turnover_cr": 174.9,
+   "or_vol_norm": 537186.6,
+   "dma20": 419.99,
+   "slip": 0.001
+  },
+  {
+   "sym": "VBL",
+   "fo": true,
+   "close": 435.4,
+   "turnover_cr": 174.1,
+   "or_vol_norm": 177483.55,
+   "dma20": 431.24,
+   "slip": 0.0005
+  },
+  {
+   "sym": "AUBANK",
+   "fo": true,
+   "close": 971.8,
+   "turnover_cr": 173.6,
+   "or_vol_norm": 100027.4,
+   "dma20": 974.75,
+   "slip": 0.0005
+  },
+  {
+   "sym": "URBANCO",
+   "fo": false,
+   "close": 189.25,
+   "turnover_cr": 173.0,
+   "or_vol_norm": 801190.15,
+   "dma20": 174.25,
+   "slip": 0.001
+  },
+  {
+   "sym": "BAJAJFINSV",
+   "fo": true,
+   "close": 1799.2,
+   "turnover_cr": 172.8,
+   "or_vol_norm": 43712.25,
+   "dma20": 1856.04,
+   "slip": 0.0005
+  },
+  {
+   "sym": "IOC",
+   "fo": true,
+   "close": 145.0,
+   "turnover_cr": 171.9,
+   "or_vol_norm": 623866.9,
+   "dma20": 145.19,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MOTILALOFS",
+   "fo": true,
+   "close": 1223.9,
+   "turnover_cr": 169.9,
+   "or_vol_norm": 95143.35,
+   "dma20": 1211.14,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MPHASIS",
+   "fo": true,
+   "close": 2480.0,
+   "turnover_cr": 167.8,
+   "or_vol_norm": 69555.85,
+   "dma20": 2439.9,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HDFCAMC",
+   "fo": true,
+   "close": 2630.0,
+   "turnover_cr": 165.9,
+   "or_vol_norm": 28527.1,
+   "dma20": 2662.21,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INDIANB",
+   "fo": true,
+   "close": 927.3,
+   "turnover_cr": 164.2,
+   "or_vol_norm": 53940.55,
+   "dma20": 931.72,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NESTLEIND",
+   "fo": true,
+   "close": 1310.0,
+   "turnover_cr": 164.0,
+   "or_vol_norm": 50290.5,
+   "dma20": 1300.11,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CGCL",
+   "fo": false,
+   "close": 215.41,
+   "turnover_cr": 163.7,
+   "or_vol_norm": 262002.85,
+   "dma20": 232.88,
+   "slip": 0.001
+  },
+  {
+   "sym": "TORNTPHARM",
+   "fo": true,
+   "close": 5001.5,
+   "turnover_cr": 161.2,
+   "or_vol_norm": 12700.2,
+   "dma20": 4853.12,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SBILIFE",
+   "fo": true,
+   "close": 1832.0,
+   "turnover_cr": 160.4,
+   "or_vol_norm": 35583.9,
+   "dma20": 1820.51,
+   "slip": 0.0005
+  },
+  {
+   "sym": "RADICO",
+   "fo": true,
+   "close": 4652.0,
+   "turnover_cr": 158.5,
+   "or_vol_norm": 18340.4,
+   "dma20": 4628.19,
+   "slip": 0.0005
+  },
+  {
+   "sym": "WOCKPHARMA",
+   "fo": false,
+   "close": 2502.1,
+   "turnover_cr": 158.1,
+   "or_vol_norm": 76837.15,
+   "dma20": 2181.75,
+   "slip": 0.001
+  },
+  {
+   "sym": "HDFCLIFE",
+   "fo": true,
+   "close": 586.15,
+   "turnover_cr": 157.2,
+   "or_vol_norm": 122983.65,
+   "dma20": 585.39,
+   "slip": 0.0005
+  },
+  {
+   "sym": "OFSS",
+   "fo": true,
+   "close": 9744.0,
+   "turnover_cr": 155.7,
+   "or_vol_norm": 8772.95,
+   "dma20": 9730.73,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ENRIN",
+   "fo": true,
+   "close": 3285.0,
+   "turnover_cr": 155.1,
+   "or_vol_norm": 84884.3,
+   "dma20": 3096.15,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PHOENIXLTD",
+   "fo": true,
+   "close": 2200.0,
+   "turnover_cr": 153.4,
+   "or_vol_norm": 35186.85,
+   "dma20": 2239.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SONACOMS",
+   "fo": true,
+   "close": 979.0,
+   "turnover_cr": 152.7,
+   "or_vol_norm": 75348.3,
+   "dma20": 915.65,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SYRMA",
+   "fo": true,
+   "close": 1660.0,
+   "turnover_cr": 151.0,
+   "or_vol_norm": 88643.2,
+   "dma20": 1521.95,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BOSCHLTD",
+   "fo": true,
+   "close": 56300.0,
+   "turnover_cr": 148.6,
+   "or_vol_norm": 2177.85,
+   "dma20": 50839.5,
+   "slip": 0.0005
+  },
+  {
+   "sym": "COCHINSHIP",
+   "fo": true,
+   "close": 1135.5,
+   "turnover_cr": 148.5,
+   "or_vol_norm": 117565.3,
+   "dma20": 1151.2,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HINDPETRO",
+   "fo": true,
+   "close": 381.5,
+   "turnover_cr": 148.3,
+   "or_vol_norm": 189402.5,
+   "dma20": 385.93,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NYKAA",
+   "fo": true,
+   "close": 363.0,
+   "turnover_cr": 145.0,
+   "or_vol_norm": 137267.0,
+   "dma20": 358.53,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LUPIN",
+   "fo": true,
+   "close": 2100.1,
+   "turnover_cr": 142.3,
+   "or_vol_norm": 32156.9,
+   "dma20": 2032.32,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SAILIFE",
+   "fo": false,
+   "close": 1982.3,
+   "turnover_cr": 140.3,
+   "or_vol_norm": 173464.75,
+   "dma20": 1839.47,
+   "slip": 0.001
+  },
+  {
+   "sym": "BANDHANBNK",
+   "fo": true,
+   "close": 158.9,
+   "turnover_cr": 140.1,
+   "or_vol_norm": 518219.85,
+   "dma20": 168.99,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PIIND",
+   "fo": true,
+   "close": 1623.0,
+   "turnover_cr": 139.9,
+   "or_vol_norm": 50170.95,
+   "dma20": 1650.86,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GODREJPROP",
+   "fo": true,
+   "close": 1791.0,
+   "turnover_cr": 139.7,
+   "or_vol_norm": 30717.3,
+   "dma20": 1879.0,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LTM",
+   "fo": true,
+   "close": 4470.5,
+   "turnover_cr": 137.8,
+   "or_vol_norm": 36869.15,
+   "dma20": 4260.01,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MTARTECH",
+   "fo": false,
+   "close": 7012.0,
+   "turnover_cr": 137.7,
+   "or_vol_norm": 55941.9,
+   "dma20": 6081.93,
+   "slip": 0.001
+  },
+  {
+   "sym": "TATACONSUM",
+   "fo": true,
+   "close": 1137.4,
+   "turnover_cr": 136.2,
+   "or_vol_norm": 44395.25,
+   "dma20": 1123.23,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PRESTIGE",
+   "fo": true,
+   "close": 1752.8,
+   "turnover_cr": 135.3,
+   "or_vol_norm": 36498.75,
+   "dma20": 1717.62,
+   "slip": 0.0005
+  },
+  {
+   "sym": "UPL",
+   "fo": true,
+   "close": 556.1,
+   "turnover_cr": 134.7,
+   "or_vol_norm": 100210.3,
+   "dma20": 558.56,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PINELABS",
+   "fo": false,
+   "close": 173.52,
+   "turnover_cr": 134.6,
+   "or_vol_norm": 879057.1,
+   "dma20": 167.76,
+   "slip": 0.001
+  },
+  {
+   "sym": "RVNL",
+   "fo": true,
+   "close": 186.1,
+   "turnover_cr": 132.0,
+   "or_vol_norm": 592813.0,
+   "dma20": 192.59,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KARURVYSYA",
+   "fo": true,
+   "close": 348.0,
+   "turnover_cr": 130.7,
+   "or_vol_norm": 170735.5,
+   "dma20": 369.39,
+   "slip": 0.0005
+  },
+  {
+   "sym": "VOLTAS",
+   "fo": true,
+   "close": 1204.8,
+   "turnover_cr": 130.5,
+   "or_vol_norm": 70893.1,
+   "dma20": 1173.5,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NAUKRI",
+   "fo": true,
+   "close": 1232.0,
+   "turnover_cr": 128.9,
+   "or_vol_norm": 33667.85,
+   "dma20": 1193.97,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GMRAIRPORT",
+   "fo": true,
+   "close": 98.64,
+   "turnover_cr": 127.1,
+   "or_vol_norm": 641647.15,
+   "dma20": 101.21,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ZYDUSLIFE",
+   "fo": true,
+   "close": 1205.0,
+   "turnover_cr": 127.1,
+   "or_vol_norm": 45744.15,
+   "dma20": 1198.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PAGEIND",
+   "fo": true,
+   "close": 31895.0,
+   "turnover_cr": 123.3,
+   "or_vol_norm": 2396.55,
+   "dma20": 31976.75,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CHENNPETRO",
+   "fo": false,
+   "close": 1240.8,
+   "turnover_cr": 123.1,
+   "or_vol_norm": 84816.2,
+   "dma20": 1377.07,
+   "slip": 0.001
+  },
+  {
+   "sym": "AZAD",
+   "fo": false,
+   "close": 2601.2,
+   "turnover_cr": 122.9,
+   "or_vol_norm": 273801.2,
+   "dma20": 2441.14,
+   "slip": 0.001
+  },
+  {
+   "sym": "RBLBANK",
+   "fo": true,
+   "close": 416.8,
+   "turnover_cr": 122.9,
+   "or_vol_norm": 166574.55,
+   "dma20": 391.47,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BPCL",
+   "fo": true,
+   "close": 293.6,
+   "turnover_cr": 122.0,
+   "or_vol_norm": 232368.7,
+   "dma20": 305.83,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GRANULES",
+   "fo": false,
+   "close": 838.2,
+   "turnover_cr": 121.6,
+   "or_vol_norm": 60496.95,
+   "dma20": 819.34,
+   "slip": 0.001
+  },
+  {
+   "sym": "WELSPUNLIV",
+   "fo": false,
+   "close": 284.95,
+   "turnover_cr": 121.1,
+   "or_vol_norm": 405800.1,
+   "dma20": 268.41,
+   "slip": 0.001
+  },
+  {
+   "sym": "WAAREEENER",
+   "fo": true,
+   "close": 2344.0,
+   "turnover_cr": 120.5,
+   "or_vol_norm": 48436.0,
+   "dma20": 2419.97,
+   "slip": 0.0005
+  },
+  {
+   "sym": "UNOMINDA",
+   "fo": true,
+   "close": 1419.9,
+   "turnover_cr": 120.0,
+   "or_vol_norm": 53385.0,
+   "dma20": 1378.97,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PVRINOX",
+   "fo": false,
+   "close": 1695.6,
+   "turnover_cr": 119.9,
+   "or_vol_norm": 29669.55,
+   "dma20": 1657.46,
+   "slip": 0.001
+  },
+  {
+   "sym": "BDL",
+   "fo": true,
+   "close": 1130.0,
+   "turnover_cr": 117.4,
+   "or_vol_norm": 88016.2,
+   "dma20": 1071.57,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NAM-INDIA",
+   "fo": true,
+   "close": 977.55,
+   "turnover_cr": 117.1,
+   "or_vol_norm": 42270.05,
+   "dma20": 1037.82,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PIDILITIND",
+   "fo": true,
+   "close": 1552.9,
+   "turnover_cr": 116.5,
+   "or_vol_norm": 35142.85,
+   "dma20": 1576.56,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INDUSTOWER",
+   "fo": true,
+   "close": 382.85,
+   "turnover_cr": 115.5,
+   "or_vol_norm": 106801.1,
+   "dma20": 385.05,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LGEINDIA",
+   "fo": false,
+   "close": 1733.2,
+   "turnover_cr": 113.4,
+   "or_vol_norm": 696989.0,
+   "dma20": 1748.58,
+   "slip": 0.001
+  },
+  {
+   "sym": "HAVELLS",
+   "fo": true,
+   "close": 1109.8,
+   "turnover_cr": 111.3,
+   "or_vol_norm": 39662.3,
+   "dma20": 1155.28,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ABCAPITAL",
+   "fo": true,
+   "close": 414.0,
+   "turnover_cr": 111.0,
+   "or_vol_norm": 237657.8,
+   "dma20": 413.27,
+   "slip": 0.0005
+  },
+  {
+   "sym": "FORTIS",
+   "fo": true,
+   "close": 871.0,
+   "turnover_cr": 110.6,
+   "or_vol_norm": 76630.85,
+   "dma20": 812.16,
+   "slip": 0.0005
+  },
+  {
+   "sym": "IREDA",
+   "fo": false,
+   "close": 122.27,
+   "turnover_cr": 110.5,
+   "or_vol_norm": 1295677.1,
+   "dma20": 123.0,
+   "slip": 0.001
+  },
+  {
+   "sym": "PPLPHARMA",
+   "fo": false,
+   "close": 255.08,
+   "turnover_cr": 108.6,
+   "or_vol_norm": 813393.35,
+   "dma20": 242.68,
+   "slip": 0.001
+  },
+  {
+   "sym": "GODREJCP",
+   "fo": true,
+   "close": 925.0,
+   "turnover_cr": 107.3,
+   "or_vol_norm": 49215.5,
+   "dma20": 908.54,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BIOCON",
+   "fo": true,
+   "close": 380.1,
+   "turnover_cr": 106.7,
+   "or_vol_norm": 107448.3,
+   "dma20": 366.79,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CAMS",
+   "fo": true,
+   "close": 727.8,
+   "turnover_cr": 106.6,
+   "or_vol_norm": 97996.25,
+   "dma20": 726.91,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MFSL",
+   "fo": true,
+   "close": 1387.0,
+   "turnover_cr": 106.6,
+   "or_vol_norm": 39953.7,
+   "dma20": 1394.16,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MAZDOCK",
+   "fo": true,
+   "close": 1940.0,
+   "turnover_cr": 105.8,
+   "or_vol_norm": 45652.15,
+   "dma20": 1877.18,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MANKIND",
+   "fo": true,
+   "close": 2750.0,
+   "turnover_cr": 103.8,
+   "or_vol_norm": 26894.35,
+   "dma20": 2670.7,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DELHIVERY",
+   "fo": true,
+   "close": 463.9,
+   "turnover_cr": 102.5,
+   "or_vol_norm": 114807.8,
+   "dma20": 452.24,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ICICIAMC",
+   "fo": false,
+   "close": 2864.9,
+   "turnover_cr": 101.9,
+   "or_vol_norm": 7822.1,
+   "dma20": 2965.98,
+   "slip": 0.001
+  },
+  {
+   "sym": "PFOCUS",
+   "fo": false,
+   "close": 232.87,
+   "turnover_cr": 100.7,
+   "or_vol_norm": 141009.6,
+   "dma20": 253.7,
+   "slip": 0.001
+  },
+  {
+   "sym": "NMDC",
+   "fo": true,
+   "close": 67.8,
+   "turnover_cr": 100.3,
+   "or_vol_norm": 805136.45,
+   "dma20": 68.81,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CUB",
+   "fo": true,
+   "close": 219.0,
+   "turnover_cr": 98.7,
+   "or_vol_norm": 294034.7,
+   "dma20": 232.13,
+   "slip": 0.0005
+  },
+  {
+   "sym": "RECLTD",
+   "fo": true,
+   "close": 296.0,
+   "turnover_cr": 97.7,
+   "or_vol_norm": 146668.05,
+   "dma20": 298.69,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LTF",
+   "fo": true,
+   "close": 262.85,
+   "turnover_cr": 95.9,
+   "or_vol_norm": 273146.65,
+   "dma20": 274.93,
+   "slip": 0.0005
+  },
+  {
+   "sym": "AEGISLOG",
+   "fo": false,
+   "close": 1408.6,
+   "turnover_cr": 94.5,
+   "or_vol_norm": 66176.25,
+   "dma20": 1248.9,
+   "slip": 0.001
+  },
+  {
+   "sym": "GESHIP",
+   "fo": false,
+   "close": 1722.7,
+   "turnover_cr": 92.5,
+   "or_vol_norm": 35734.4,
+   "dma20": 1551.35,
+   "slip": 0.001
+  },
+  {
+   "sym": "OBEROIRLTY",
+   "fo": true,
+   "close": 1910.0,
+   "turnover_cr": 92.3,
+   "or_vol_norm": 21288.9,
+   "dma20": 1854.62,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DMART",
+   "fo": true,
+   "close": 3512.0,
+   "turnover_cr": 92.1,
+   "or_vol_norm": 16620.4,
+   "dma20": 3505.96,
+   "slip": 0.0005
+  },
+  {
+   "sym": "JINDALSTEL",
+   "fo": true,
+   "close": 1110.0,
+   "turnover_cr": 91.9,
+   "or_vol_norm": 32252.6,
+   "dma20": 1133.22,
+   "slip": 0.0005
+  },
+  {
+   "sym": "RRKABEL",
+   "fo": false,
+   "close": 1652.5,
+   "turnover_cr": 91.8,
+   "or_vol_norm": 34187.05,
+   "dma20": 1825.12,
+   "slip": 0.001
+  },
+  {
+   "sym": "IRFC",
+   "fo": true,
+   "close": 80.0,
+   "turnover_cr": 89.8,
+   "or_vol_norm": 1029183.65,
+   "dma20": 82.2,
+   "slip": 0.0005
+  },
+  {
+   "sym": "360ONE",
+   "fo": true,
+   "close": 1228.0,
+   "turnover_cr": 89.5,
+   "or_vol_norm": 28912.5,
+   "dma20": 1198.3,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SANSERA",
+   "fo": false,
+   "close": 5132.6,
+   "turnover_cr": 88.6,
+   "or_vol_norm": 12402.85,
+   "dma20": 4767.31,
+   "slip": 0.001
+  },
+  {
+   "sym": "PETRONET",
+   "fo": true,
+   "close": 336.9,
+   "turnover_cr": 88.1,
+   "or_vol_norm": 113086.8,
+   "dma20": 329.11,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HEGAM",
+   "fo": false,
+   "close": 366.2,
+   "turnover_cr": 87.9,
+   "or_vol_norm": 518150.35,
+   "dma20": 296.07,
+   "slip": 0.001
+  },
+  {
+   "sym": "NEULANDLAB",
+   "fo": false,
+   "close": 22220.0,
+   "turnover_cr": 87.7,
+   "or_vol_norm": 2666.9,
+   "dma20": 21123.95,
+   "slip": 0.001
+  },
+  {
+   "sym": "OIL",
+   "fo": true,
+   "close": 433.65,
+   "turnover_cr": 87.3,
+   "or_vol_norm": 88698.2,
+   "dma20": 436.16,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TATACHEM",
+   "fo": false,
+   "close": 693.85,
+   "turnover_cr": 86.6,
+   "or_vol_norm": 359204.4,
+   "dma20": 647.95,
+   "slip": 0.001
+  },
+  {
+   "sym": "ITCHOTELS",
+   "fo": false,
+   "close": 196.99,
+   "turnover_cr": 86.5,
+   "or_vol_norm": 1035795.0,
+   "dma20": 185.03,
+   "slip": 0.001
+  },
+  {
+   "sym": "PATANJALI",
+   "fo": true,
+   "close": 400.8,
+   "turnover_cr": 85.2,
+   "or_vol_norm": 269908.1,
+   "dma20": 406.93,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ASTERDM",
+   "fo": false,
+   "close": 767.0,
+   "turnover_cr": 84.6,
+   "or_vol_norm": 57811.5,
+   "dma20": 750.63,
+   "slip": 0.001
+  },
+  {
+   "sym": "GLAND",
+   "fo": false,
+   "close": 3452.3,
+   "turnover_cr": 83.4,
+   "or_vol_norm": 34261.9,
+   "dma20": 3351.39,
+   "slip": 0.001
+  },
+  {
+   "sym": "ENGINERSIN",
+   "fo": false,
+   "close": 302.1,
+   "turnover_cr": 83.3,
+   "or_vol_norm": 416609.3,
+   "dma20": 303.11,
+   "slip": 0.001
+  },
+  {
+   "sym": "SIEMENS",
+   "fo": true,
+   "close": 3672.0,
+   "turnover_cr": 83.1,
+   "or_vol_norm": 16558.6,
+   "dma20": 3635.61,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HONASA",
+   "fo": false,
+   "close": 542.4,
+   "turnover_cr": 82.4,
+   "or_vol_norm": 185779.05,
+   "dma20": 519.73,
+   "slip": 0.001
+  },
+  {
+   "sym": "M&MFIN",
+   "fo": false,
+   "close": 276.8,
+   "turnover_cr": 80.6,
+   "or_vol_norm": 106263.1,
+   "dma20": 284.5,
+   "slip": 0.001
+  },
+  {
+   "sym": "ICICIGI",
+   "fo": true,
+   "close": 1695.0,
+   "turnover_cr": 80.5,
+   "or_vol_norm": 17599.95,
+   "dma20": 1702.65,
+   "slip": 0.0005
+  },
+  {
+   "sym": "FINCABLES",
+   "fo": false,
+   "close": 1174.2,
+   "turnover_cr": 77.9,
+   "or_vol_norm": 116270.1,
+   "dma20": 1201.19,
+   "slip": 0.001
+  },
+  {
+   "sym": "ICICILIFE",
+   "fo": true,
+   "close": 472.0,
+   "turnover_cr": 77.6,
+   "or_vol_norm": 103089.25,
+   "dma20": 464.95,
+   "slip": 0.0005
+  },
+  {
+   "sym": "AMBUJACEM",
+   "fo": true,
+   "close": 367.1,
+   "turnover_cr": 77.3,
+   "or_vol_norm": 114909.15,
+   "dma20": 386.16,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PREMIERENE",
+   "fo": true,
+   "close": 820.1,
+   "turnover_cr": 77.2,
+   "or_vol_norm": 54274.05,
+   "dma20": 839.5,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PWL",
+   "fo": false,
+   "close": 138.29,
+   "turnover_cr": 77.1,
+   "or_vol_norm": 673433.25,
+   "dma20": 133.89,
+   "slip": 0.001
+  },
+  {
+   "sym": "REDINGTON",
+   "fo": false,
+   "close": 324.8,
+   "turnover_cr": 77.0,
+   "or_vol_norm": 244978.7,
+   "dma20": 331.92,
+   "slip": 0.001
+  },
+  {
+   "sym": "JSWENERGY",
+   "fo": true,
+   "close": 490.0,
+   "turnover_cr": 74.6,
+   "or_vol_norm": 80969.15,
+   "dma20": 504.43,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DABUR",
+   "fo": true,
+   "close": 408.0,
+   "turnover_cr": 74.3,
+   "or_vol_norm": 137640.0,
+   "dma20": 397.31,
+   "slip": 0.0005
+  },
+  {
+   "sym": "POONAWALLA",
+   "fo": false,
+   "close": 507.0,
+   "turnover_cr": 74.1,
+   "or_vol_norm": 73491.8,
+   "dma20": 499.14,
+   "slip": 0.001
+  },
+  {
+   "sym": "GRSE",
+   "fo": false,
+   "close": 2205.4,
+   "turnover_cr": 73.4,
+   "or_vol_norm": 39669.95,
+   "dma20": 2146.31,
+   "slip": 0.001
+  },
+  {
+   "sym": "NHPC",
+   "fo": true,
+   "close": 78.99,
+   "turnover_cr": 71.2,
+   "or_vol_norm": 620008.9,
+   "dma20": 77.33,
+   "slip": 0.0005
+  },
+  {
+   "sym": "UNITDSPR",
+   "fo": true,
+   "close": 1477.0,
+   "turnover_cr": 70.2,
+   "or_vol_norm": 24662.35,
+   "dma20": 1455.05,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TATAELXSI",
+   "fo": true,
+   "close": 4071.0,
+   "turnover_cr": 68.3,
+   "or_vol_norm": 20474.9,
+   "dma20": 3831.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CROMPTON",
+   "fo": true,
+   "close": 195.81,
+   "turnover_cr": 68.2,
+   "or_vol_norm": 418826.15,
+   "dma20": 211.65,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KFINTECH",
+   "fo": true,
+   "close": 972.0,
+   "turnover_cr": 68.1,
+   "or_vol_norm": 46358.3,
+   "dma20": 952.75,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BELRISE",
+   "fo": false,
+   "close": 239.58,
+   "turnover_cr": 67.9,
+   "or_vol_norm": 809457.7,
+   "dma20": 233.76,
+   "slip": 0.001
+  },
+  {
+   "sym": "ZEEL",
+   "fo": false,
+   "close": 68.95,
+   "turnover_cr": 67.9,
+   "or_vol_norm": 1781632.65,
+   "dma20": 69.31,
+   "slip": 0.001
+  },
+  {
+   "sym": "INOXWIND",
+   "fo": true,
+   "close": 51.21,
+   "turnover_cr": 67.7,
+   "or_vol_norm": 1501546.35,
+   "dma20": 57.28,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MRPL",
+   "fo": false,
+   "close": 163.86,
+   "turnover_cr": 67.1,
+   "or_vol_norm": 334239.65,
+   "dma20": 170.82,
+   "slip": 0.001
+  },
+  {
+   "sym": "ANURAS",
+   "fo": false,
+   "close": 1394.9,
+   "turnover_cr": 67.0,
+   "or_vol_norm": 14977.65,
+   "dma20": 1308.67,
+   "slip": 0.001
+  },
+  {
+   "sym": "ALKEM",
+   "fo": true,
+   "close": 5082.5,
+   "turnover_cr": 66.6,
+   "or_vol_norm": 6322.4,
+   "dma20": 5195.75,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BLUESTARCO",
+   "fo": true,
+   "close": 1759.2,
+   "turnover_cr": 65.2,
+   "or_vol_norm": 44603.1,
+   "dma20": 1697.14,
+   "slip": 0.0005
+  },
+  {
+   "sym": "KIRLOSENG",
+   "fo": false,
+   "close": 1713.9,
+   "turnover_cr": 65.1,
+   "or_vol_norm": 29453.15,
+   "dma20": 1703.24,
+   "slip": 0.001
+  },
+  {
+   "sym": "BBOX",
+   "fo": false,
+   "close": 1046.65,
+   "turnover_cr": 64.8,
+   "or_vol_norm": 111388.25,
+   "dma20": 890.69,
+   "slip": 0.001
+  },
+  {
+   "sym": "CARTRADE",
+   "fo": false,
+   "close": 2543.7,
+   "turnover_cr": 64.2,
+   "or_vol_norm": 14608.65,
+   "dma20": 2601.79,
+   "slip": 0.001
+  },
+  {
+   "sym": "PNBHOUSING",
+   "fo": true,
+   "close": 1148.9,
+   "turnover_cr": 63.8,
+   "or_vol_norm": 22386.45,
+   "dma20": 1148.63,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TIINDIA",
+   "fo": true,
+   "close": 2249.7,
+   "turnover_cr": 63.7,
+   "or_vol_norm": 15858.7,
+   "dma20": 2246.97,
+   "slip": 0.0005
+  },
+  {
+   "sym": "THERMAX",
+   "fo": false,
+   "close": 2745.7,
+   "turnover_cr": 62.2,
+   "or_vol_norm": 34538.0,
+   "dma20": 2729.68,
+   "slip": 0.001
+  },
+  {
+   "sym": "PGEL",
+   "fo": true,
+   "close": 563.7,
+   "turnover_cr": 61.2,
+   "or_vol_norm": 93548.0,
+   "dma20": 565.76,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BEML",
+   "fo": false,
+   "close": 2435.4,
+   "turnover_cr": 60.4,
+   "or_vol_norm": 42815.9,
+   "dma20": 2162.65,
+   "slip": 0.001
+  },
+  {
+   "sym": "SAMMAANCAP",
+   "fo": false,
+   "close": 119.65,
+   "turnover_cr": 59.6,
+   "or_vol_norm": 411971.8,
+   "dma20": 127.05,
+   "slip": 0.001
+  },
+  {
+   "sym": "JUBLFOOD",
+   "fo": true,
+   "close": 410.8,
+   "turnover_cr": 59.3,
+   "or_vol_norm": 55750.05,
+   "dma20": 427.17,
+   "slip": 0.0005
+  },
+  {
+   "sym": "APTUS",
+   "fo": false,
+   "close": 175.92,
+   "turnover_cr": 59.1,
+   "or_vol_norm": 239477.4,
+   "dma20": 182.9,
+   "slip": 0.001
+  },
+  {
+   "sym": "LLOYDSME",
+   "fo": false,
+   "close": 1512.8,
+   "turnover_cr": 58.4,
+   "or_vol_norm": 21419.05,
+   "dma20": 1660.44,
+   "slip": 0.001
+  },
+  {
+   "sym": "VMM",
+   "fo": true,
+   "close": 87.92,
+   "turnover_cr": 58.1,
+   "or_vol_norm": 284118.55,
+   "dma20": 93.86,
+   "slip": 0.0005
+  },
+  {
+   "sym": "IFCI",
+   "fo": false,
+   "close": 54.23,
+   "turnover_cr": 57.2,
+   "or_vol_norm": 1086664.15,
+   "dma20": 59.23,
+   "slip": 0.001
+  },
+  {
+   "sym": "CPPLUS",
+   "fo": false,
+   "close": 4225.6,
+   "turnover_cr": 56.9,
+   "or_vol_norm": 21443.5,
+   "dma20": 4164.98,
+   "slip": 0.001
+  },
+  {
+   "sym": "RKFORGE",
+   "fo": false,
+   "close": 820.25,
+   "turnover_cr": 56.1,
+   "or_vol_norm": 84060.75,
+   "dma20": 774.42,
+   "slip": 0.001
+  },
+  {
+   "sym": "LALPATHLAB",
+   "fo": false,
+   "close": 2006.6,
+   "turnover_cr": 55.9,
+   "or_vol_norm": 14354.6,
+   "dma20": 2000.46,
+   "slip": 0.001
+  },
+  {
+   "sym": "ABDL",
+   "fo": false,
+   "close": 859.5,
+   "turnover_cr": 55.5,
+   "or_vol_norm": 65610.95,
+   "dma20": 808.78,
+   "slip": 0.001
+  },
+  {
+   "sym": "SRF",
+   "fo": true,
+   "close": 2622.6,
+   "turnover_cr": 55.5,
+   "or_vol_norm": 7080.0,
+   "dma20": 2529.84,
+   "slip": 0.0005
+  },
+  {
+   "sym": "IGIL",
+   "fo": false,
+   "close": 486.15,
+   "turnover_cr": 55.2,
+   "or_vol_norm": 130723.75,
+   "dma20": 447.87,
+   "slip": 0.001
+  },
+  {
+   "sym": "JSWINFRA",
+   "fo": false,
+   "close": 345.05,
+   "turnover_cr": 54.6,
+   "or_vol_norm": 96895.8,
+   "dma20": 346.72,
+   "slip": 0.001
+  },
+  {
+   "sym": "EMCURE",
+   "fo": false,
+   "close": 2231.2,
+   "turnover_cr": 54.5,
+   "or_vol_norm": 329803.65,
+   "dma20": 2293.12,
+   "slip": 0.001
+  },
+  {
+   "sym": "KPITTECH",
+   "fo": true,
+   "close": 547.9,
+   "turnover_cr": 54.3,
+   "or_vol_norm": 110207.25,
+   "dma20": 529.87,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PTCIL",
+   "fo": false,
+   "close": 26610.0,
+   "turnover_cr": 53.5,
+   "or_vol_norm": 1218.6,
+   "dma20": 25000.5,
+   "slip": 0.001
+  },
+  {
+   "sym": "EXIDEIND",
+   "fo": false,
+   "close": 369.25,
+   "turnover_cr": 52.1,
+   "or_vol_norm": 230017.8,
+   "dma20": 385.0,
+   "slip": 0.001
+  },
+  {
+   "sym": "HBLENGINE",
+   "fo": false,
+   "close": 735.55,
+   "turnover_cr": 51.9,
+   "or_vol_norm": 77543.95,
+   "dma20": 771.27,
+   "slip": 0.001
+  },
+  {
+   "sym": "PIRAMALFIN",
+   "fo": false,
+   "close": 1825.7,
+   "turnover_cr": 51.9,
+   "or_vol_norm": 10073.75,
+   "dma20": 1997.31,
+   "slip": 0.001
+  },
+  {
+   "sym": "GRAPHITE",
+   "fo": false,
+   "close": 818.95,
+   "turnover_cr": 51.4,
+   "or_vol_norm": 41949.55,
+   "dma20": 793.72,
+   "slip": 0.001
+  },
+  {
+   "sym": "IEX",
+   "fo": false,
+   "close": 109.33,
+   "turnover_cr": 50.2,
+   "or_vol_norm": 520238.05,
+   "dma20": 112.11,
+   "slip": 0.001
+  },
+  {
+   "sym": "LEMONTREE",
+   "fo": false,
+   "close": 125.07,
+   "turnover_cr": 48.9,
+   "or_vol_norm": 319072.0,
+   "dma20": 123.4,
+   "slip": 0.002
+  },
+  {
+   "sym": "NBCC",
+   "fo": true,
+   "close": 73.8,
+   "turnover_cr": 48.9,
+   "or_vol_norm": 485945.3,
+   "dma20": 77.3,
+   "slip": 0.0005
+  },
+  {
+   "sym": "TENNIND",
+   "fo": false,
+   "close": 450.05,
+   "turnover_cr": 48.8,
+   "or_vol_norm": 35046.5,
+   "dma20": 443.98,
+   "slip": 0.002
+  },
+  {
+   "sym": "ASTRAL",
+   "fo": true,
+   "close": 1227.2,
+   "turnover_cr": 48.7,
+   "or_vol_norm": 64944.85,
+   "dma20": 1253.33,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ZENTEC",
+   "fo": false,
+   "close": 1929.1,
+   "turnover_cr": 48.3,
+   "or_vol_norm": 41725.2,
+   "dma20": 1785.94,
+   "slip": 0.002
+  },
+  {
+   "sym": "JYOTICNC",
+   "fo": false,
+   "close": 1183.5,
+   "turnover_cr": 48.0,
+   "or_vol_norm": 23616.95,
+   "dma20": 1074.29,
+   "slip": 0.002
+  },
+  {
+   "sym": "TITAGARH",
+   "fo": false,
+   "close": 730.55,
+   "turnover_cr": 48.0,
+   "or_vol_norm": 97468.85,
+   "dma20": 734.96,
+   "slip": 0.002
+  },
+  {
+   "sym": "HSCL",
+   "fo": false,
+   "close": 564.0,
+   "turnover_cr": 47.3,
+   "or_vol_norm": 65561.7,
+   "dma20": 554.07,
+   "slip": 0.002
+  },
+  {
+   "sym": "IPCALAB",
+   "fo": false,
+   "close": 1798.8,
+   "turnover_cr": 47.1,
+   "or_vol_norm": 11898.7,
+   "dma20": 1842.88,
+   "slip": 0.002
+  },
+  {
+   "sym": "SBICARD",
+   "fo": true,
+   "close": 562.55,
+   "turnover_cr": 47.0,
+   "or_vol_norm": 40701.4,
+   "dma20": 575.64,
+   "slip": 0.0005
+  },
+  {
+   "sym": "NATCOPHARM",
+   "fo": false,
+   "close": 813.35,
+   "turnover_cr": 46.9,
+   "or_vol_norm": 85465.2,
+   "dma20": 810.31,
+   "slip": 0.002
+  },
+  {
+   "sym": "GODFRYPHLP",
+   "fo": true,
+   "close": 1772.0,
+   "turnover_cr": 45.6,
+   "or_vol_norm": 39692.7,
+   "dma20": 1795.51,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MRF",
+   "fo": false,
+   "close": 128815.0,
+   "turnover_cr": 45.5,
+   "or_vol_norm": 354.75,
+   "dma20": 128916.75,
+   "slip": 0.002
+  },
+  {
+   "sym": "EMMVEE",
+   "fo": false,
+   "close": 264.75,
+   "turnover_cr": 45.3,
+   "or_vol_norm": 100041.6,
+   "dma20": 267.16,
+   "slip": 0.002
+  },
+  {
+   "sym": "NUVAMA",
+   "fo": false,
+   "close": 1799.0,
+   "turnover_cr": 44.7,
+   "or_vol_norm": 24390.35,
+   "dma20": 1839.94,
+   "slip": 0.002
+  },
+  {
+   "sym": "KPRMILL",
+   "fo": false,
+   "close": 1212.2,
+   "turnover_cr": 44.3,
+   "or_vol_norm": 17918.85,
+   "dma20": 1192.01,
+   "slip": 0.002
+  },
+  {
+   "sym": "COLPAL",
+   "fo": true,
+   "close": 1730.0,
+   "turnover_cr": 43.9,
+   "or_vol_norm": 16713.6,
+   "dma20": 1747.83,
+   "slip": 0.0005
+  },
+  {
+   "sym": "FLUOROCHEM",
+   "fo": false,
+   "close": 5397.4,
+   "turnover_cr": 43.7,
+   "or_vol_norm": 5951.95,
+   "dma20": 4863.69,
+   "slip": 0.002
+  },
+  {
+   "sym": "J&KBANK",
+   "fo": false,
+   "close": 145.84,
+   "turnover_cr": 43.4,
+   "or_vol_norm": 279836.95,
+   "dma20": 145.28,
+   "slip": 0.002
+  },
+  {
+   "sym": "LTTS",
+   "fo": false,
+   "close": 4503.9,
+   "turnover_cr": 43.0,
+   "or_vol_norm": 9685.7,
+   "dma20": 4255.28,
+   "slip": 0.002
+  },
+  {
+   "sym": "ANTHEM",
+   "fo": false,
+   "close": 1101.6,
+   "turnover_cr": 42.8,
+   "or_vol_norm": 32950.2,
+   "dma20": 974.39,
+   "slip": 0.002
+  },
+  {
+   "sym": "CRAFTSMAN",
+   "fo": false,
+   "close": 12397.0,
+   "turnover_cr": 42.7,
+   "or_vol_norm": 1616.3,
+   "dma20": 11580.9,
+   "slip": 0.002
+  },
+  {
+   "sym": "ANANDRATHI",
+   "fo": true,
+   "close": 2440.0,
+   "turnover_cr": 42.5,
+   "or_vol_norm": 10454.45,
+   "dma20": 2396.95,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ANANTRAJ",
+   "fo": false,
+   "close": 454.6,
+   "turnover_cr": 42.5,
+   "or_vol_norm": 99679.2,
+   "dma20": 454.68,
+   "slip": 0.002
+  },
+  {
+   "sym": "CYIENT",
+   "fo": false,
+   "close": 1384.8,
+   "turnover_cr": 42.0,
+   "or_vol_norm": 80018.15,
+   "dma20": 1168.34,
+   "slip": 0.002
+  },
+  {
+   "sym": "BAJAJHLDNG",
+   "fo": false,
+   "close": 11603.0,
+   "turnover_cr": 41.8,
+   "or_vol_norm": 2831.95,
+   "dma20": 11620.25,
+   "slip": 0.002
+  },
+  {
+   "sym": "BSOFT",
+   "fo": false,
+   "close": 301.25,
+   "turnover_cr": 41.3,
+   "or_vol_norm": 216929.0,
+   "dma20": 307.56,
+   "slip": 0.002
+  },
+  {
+   "sym": "CREDITACC",
+   "fo": false,
+   "close": 930.4,
+   "turnover_cr": 41.3,
+   "or_vol_norm": 22215.3,
+   "dma20": 1023.22,
+   "slip": 0.002
+  },
+  {
+   "sym": "SCI",
+   "fo": false,
+   "close": 248.48,
+   "turnover_cr": 41.2,
+   "or_vol_norm": 165449.9,
+   "dma20": 256.73,
+   "slip": 0.002
+  },
+  {
+   "sym": "KEC",
+   "fo": false,
+   "close": 283.75,
+   "turnover_cr": 41.1,
+   "or_vol_norm": 289650.0,
+   "dma20": 308.77,
+   "slip": 0.002
+  },
+  {
+   "sym": "IRCTC",
+   "fo": false,
+   "close": 445.65,
+   "turnover_cr": 41.0,
+   "or_vol_norm": 97997.4,
+   "dma20": 452.97,
+   "slip": 0.002
+  },
+  {
+   "sym": "TATACAP",
+   "fo": false,
+   "close": 334.8,
+   "turnover_cr": 41.0,
+   "or_vol_norm": 49789.85,
+   "dma20": 346.36,
+   "slip": 0.002
+  },
+  {
+   "sym": "AETHER",
+   "fo": false,
+   "close": 1878.9,
+   "turnover_cr": 40.1,
+   "or_vol_norm": 20602.65,
+   "dma20": 1718.69,
+   "slip": 0.002
+  },
+  {
+   "sym": "COHANCE",
+   "fo": false,
+   "close": 549.35,
+   "turnover_cr": 40.1,
+   "or_vol_norm": 74000.7,
+   "dma20": 479.27,
+   "slip": 0.002
+  },
+  {
+   "sym": "HUDCO",
+   "fo": false,
+   "close": 151.04,
+   "turnover_cr": 40.1,
+   "or_vol_norm": 328974.1,
+   "dma20": 159.76,
+   "slip": 0.002
+  },
+  {
+   "sym": "SUPREMEIND",
+   "fo": true,
+   "close": 3160.2,
+   "turnover_cr": 39.5,
+   "or_vol_norm": 5883.75,
+   "dma20": 3230.12,
+   "slip": 0.0005
+  },
+  {
+   "sym": "COROMANDEL",
+   "fo": true,
+   "close": 1985.2,
+   "turnover_cr": 37.1,
+   "or_vol_norm": 7120.95,
+   "dma20": 1955.15,
+   "slip": 0.0005
+  },
+  {
+   "sym": "INTELLECT",
+   "fo": false,
+   "close": 589.7,
+   "turnover_cr": 37.0,
+   "or_vol_norm": 82272.8,
+   "dma20": 549.54,
+   "slip": 0.002
+  },
+  {
+   "sym": "CONCOR",
+   "fo": true,
+   "close": 411.0,
+   "turnover_cr": 36.9,
+   "or_vol_norm": 36087.25,
+   "dma20": 430.96,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DEEPAKFERT",
+   "fo": false,
+   "close": 1512.0,
+   "turnover_cr": 36.5,
+   "or_vol_norm": 63321.65,
+   "dma20": 1401.83,
+   "slip": 0.002
+  },
+  {
+   "sym": "PRIVISCL",
+   "fo": false,
+   "close": 3894.5,
+   "turnover_cr": 36.5,
+   "or_vol_norm": 8397.75,
+   "dma20": 3568.96,
+   "slip": 0.002
+  },
+  {
+   "sym": "TATACOMM",
+   "fo": false,
+   "close": 1760.5,
+   "turnover_cr": 35.7,
+   "or_vol_norm": 8867.05,
+   "dma20": 1744.42,
+   "slip": 0.002
+  },
+  {
+   "sym": "KAJARIACER",
+   "fo": false,
+   "close": 1203.0,
+   "turnover_cr": 35.5,
+   "or_vol_norm": 17322.25,
+   "dma20": 1203.54,
+   "slip": 0.002
+  },
+  {
+   "sym": "FIRSTCRY",
+   "fo": false,
+   "close": 164.35,
+   "turnover_cr": 35.2,
+   "or_vol_norm": 456309.4,
+   "dma20": 166.79,
+   "slip": 0.002
+  },
+  {
+   "sym": "SCHAEFFLER",
+   "fo": false,
+   "close": 3683.2,
+   "turnover_cr": 35.0,
+   "or_vol_norm": 4604.05,
+   "dma20": 3636.06,
+   "slip": 0.002
+  },
+  {
+   "sym": "SHREECEM",
+   "fo": true,
+   "close": 24000.0,
+   "turnover_cr": 35.0,
+   "or_vol_norm": 570.0,
+   "dma20": 25040.5,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ONESOURCE",
+   "fo": false,
+   "close": 1436.7,
+   "turnover_cr": 34.2,
+   "or_vol_norm": 13849.35,
+   "dma20": 1561.52,
+   "slip": 0.002
+  },
+  {
+   "sym": "CHOICEIN",
+   "fo": false,
+   "close": 770.65,
+   "turnover_cr": 33.9,
+   "or_vol_norm": 36400.55,
+   "dma20": 748.41,
+   "slip": 0.002
+  },
+  {
+   "sym": "GABRIEL",
+   "fo": false,
+   "close": 1443.5,
+   "turnover_cr": 33.2,
+   "or_vol_norm": 22892.9,
+   "dma20": 1495.3,
+   "slip": 0.002
+  },
+  {
+   "sym": "RUBICON",
+   "fo": false,
+   "close": 1970.0,
+   "turnover_cr": 32.7,
+   "or_vol_norm": 14611.55,
+   "dma20": 1788.78,
+   "slip": 0.002
+  },
+  {
+   "sym": "SIGNATURE",
+   "fo": false,
+   "close": 859.8,
+   "turnover_cr": 32.6,
+   "or_vol_norm": 20826.4,
+   "dma20": 824.51,
+   "slip": 0.002
+  },
+  {
+   "sym": "INOXINDIA",
+   "fo": false,
+   "close": 2319.1,
+   "turnover_cr": 32.4,
+   "or_vol_norm": 19469.85,
+   "dma20": 2100.58,
+   "slip": 0.002
+  },
+  {
+   "sym": "TEJASNET",
+   "fo": false,
+   "close": 411.1,
+   "turnover_cr": 32.4,
+   "or_vol_norm": 96475.4,
+   "dma20": 414.52,
+   "slip": 0.002
+  },
+  {
+   "sym": "APOLLOTYRE",
+   "fo": false,
+   "close": 415.65,
+   "turnover_cr": 31.9,
+   "or_vol_norm": 46372.85,
+   "dma20": 420.62,
+   "slip": 0.002
+  },
+  {
+   "sym": "TATATECH",
+   "fo": false,
+   "close": 706.25,
+   "turnover_cr": 31.9,
+   "or_vol_norm": 74988.0,
+   "dma20": 690.85,
+   "slip": 0.002
+  },
+  {
+   "sym": "AJANTPHARM",
+   "fo": false,
+   "close": 3289.8,
+   "turnover_cr": 31.8,
+   "or_vol_norm": 3348.75,
+   "dma20": 3326.31,
+   "slip": 0.002
+  },
+  {
+   "sym": "ZENSARTECH",
+   "fo": false,
+   "close": 570.0,
+   "turnover_cr": 31.7,
+   "or_vol_norm": 57662.85,
+   "dma20": 543.4,
+   "slip": 0.002
+  },
+  {
+   "sym": "ACMESOLAR",
+   "fo": false,
+   "close": 402.15,
+   "turnover_cr": 31.6,
+   "or_vol_norm": 55245.1,
+   "dma20": 412.44,
+   "slip": 0.002
+  },
+  {
+   "sym": "MEDANTA",
+   "fo": false,
+   "close": 1507.2,
+   "turnover_cr": 31.5,
+   "or_vol_norm": 16220.95,
+   "dma20": 1459.44,
+   "slip": 0.002
+  },
+  {
+   "sym": "AIAENG",
+   "fo": false,
+   "close": 3172.0,
+   "turnover_cr": 30.9,
+   "or_vol_norm": 3534.65,
+   "dma20": 3271.18,
+   "slip": 0.002
+  },
+  {
+   "sym": "SHYAMMETL",
+   "fo": false,
+   "close": 1353.9,
+   "turnover_cr": 30.7,
+   "or_vol_norm": 21829.2,
+   "dma20": 1322.23,
+   "slip": 0.002
+  },
+  {
+   "sym": "BALRAMCHIN",
+   "fo": false,
+   "close": 690.55,
+   "turnover_cr": 30.4,
+   "or_vol_norm": 77882.65,
+   "dma20": 657.05,
+   "slip": 0.002
+  },
+  {
+   "sym": "JWL",
+   "fo": false,
+   "close": 208.63,
+   "turnover_cr": 30.4,
+   "or_vol_norm": 1391098.5,
+   "dma20": 207.34,
+   "slip": 0.002
+  },
+  {
+   "sym": "TARIL",
+   "fo": false,
+   "close": 295.2,
+   "turnover_cr": 30.0,
+   "or_vol_norm": 115234.5,
+   "dma20": 302.05,
+   "slip": 0.002
+  },
+  {
+   "sym": "NLCINDIA",
+   "fo": false,
+   "close": 227.57,
+   "turnover_cr": 29.8,
+   "or_vol_norm": 72128.35,
+   "dma20": 234.02,
+   "slip": 0.002
+  },
+  {
+   "sym": "THANGAMAYL",
+   "fo": false,
+   "close": 3654.1,
+   "turnover_cr": 29.8,
+   "or_vol_norm": 6143.05,
+   "dma20": 3953.49,
+   "slip": 0.002
+  },
+  {
+   "sym": "SUNTV",
+   "fo": false,
+   "close": 658.2,
+   "turnover_cr": 29.5,
+   "or_vol_norm": 29318.25,
+   "dma20": 653.21,
+   "slip": 0.002
+  },
+  {
+   "sym": "BALKRISIND",
+   "fo": false,
+   "close": 2321.6,
+   "turnover_cr": 29.2,
+   "or_vol_norm": 3720.7,
+   "dma20": 2338.41,
+   "slip": 0.002
+  },
+  {
+   "sym": "AWL",
+   "fo": false,
+   "close": 165.34,
+   "turnover_cr": 28.8,
+   "or_vol_norm": 81892.8,
+   "dma20": 167.47,
+   "slip": 0.002
+  },
+  {
+   "sym": "SYNGENE",
+   "fo": false,
+   "close": 467.0,
+   "turnover_cr": 28.6,
+   "or_vol_norm": 47850.65,
+   "dma20": 444.81,
+   "slip": 0.002
+  },
+  {
+   "sym": "CAPLIPOINT",
+   "fo": false,
+   "close": 2064.5,
+   "turnover_cr": 28.4,
+   "or_vol_norm": 14564.15,
+   "dma20": 2169.78,
+   "slip": 0.002
+  },
+  {
+   "sym": "ACE",
+   "fo": false,
+   "close": 1343.3,
+   "turnover_cr": 28.3,
+   "or_vol_norm": 43154.05,
+   "dma20": 1238.74,
+   "slip": 0.002
+  },
+  {
+   "sym": "CASTROLIND",
+   "fo": false,
+   "close": 191.38,
+   "turnover_cr": 28.3,
+   "or_vol_norm": 57679.35,
+   "dma20": 190.36,
+   "slip": 0.002
+  },
+  {
+   "sym": "FRACTAL",
+   "fo": false,
+   "close": 854.05,
+   "turnover_cr": 27.7,
+   "or_vol_norm": 23296.85,
+   "dma20": 812.21,
+   "slip": 0.002
+  },
+  {
+   "sym": "CESC",
+   "fo": false,
+   "close": 125.95,
+   "turnover_cr": 27.6,
+   "or_vol_norm": 161326.9,
+   "dma20": 126.82,
+   "slip": 0.002
+  },
+  {
+   "sym": "BHARTIHEXA",
+   "fo": false,
+   "close": 1545.8,
+   "turnover_cr": 27.3,
+   "or_vol_norm": 4849.35,
+   "dma20": 1599.64,
+   "slip": 0.002
+  },
+  {
+   "sym": "OLECTRA",
+   "fo": false,
+   "close": 1032.75,
+   "turnover_cr": 27.2,
+   "or_vol_norm": 24132.8,
+   "dma20": 1009.49,
+   "slip": 0.002
+  },
+  {
+   "sym": "HDBFS",
+   "fo": false,
+   "close": 502.0,
+   "turnover_cr": 26.8,
+   "or_vol_norm": 27958.7,
+   "dma20": 548.11,
+   "slip": 0.002
+  },
+  {
+   "sym": "GMDCLTD",
+   "fo": false,
+   "close": 447.55,
+   "turnover_cr": 26.7,
+   "or_vol_norm": 81041.25,
+   "dma20": 466.45,
+   "slip": 0.002
+  },
+  {
+   "sym": "FIVESTAR",
+   "fo": false,
+   "close": 368.8,
+   "turnover_cr": 26.5,
+   "or_vol_norm": 27227.45,
+   "dma20": 414.75,
+   "slip": 0.002
+  },
+  {
+   "sym": "ESCORTS",
+   "fo": false,
+   "close": 2554.3,
+   "turnover_cr": 26.3,
+   "or_vol_norm": 5925.35,
+   "dma20": 2500.24,
+   "slip": 0.002
+  },
+  {
+   "sym": "GLAXO",
+   "fo": false,
+   "close": 2985.1,
+   "turnover_cr": 25.9,
+   "or_vol_norm": 6451.35,
+   "dma20": 2756.79,
+   "slip": 0.002
+  },
+  {
+   "sym": "CEMPRO",
+   "fo": false,
+   "close": 1239.4,
+   "turnover_cr": 24.8,
+   "or_vol_norm": 13706.05,
+   "dma20": 1342.21,
+   "slip": 0.002
+  },
+  {
+   "sym": "ECLERX",
+   "fo": false,
+   "close": 1609.7,
+   "turnover_cr": 24.8,
+   "or_vol_norm": 10987.95,
+   "dma20": 1531.74,
+   "slip": 0.002
+  },
+  {
+   "sym": "JSL",
+   "fo": false,
+   "close": 708.85,
+   "turnover_cr": 24.5,
+   "or_vol_norm": 15571.9,
+   "dma20": 717.92,
+   "slip": 0.002
+  },
+  {
+   "sym": "DALBHARAT",
+   "fo": false,
+   "close": 1439.8,
+   "turnover_cr": 24.3,
+   "or_vol_norm": 15858.2,
+   "dma20": 1503.57,
+   "slip": 0.002
+  },
+  {
+   "sym": "JKCEMENT",
+   "fo": false,
+   "close": 5115.0,
+   "turnover_cr": 24.2,
+   "or_vol_norm": 1291.75,
+   "dma20": 5321.99,
+   "slip": 0.002
+  },
+  {
+   "sym": "IKS",
+   "fo": false,
+   "close": 1589.8,
+   "turnover_cr": 23.9,
+   "or_vol_norm": 10300.6,
+   "dma20": 1622.37,
+   "slip": 0.002
+  },
+  {
+   "sym": "TORNTPOWER",
+   "fo": false,
+   "close": 1171.3,
+   "turnover_cr": 23.9,
+   "or_vol_norm": 11424.9,
+   "dma20": 1200.85,
+   "slip": 0.002
+  },
+  {
+   "sym": "NH",
+   "fo": false,
+   "close": 2029.8,
+   "turnover_cr": 23.5,
+   "or_vol_norm": 15453.4,
+   "dma20": 1943.61,
+   "slip": 0.002
+  },
+  {
+   "sym": "IDBI",
+   "fo": false,
+   "close": 76.1,
+   "turnover_cr": 23.4,
+   "or_vol_norm": 321603.05,
+   "dma20": 78.28,
+   "slip": 0.002
+  },
+  {
+   "sym": "TEGA",
+   "fo": false,
+   "close": 1567.3,
+   "turnover_cr": 23.4,
+   "or_vol_norm": 13667.0,
+   "dma20": 1607.5,
+   "slip": 0.002
+  },
+  {
+   "sym": "FSL",
+   "fo": false,
+   "close": 297.15,
+   "turnover_cr": 23.3,
+   "or_vol_norm": 192819.55,
+   "dma20": 285.92,
+   "slip": 0.002
+  },
+  {
+   "sym": "TRITURBINE",
+   "fo": false,
+   "close": 459.6,
+   "turnover_cr": 22.8,
+   "or_vol_norm": 176598.9,
+   "dma20": 475.38,
+   "slip": 0.002
+  },
+  {
+   "sym": "ABBOTINDIA",
+   "fo": false,
+   "close": 27575.0,
+   "turnover_cr": 22.7,
+   "or_vol_norm": 266.7,
+   "dma20": 26786.0,
+   "slip": 0.002
+  },
+  {
+   "sym": "ABREL",
+   "fo": false,
+   "close": 1258.4,
+   "turnover_cr": 22.7,
+   "or_vol_norm": 16729.25,
+   "dma20": 1233.33,
+   "slip": 0.002
+  },
+  {
+   "sym": "ENDURANCE",
+   "fo": false,
+   "close": 2505.4,
+   "turnover_cr": 22.7,
+   "or_vol_norm": 3939.45,
+   "dma20": 2554.99,
+   "slip": 0.002
+  },
+  {
+   "sym": "KIMS",
+   "fo": false,
+   "close": 762.9,
+   "turnover_cr": 22.3,
+   "or_vol_norm": 14561.2,
+   "dma20": 764.21,
+   "slip": 0.002
+  },
+  {
+   "sym": "IRCON",
+   "fo": false,
+   "close": 106.93,
+   "turnover_cr": 21.6,
+   "or_vol_norm": 271299.4,
+   "dma20": 109.23,
+   "slip": 0.002
+  },
+  {
+   "sym": "SUNDARMFIN",
+   "fo": false,
+   "close": 4123.8,
+   "turnover_cr": 21.5,
+   "or_vol_norm": 2054.1,
+   "dma20": 4267.32,
+   "slip": 0.002
+  },
+  {
+   "sym": "DEEPAKNTR",
+   "fo": false,
+   "close": 1613.6,
+   "turnover_cr": 21.2,
+   "or_vol_norm": 10648.0,
+   "dma20": 1561.21,
+   "slip": 0.002
+  },
+  {
+   "sym": "GPIL",
+   "fo": false,
+   "close": 216.09,
+   "turnover_cr": 20.9,
+   "or_vol_norm": 82422.85,
+   "dma20": 215.98,
+   "slip": 0.002
+  },
+  {
+   "sym": "CCL",
+   "fo": false,
+   "close": 994.55,
+   "turnover_cr": 20.7,
+   "or_vol_norm": 12346.5,
+   "dma20": 958.35,
+   "slip": 0.002
+  },
+  {
+   "sym": "SCHNEIDER",
+   "fo": false,
+   "close": 1123.9,
+   "turnover_cr": 20.6,
+   "or_vol_norm": 15405.0,
+   "dma20": 1058.91,
+   "slip": 0.002
+  },
+  {
+   "sym": "JKTYRE",
+   "fo": false,
+   "close": 379.35,
+   "turnover_cr": 20.4,
+   "or_vol_norm": 42323.35,
+   "dma20": 366.2,
+   "slip": 0.002
+  },
+  {
+   "sym": "VIJAYA",
+   "fo": false,
+   "close": 1634.7,
+   "turnover_cr": 20.2,
+   "or_vol_norm": 7379.4,
+   "dma20": 1532.99,
+   "slip": 0.002
+  },
+  {
+   "sym": "CEATLTD",
+   "fo": false,
+   "close": 3506.6,
+   "turnover_cr": 20.1,
+   "or_vol_norm": 4427.65,
+   "dma20": 3531.6,
+   "slip": 0.002
+  },
+  {
+   "sym": "STARHEALTH",
+   "fo": false,
+   "close": 604.7,
+   "turnover_cr": 19.8,
+   "or_vol_norm": 9732.7,
+   "dma20": 568.69,
+   "slip": 0.002
+  },
+  {
+   "sym": "NCC",
+   "fo": false,
+   "close": 123.86,
+   "turnover_cr": 19.7,
+   "or_vol_norm": 224585.35,
+   "dma20": 130.19,
+   "slip": 0.002
+  },
+  {
+   "sym": "TATAINVEST",
+   "fo": false,
+   "close": 627.75,
+   "turnover_cr": 19.7,
+   "or_vol_norm": 197446.6,
+   "dma20": 598.01,
+   "slip": 0.002
+  },
+  {
+   "sym": "BRIGADE",
+   "fo": false,
+   "close": 605.35,
+   "turnover_cr": 19.5,
+   "or_vol_norm": 66401.45,
+   "dma20": 583.62,
+   "slip": 0.002
+  },
+  {
+   "sym": "CMPDI",
+   "fo": false,
+   "close": 203.96,
+   "turnover_cr": 19.5,
+   "or_vol_norm": 68659.0,
+   "dma20": 188.99,
+   "slip": 0.002
+  },
+  {
+   "sym": "ATGL",
+   "fo": false,
+   "close": 546.1,
+   "turnover_cr": 19.3,
+   "or_vol_norm": 28088.65,
+   "dma20": 560.76,
+   "slip": 0.002
+  },
+  {
+   "sym": "CARBORUNIV",
+   "fo": false,
+   "close": 1016.8,
+   "turnover_cr": 19.1,
+   "or_vol_norm": 8314.3,
+   "dma20": 1023.36,
+   "slip": 0.002
+  },
+  {
+   "sym": "BAJAJHFL",
+   "fo": false,
+   "close": 79.33,
+   "turnover_cr": 19.0,
+   "or_vol_norm": 160349.45,
+   "dma20": 80.85,
+   "slip": 0.002
+  },
+  {
+   "sym": "AFFLE",
+   "fo": false,
+   "close": 1628.7,
+   "turnover_cr": 18.7,
+   "or_vol_norm": 5447.9,
+   "dma20": 1611.82,
+   "slip": 0.002
+  },
+  {
+   "sym": "ARE&M",
+   "fo": false,
+   "close": 715.0,
+   "turnover_cr": 18.5,
+   "or_vol_norm": 23941.55,
+   "dma20": 738.13,
+   "slip": 0.002
+  },
+  {
+   "sym": "ASAHIINDIA",
+   "fo": false,
+   "close": 1185.4,
+   "turnover_cr": 18.2,
+   "or_vol_norm": 10287.65,
+   "dma20": 1151.75,
+   "slip": 0.002
+  },
+  {
+   "sym": "AARTIIND",
+   "fo": false,
+   "close": 447.85,
+   "turnover_cr": 18.0,
+   "or_vol_norm": 36114.7,
+   "dma20": 455.55,
+   "slip": 0.002
+  },
+  {
+   "sym": "MINDACORP",
+   "fo": false,
+   "close": 699.35,
+   "turnover_cr": 18.0,
+   "or_vol_norm": 18066.35,
+   "dma20": 719.04,
+   "slip": 0.002
+  },
+  {
+   "sym": "JINDALSAW",
+   "fo": false,
+   "close": 235.89,
+   "turnover_cr": 17.9,
+   "or_vol_norm": 49753.45,
+   "dma20": 245.94,
+   "slip": 0.002
+  },
+  {
+   "sym": "AAVAS",
+   "fo": false,
+   "close": 1067.3,
+   "turnover_cr": 17.8,
+   "or_vol_norm": 4624.25,
+   "dma20": 1106.82,
+   "slip": 0.002
+  },
+  {
+   "sym": "GICRE",
+   "fo": false,
+   "close": 331.2,
+   "turnover_cr": 17.7,
+   "or_vol_norm": 20669.15,
+   "dma20": 337.83,
+   "slip": 0.002
+  },
+  {
+   "sym": "BERGEPAINT",
+   "fo": false,
+   "close": 465.0,
+   "turnover_cr": 17.6,
+   "or_vol_norm": 22212.4,
+   "dma20": 470.98,
+   "slip": 0.002
+  },
+  {
+   "sym": "MGL",
+   "fo": false,
+   "close": 1069.1,
+   "turnover_cr": 17.5,
+   "or_vol_norm": 8315.6,
+   "dma20": 1103.86,
+   "slip": 0.002
+  },
+  {
+   "sym": "CLEANMAX",
+   "fo": false,
+   "close": 1289.3,
+   "turnover_cr": 17.1,
+   "or_vol_norm": 17645.95,
+   "dma20": 1273.5,
+   "slip": 0.002
+  },
+  {
+   "sym": "EMAMILTD",
+   "fo": false,
+   "close": 420.0,
+   "turnover_cr": 17.1,
+   "or_vol_norm": 17856.05,
+   "dma20": 416.34,
+   "slip": 0.002
+  },
+  {
+   "sym": "ITI",
+   "fo": false,
+   "close": 263.15,
+   "turnover_cr": 16.9,
+   "or_vol_norm": 572064.15,
+   "dma20": 256.68,
+   "slip": 0.002
+  },
+  {
+   "sym": "HOMEFIRST",
+   "fo": false,
+   "close": 949.4,
+   "turnover_cr": 16.8,
+   "or_vol_norm": 6041.8,
+   "dma20": 1032.59,
+   "slip": 0.002
+  },
+  {
+   "sym": "JSWCEMENT",
+   "fo": false,
+   "close": 126.29,
+   "turnover_cr": 16.5,
+   "or_vol_norm": 1251724.4,
+   "dma20": 125.89,
+   "slip": 0.002
+  },
+  {
+   "sym": "RAINBOW",
+   "fo": false,
+   "close": 1331.2,
+   "turnover_cr": 16.4,
+   "or_vol_norm": 6384.25,
+   "dma20": 1276.06,
+   "slip": 0.002
+  },
+  {
+   "sym": "CHOLAHLDNG",
+   "fo": false,
+   "close": 1401.6,
+   "turnover_cr": 16.3,
+   "or_vol_norm": 9820.7,
+   "dma20": 1408.45,
+   "slip": 0.002
+  },
+  {
+   "sym": "EIDPARRY",
+   "fo": false,
+   "close": 664.9,
+   "turnover_cr": 16.2,
+   "or_vol_norm": 11577.3,
+   "dma20": 655.81,
+   "slip": 0.002
+  },
+  {
+   "sym": "LINDEINDIA",
+   "fo": false,
+   "close": 6573.5,
+   "turnover_cr": 16.2,
+   "or_vol_norm": 1470.55,
+   "dma20": 6806.4,
+   "slip": 0.002
+  },
+  {
+   "sym": "PARADEEP",
+   "fo": false,
+   "close": 139.91,
+   "turnover_cr": 16.2,
+   "or_vol_norm": 73585.45,
+   "dma20": 139.85,
+   "slip": 0.002
+  },
+  {
+   "sym": "CRISIL",
+   "fo": false,
+   "close": 3940.4,
+   "turnover_cr": 16.1,
+   "or_vol_norm": 2030.35,
+   "dma20": 4115.87,
+   "slip": 0.002
+  },
+  {
+   "sym": "GRAVITA",
+   "fo": false,
+   "close": 1449.2,
+   "turnover_cr": 16.1,
+   "or_vol_norm": 6863.5,
+   "dma20": 1484.81,
+   "slip": 0.002
+  },
+  {
+   "sym": "ELECON",
+   "fo": false,
+   "close": 436.35,
+   "turnover_cr": 16.0,
+   "or_vol_norm": 17895.5,
+   "dma20": 443.24,
+   "slip": 0.002
+  },
+  {
+   "sym": "ZFCVINDIA",
+   "fo": false,
+   "close": 2134.2,
+   "turnover_cr": 15.9,
+   "or_vol_norm": 2057.2,
+   "dma20": 2210.77,
+   "slip": 0.002
+  },
+  {
+   "sym": "IGL",
+   "fo": false,
+   "close": 146.11,
+   "turnover_cr": 15.8,
+   "or_vol_norm": 55986.55,
+   "dma20": 148.02,
+   "slip": 0.002
+  },
+  {
+   "sym": "AEGISVOPAK",
+   "fo": false,
+   "close": 307.05,
+   "turnover_cr": 15.6,
+   "or_vol_norm": 87085.0,
+   "dma20": 282.8,
+   "slip": 0.002
+  },
+  {
+   "sym": "GODREJIND",
+   "fo": false,
+   "close": 1034.7,
+   "turnover_cr": 15.5,
+   "or_vol_norm": 38750.45,
+   "dma20": 1057.42,
+   "slip": 0.002
+  },
+  {
+   "sym": "SOBHA",
+   "fo": false,
+   "close": 1303.2,
+   "turnover_cr": 15.3,
+   "or_vol_norm": 8356.85,
+   "dma20": 1289.02,
+   "slip": 0.002
+  },
+  {
+   "sym": "INDIACEM",
+   "fo": false,
+   "close": 294.4,
+   "turnover_cr": 15.1,
+   "or_vol_norm": 34911.85,
+   "dma20": 323.58,
+   "slip": 0.002
+  },
+  {
+   "sym": "SHRIPISTON",
+   "fo": false,
+   "close": 4193.8,
+   "turnover_cr": 15.1,
+   "or_vol_norm": 2486.25,
+   "dma20": 4260.66,
+   "slip": 0.002
+  },
+  {
+   "sym": "CONCORDBIO",
+   "fo": false,
+   "close": 557.1,
+   "turnover_cr": 14.9,
+   "or_vol_norm": 12933.05,
+   "dma20": 568.58,
+   "slip": 0.002
+  },
+  {
+   "sym": "ELGIEQUIP",
+   "fo": false,
+   "close": 562.0,
+   "turnover_cr": 14.7,
+   "or_vol_norm": 13439.1,
+   "dma20": 564.19,
+   "slip": 0.002
+  },
+  {
+   "sym": "UBL",
+   "fo": false,
+   "close": 1278.5,
+   "turnover_cr": 14.6,
+   "or_vol_norm": 5815.55,
+   "dma20": 1247.78,
+   "slip": 0.002
+  },
+  {
+   "sym": "ACC",
+   "fo": false,
+   "close": 1186.2,
+   "turnover_cr": 14.4,
+   "or_vol_norm": 6456.0,
+   "dma20": 1237.07,
+   "slip": 0.002
+  },
+  {
+   "sym": "JMFINANCIL",
+   "fo": false,
+   "close": 108.06,
+   "turnover_cr": 14.3,
+   "or_vol_norm": 88775.6,
+   "dma20": 111.58,
+   "slip": 0.002
+  },
+  {
+   "sym": "GILLETTE",
+   "fo": false,
+   "close": 7651.0,
+   "turnover_cr": 14.1,
+   "or_vol_norm": 544.8,
+   "dma20": 7288.4,
+   "slip": 0.002
+  },
+  {
+   "sym": "EIHOTEL",
+   "fo": false,
+   "close": 353.45,
+   "turnover_cr": 14.0,
+   "or_vol_norm": 46519.75,
+   "dma20": 331.05,
+   "slip": 0.002
+  },
+  {
+   "sym": "ATUL",
+   "fo": false,
+   "close": 5020.5,
+   "turnover_cr": 13.7,
+   "or_vol_norm": 1058.3,
+   "dma20": 5103.18,
+   "slip": 0.002
+  },
+  {
+   "sym": "PCBL",
+   "fo": false,
+   "close": 274.65,
+   "turnover_cr": 13.7,
+   "or_vol_norm": 35640.95,
+   "dma20": 270.74,
+   "slip": 0.002
+  },
+  {
+   "sym": "WHIRLPOOL",
+   "fo": false,
+   "close": 820.25,
+   "turnover_cr": 13.7,
+   "or_vol_norm": 30598.7,
+   "dma20": 816.45,
+   "slip": 0.002
+  },
+  {
+   "sym": "RAILTEL",
+   "fo": false,
+   "close": 241.43,
+   "turnover_cr": 13.2,
+   "or_vol_norm": 93766.35,
+   "dma20": 246.71,
+   "slip": 0.002
+  },
+  {
+   "sym": "HEXT",
+   "fo": false,
+   "close": 490.65,
+   "turnover_cr": 13.0,
+   "or_vol_norm": 24918.45,
+   "dma20": 488.81,
+   "slip": 0.002
+  },
+  {
+   "sym": "NTPCGREEN",
+   "fo": false,
+   "close": 81.35,
+   "turnover_cr": 13.0,
+   "or_vol_norm": 98389.5,
+   "dma20": 82.33,
+   "slip": 0.002
+  },
+  {
+   "sym": "KPIL",
+   "fo": false,
+   "close": 1327.5,
+   "turnover_cr": 12.9,
+   "or_vol_norm": 5136.5,
+   "dma20": 1331.96,
+   "slip": 0.002
+  },
+  {
+   "sym": "SJVN",
+   "fo": false,
+   "close": 54.4,
+   "turnover_cr": 12.9,
+   "or_vol_norm": 225714.0,
+   "dma20": 55.83,
+   "slip": 0.002
+  },
+  {
+   "sym": "AVANTIFEED",
+   "fo": false,
+   "close": 720.3,
+   "turnover_cr": 12.6,
+   "or_vol_norm": 39672.8,
+   "dma20": 714.0,
+   "slip": 0.002
+  },
+  {
+   "sym": "DEVYANI",
+   "fo": false,
+   "close": 126.93,
+   "turnover_cr": 12.1,
+   "or_vol_norm": 47273.65,
+   "dma20": 126.29,
+   "slip": 0.002
+  },
+  {
+   "sym": "TECHNOE",
+   "fo": false,
+   "close": 964.6,
+   "turnover_cr": 12.0,
+   "or_vol_norm": 28901.8,
+   "dma20": 941.84,
+   "slip": 0.002
+  },
+  {
+   "sym": "USHAMART",
+   "fo": false,
+   "close": 449.35,
+   "turnover_cr": 11.7,
+   "or_vol_norm": 16581.55,
+   "dma20": 465.06,
+   "slip": 0.002
+  },
+  {
+   "sym": "BLS",
+   "fo": false,
+   "close": 231.89,
+   "turnover_cr": 11.6,
+   "or_vol_norm": 48173.3,
+   "dma20": 224.77,
+   "slip": 0.002
+  },
+  {
+   "sym": "TBOTEK",
+   "fo": false,
+   "close": 1519.0,
+   "turnover_cr": 11.5,
+   "or_vol_norm": 1880.55,
+   "dma20": 1551.86,
+   "slip": 0.002
+  },
+  {
+   "sym": "JAINREC",
+   "fo": false,
+   "close": 277.05,
+   "turnover_cr": 11.3,
+   "or_vol_norm": 23646.2,
+   "dma20": 283.01,
+   "slip": 0.002
+  },
+  {
+   "sym": "JBMA",
+   "fo": false,
+   "close": 471.8,
+   "turnover_cr": 11.2,
+   "or_vol_norm": 23054.6,
+   "dma20": 481.93,
+   "slip": 0.002
+  },
+  {
+   "sym": "VTL",
+   "fo": false,
+   "close": 528.5,
+   "turnover_cr": 11.2,
+   "or_vol_norm": 10586.4,
+   "dma20": 524.4,
+   "slip": 0.002
+  },
+  {
+   "sym": "NAVA",
+   "fo": false,
+   "close": 535.7,
+   "turnover_cr": 11.1,
+   "or_vol_norm": 17973.65,
+   "dma20": 544.8,
+   "slip": 0.002
+  },
+  {
+   "sym": "SWANCORP",
+   "fo": false,
+   "close": 256.11,
+   "turnover_cr": 11.1,
+   "or_vol_norm": 163062.25,
+   "dma20": 233.73,
+   "slip": 0.002
+  },
+  {
+   "sym": "ABSLAMC",
+   "fo": false,
+   "close": 897.9,
+   "turnover_cr": 10.7,
+   "or_vol_norm": 10157.95,
+   "dma20": 924.27,
+   "slip": 0.002
+  },
+  {
+   "sym": "LTFOODS",
+   "fo": false,
+   "close": 408.7,
+   "turnover_cr": 10.7,
+   "or_vol_norm": 168237.8,
+   "dma20": 419.63,
+   "slip": 0.002
+  },
+  {
+   "sym": "CANFINHOME",
+   "fo": false,
+   "close": 784.7,
+   "turnover_cr": 10.6,
+   "or_vol_norm": 13882.15,
+   "dma20": 778.64,
+   "slip": 0.002
+  },
+  {
+   "sym": "JUBLINGREA",
+   "fo": false,
+   "close": 600.65,
+   "turnover_cr": 10.4,
+   "or_vol_norm": 12925.6,
+   "dma20": 583.69,
+   "slip": 0.002
+  },
+  {
+   "sym": "AADHARHFC",
+   "fo": false,
+   "close": 417.65,
+   "turnover_cr": 10.1,
+   "or_vol_norm": 10570.5,
+   "dma20": 425.7,
+   "slip": 0.002
+  },
+  {
+   "sym": "GALLANTT",
+   "fo": false,
+   "close": 551.3,
+   "turnover_cr": 10.0,
+   "or_vol_norm": 25113.9,
+   "dma20": 538.45,
+   "slip": 0.002
+  }
+ ],
+ "rules": {
+  "min_price": 50.0,
+  "min_turnover_cr": 10.0,
+  "min_band_pct": 10,
+  "slip": {
+   "fo": 0.0005,
+   "mid": 0.001,
+   "small": 0.002,
+   "mid_turnover_cr": 50.0
+  }
+ }
+}
