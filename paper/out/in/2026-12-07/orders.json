@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-07T04:04:13+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "TATAELXSI",
+   "side": "long",
+   "trigger": 3965.98,
+   "stop": 3825.9,
+   "target": 4246.15,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "REDINGTON",
+   "side": "long",
+   "trigger": 328.46,
+   "stop": 313.5,
+   "target": 358.39,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.001
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "DRREDDY",
+    "side": "long",
+    "trigger": 1417.21,
+    "stop": 1394.56,
+    "target": 1462.51,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "GRASIM",
+    "side": "long",
+    "trigger": 3035.42,
+    "stop": 3008.0,
+    "target": 3090.25,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "TATAELXSI",
+    "side": "long",
+    "trigger": 3965.98,
+    "stop": 3825.9,
+    "target": 4246.15,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "REDINGTON",
+    "side": "long",
+    "trigger": 328.46,
+    "stop": 313.5,
+    "target": 358.39,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.001
+   }
+  ]
+ }
+}
