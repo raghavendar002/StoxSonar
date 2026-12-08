@@ -1,18 +1,81 @@
 {
- "as_of": "2026-12-07",
+ "as_of": "2026-12-08",
  "engine_version": "0.2.0",
  "site_url": "https://raghavendar002.github.io/StoxSonar/",
  "regime": "Healthy",
  "buys_allowed": true,
  "benchmark_above_rising_sma200": true,
- "stocks": 1309,
+ "stocks": 1306,
  "breadth": {
-  "Basing": 15.0,
-  "Advancing": 46.8,
-  "Topping": 11.5,
-  "Declining": 26.7
+  "Basing": 14.8,
+  "Advancing": 46.5,
+  "Topping": 11.9,
+  "Declining": 26.9
  },
- "breakouts": [],
+ "breakouts": [
+  {
+   "symbol": "AARTIDRUGS",
+   "grade": "B",
+   "direction": "up",
+   "trigger_date": "2026-12-08",
+   "stage": 2,
+   "stage_now": 2,
+   "stage_age": 58,
+   "template": 8,
+   "rs_rank": 86,
+   "base_len": 16,
+   "depth_pct": 10.9,
+   "vol_ratio": 2.2,
+   "status": "Active",
+   "score": 0.19,
+   "stop_pct": -8.1,
+   "sessions": 0,
+   "move_pct": 0.0,
+   "source": "live",
+   "plan": {
+    "qty": 11,
+    "max_buy": 559.32,
+    "stop": 498.0,
+    "value_rs": 5960,
+    "risk_rs": 482,
+    "worst_risk_rs": 675,
+    "max_buy_pct": 3.2,
+    "stop_pct": -8.1,
+    "exit_by": "2027-01-06"
+   }
+  },
+  {
+   "symbol": "MANCREDIT",
+   "grade": "B",
+   "direction": "up",
+   "trigger_date": "2026-12-08",
+   "stage": 2,
+   "stage_now": 2,
+   "stage_age": 115,
+   "template": 8,
+   "rs_rank": 93,
+   "base_len": 15,
+   "depth_pct": 17.5,
+   "vol_ratio": 11.9,
+   "status": "Active",
+   "score": 0.54,
+   "stop_pct": -10.5,
+   "sessions": 0,
+   "move_pct": 0.0,
+   "source": "live",
+   "plan": {
+    "qty": 15,
+    "max_buy": 317.46,
+    "stop": 272.81,
+    "value_rs": 4571,
+    "risk_rs": 478,
+    "worst_risk_rs": 670,
+    "max_buy_pct": 4.2,
+    "stop_pct": -10.5,
+    "exit_by": "2027-01-06"
+   }
+  }
+ ],
  "breakdowns": [],
  "open_signals": [
   {
@@ -22,7 +85,7 @@
    "trigger_date": "2026-12-04",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 278,
+   "stage_age": 279,
    "template": 8,
    "rs_rank": 93,
    "base_len": 46,
@@ -31,8 +94,8 @@
    "status": "Extended",
    "score": 0.6,
    "stop_pct": -7.1,
-   "sessions": 1,
-   "move_pct": 10.1,
+   "sessions": 2,
+   "move_pct": 6.0,
    "source": "live",
    "plan": {
     "qty": 11,
@@ -53,17 +116,17 @@
    "trigger_date": "2026-12-04",
    "stage": 4,
    "stage_now": 4,
-   "stage_age": 35,
+   "stage_age": 36,
    "template": 1,
    "rs_rank": 3,
    "base_len": 22,
    "depth_pct": 13.7,
    "vol_ratio": 2.8,
-   "status": "Active",
+   "status": "Extended",
    "score": null,
    "stop_pct": 6.9,
-   "sessions": 1,
-   "move_pct": -1.4,
+   "sessions": 2,
+   "move_pct": -3.6,
    "source": "live",
    "plan": null
   },
@@ -74,7 +137,7 @@
    "trigger_date": "2026-12-02",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 154,
+   "stage_age": 155,
    "template": 8,
    "rs_rank": 99,
    "base_len": 15,
@@ -83,8 +146,8 @@
    "status": "Extended",
    "score": 1.51,
    "stop_pct": -13.9,
-   "sessions": 3,
-   "move_pct": 2.8,
+   "sessions": 4,
+   "move_pct": 1.6,
    "source": "live",
    "plan": {
     "qty": 1,
@@ -105,17 +168,17 @@
    "trigger_date": "2026-12-01",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 127,
+   "stage_age": 128,
    "template": 8,
    "rs_rank": 91,
    "base_len": 45,
    "depth_pct": 33.2,
    "vol_ratio": 3.5,
-   "status": "Extended",
+   "status": "Active",
    "score": 0.24,
    "stop_pct": -9.6,
-   "sessions": 4,
-   "move_pct": 2.3,
+   "sessions": 5,
+   "move_pct": -1.9,
    "source": "live",
    "plan": {
     "qty": 2,
@@ -146,7 +209,7 @@
   },
   {
    "grade": "B",
-   "signals": 8,
+   "signals": 10,
    "closed": 7,
    "confirmed_pct": 57.1,
    "failed_pct": 0.0,
@@ -158,15 +221,15 @@
   },
   {
    "grade": "C",
-   "signals": 34,
+   "signals": 35,
    "closed": 25,
    "confirmed_pct": 56.0,
    "failed_pct": 12.0,
-   "measured_21": 6,
-   "avg_excess_21_pct": -9.1,
-   "median_excess_21_pct": -7.5,
-   "win_pct_21": 16.7,
-   "avg_r_21": -0.01
+   "measured_21": 12,
+   "avg_excess_21_pct": -3.3,
+   "median_excess_21_pct": -2.2,
+   "win_pct_21": 41.7,
+   "avg_r_21": 0.43
   }
  ],
  "track_record_replay": [
@@ -210,7 +273,7 @@
  "track_record_live_shadow": [
   {
    "grade": "A",
-   "signals": 1,
+   "signals": 2,
    "closed": 0,
    "confirmed_pct": NaN,
    "failed_pct": NaN,
@@ -222,30 +285,30 @@
   },
   {
    "grade": "B",
-   "signals": 8,
+   "signals": 9,
    "closed": 4,
    "confirmed_pct": 100.0,
    "failed_pct": 0.0,
-   "measured_21": 1,
-   "avg_excess_21_pct": -10.7,
-   "median_excess_21_pct": -10.7,
-   "win_pct_21": 0.0,
-   "avg_r_21": -0.03
+   "measured_21": 3,
+   "avg_excess_21_pct": -1.3,
+   "median_excess_21_pct": 1.8,
+   "win_pct_21": 66.7,
+   "avg_r_21": 0.93
   },
   {
    "grade": "C",
-   "signals": 35,
+   "signals": 36,
    "closed": 28,
    "confirmed_pct": 50.0,
    "failed_pct": 10.7,
-   "measured_21": 9,
-   "avg_excess_21_pct": -4.3,
-   "median_excess_21_pct": -4.4,
-   "win_pct_21": 33.3,
-   "avg_r_21": 0.27
+   "measured_21": 13,
+   "avg_excess_21_pct": -2.3,
+   "median_excess_21_pct": -4.0,
+   "win_pct_21": 38.5,
+   "avg_r_21": 0.37
   }
  ],
- "live_signals": 72,
+ "live_signals": 75,
  "books": [
   {
    "book": "debated",
@@ -274,7 +337,7 @@
   {
    "book": "raw",
    "direction": "up",
-   "picks": 3,
+   "picks": 5,
    "closed": 0,
    "open": 3,
    "skipped": 0,
@@ -298,14 +361,14 @@
   {
    "book": "twin",
    "direction": "up",
-   "picks": 44,
-   "closed": 13,
-   "open": 29,
+   "picks": 47,
+   "closed": 21,
+   "open": 23,
    "skipped": 0,
-   "avg_r": -0.14,
-   "median_r": -0.15,
-   "win_pct": 38.5,
-   "avg_excess_pct": -6.0
+   "avg_r": 0.03,
+   "median_r": -0.11,
+   "win_pct": 47.6,
+   "avg_excess_pct": -4.1
   }
  ]
 }
