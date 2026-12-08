@@ -1,0 +1,223 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 193.85687450408935,
+    "entry_t": "2026-12-08 09:35:00+05:30",
+    "exit": 182.55867500000002,
+    "exit_t": "2026-12-08 11:37:00+05:30",
+    "reason": "stop",
+    "sym": "ADANIPOWER",
+    "side": "long",
+    "qty": 46.0,
+    "costs": 9.12,
+    "pnl": -528.84,
+    "r_mult": -1.08
+   },
+   {
+    "status": "closed",
+    "entry": 1030.4568244628906,
+    "entry_t": "2026-12-08 09:36:00+05:30",
+    "exit": 1007.0818,
+    "exit_t": "2026-12-08 14:51:00+05:30",
+    "reason": "stop",
+    "sym": "ANTHEM",
+    "side": "long",
+    "qty": 26.0,
+    "costs": 28.02,
+    "pnl": -635.77,
+    "r_mult": -1.27
+   }
+  ],
+  "end_cash": 98835.39
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "ADANIPOWER",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 193.85687450408935,
+    "entry_t": "2026-12-08 09:35:00+05:30",
+    "exit": 182.55867500000002,
+    "exit_t": "2026-12-08 11:37:00+05:30",
+    "reason": "stop",
+    "sym": "ADANIPOWER",
+    "side": "long",
+    "qty": 46.0,
+    "costs": 9.12,
+    "pnl": -528.84,
+    "r_mult": -1.08
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 193.85687450408935,
+    "entry_t": "2026-12-08 09:35:00+05:30",
+    "exit": 190.75458110046387,
+    "exit_t": "2026-12-08 09:36:00+05:30",
+    "reason": "stop",
+    "sym": "ADANIPOWER",
+    "side": "long",
+    "qty": 258.0,
+    "costs": 52.53,
+    "pnl": -852.92,
+    "r_mult": -1.76
+   }
+  },
+  {
+   "sym": "ANTHEM",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 1030.4568244628906,
+    "entry_t": "2026-12-08 09:36:00+05:30",
+    "exit": 1007.0818,
+    "exit_t": "2026-12-08 14:51:00+05:30",
+    "reason": "stop",
+    "sym": "ANTHEM",
+    "side": "long",
+    "qty": 26.0,
+    "costs": 28.02,
+    "pnl": -635.77,
+    "r_mult": -1.27
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1028.81415,
+    "entry_t": "2026-12-08 09:35:00+05:30",
+    "exit": 1015.99175,
+    "exit_t": "2026-12-08 09:51:00+05:30",
+    "reason": "stop",
+    "sym": "ANTHEM",
+    "side": "long",
+    "qty": 42.0,
+    "costs": 45.48,
+    "pnl": -584.02,
+    "r_mult": -1.18
+   }
+  },
+  {
+   "sym": "SRF",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 2707.252852294922,
+    "entry_t": "2026-12-08 10:46:00+05:30",
+    "exit": 2726.3361011962893,
+    "exit_t": "2026-12-08 15:15:00+05:30",
+    "reason": "time",
+    "sym": "SRF",
+    "side": "long",
+    "qty": 6.0,
+    "costs": 17.3,
+    "pnl": 97.2,
+    "r_mult": 0.21
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 2707.252852294922,
+    "entry_t": "2026-12-08 10:46:00+05:30",
+    "exit": 2758.6200000000003,
+    "exit_t": "2026-12-08 11:01:00+05:30",
+    "reason": "target",
+    "sym": "SRF",
+    "side": "long",
+    "qty": 18.0,
+    "costs": 52.27,
+    "pnl": 872.34,
+    "r_mult": 1.88
+   }
+  },
+  {
+   "sym": "FLUOROCHEM",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "FLUOROCHEM",
+    "side": "long",
+    "qty": 3.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "FLUOROCHEM",
+    "side": "long",
+    "qty": 6.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 404.09785000000005,
+     "entry_t": "2026-12-08 09:47:00+05:30",
+     "exit": 410.60519999999997,
+     "exit_t": "2026-12-08 12:28:00+05:30",
+     "reason": "stop",
+     "sym": "BEL",
+     "side": "short",
+     "qty": 81.0,
+     "costs": 35.05,
+     "pnl": -562.15,
+     "r_mult": -1.14
+    },
+    {
+     "status": "closed",
+     "entry": 1772.5758449999998,
+     "entry_t": "2026-12-08 09:38:00+05:30",
+     "exit": 1752.1235000000001,
+     "exit_t": "2026-12-08 15:15:00+05:30",
+     "reason": "time",
+     "sym": "CHOLAFIN",
+     "side": "long",
+     "qty": 9.0,
+     "costs": 16.8,
+     "pnl": -200.87,
+     "r_mult": -0.43
+    }
+   ],
+   "end_cash": 99236.98
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 193.85687450408935,
+     "entry_t": "2026-12-08 09:35:00+05:30",
+     "exit": 182.55867500000002,
+     "exit_t": "2026-12-08 11:37:00+05:30",
+     "reason": "stop",
+     "sym": "ADANIPOWER",
+     "side": "long",
+     "qty": 46.0,
+     "costs": 9.12,
+     "pnl": -528.84,
+     "r_mult": -1.08
+    },
+    {
+     "status": "closed",
+     "entry": 1030.4568244628906,
+     "entry_t": "2026-12-08 09:36:00+05:30",
+     "exit": 1007.0818,
+     "exit_t": "2026-12-08 14:51:00+05:30",
+     "reason": "stop",
+     "sym": "ANTHEM",
+     "side": "long",
+     "qty": 26.0,
+     "costs": 28.02,
+     "pnl": -635.77,
+     "r_mult": -1.27
+    }
+   ],
+   "end_cash": 98835.39
+  }
+ }
+}
