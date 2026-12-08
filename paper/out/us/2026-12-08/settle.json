@@ -1,0 +1,129 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 27.145428,
+    "entry_t": "2026-12-08 09:52:00-05:00",
+    "exit": 27.309537533950806,
+    "exit_t": "2026-12-08 15:50:00-05:00",
+    "reason": "time",
+    "sym": "CMCSA",
+    "side": "long",
+    "qty": 4.902,
+    "costs": 0.0045,
+    "pnl": 0.8,
+    "r_mult": 0.16
+   },
+   {
+    "status": "closed",
+    "entry": 668.6637059999999,
+    "entry_t": "2026-12-08 09:51:00-05:00",
+    "exit": 660.9528049682617,
+    "exit_t": "2026-12-08 15:50:00-05:00",
+    "reason": "time",
+    "sym": "META",
+    "side": "long",
+    "qty": 0.3751,
+    "costs": 0.007,
+    "pnl": -2.9,
+    "r_mult": -0.58
+   }
+  ],
+  "end_cash": 997.9
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "CMCSA",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 27.145428,
+    "entry_t": "2026-12-08 09:52:00-05:00",
+    "exit": 27.309537533950806,
+    "exit_t": "2026-12-08 15:50:00-05:00",
+    "reason": "time",
+    "sym": "CMCSA",
+    "side": "long",
+    "qty": 4.902,
+    "costs": 0.0045,
+    "pnl": 0.8,
+    "r_mult": 0.16
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 27.145428,
+    "entry_t": "2026-12-08 09:52:00-05:00",
+    "exit": 26.774644000000002,
+    "exit_t": "2026-12-08 11:46:00-05:00",
+    "reason": "stop",
+    "sym": "CMCSA",
+    "side": "long",
+    "qty": 13.8889,
+    "costs": 0.0126,
+    "pnl": -5.16,
+    "r_mult": -1.03
+   }
+  },
+  {
+   "sym": "META",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 668.6637059999999,
+    "entry_t": "2026-12-08 09:51:00-05:00",
+    "exit": 660.9528049682617,
+    "exit_t": "2026-12-08 15:50:00-05:00",
+    "reason": "time",
+    "sym": "META",
+    "side": "long",
+    "qty": 0.3751,
+    "costs": 0.007,
+    "pnl": -2.9,
+    "r_mult": -0.58
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 668.6637059999999,
+    "entry_t": "2026-12-08 09:51:00-05:00",
+    "exit": 661.0877267089844,
+    "exit_t": "2026-12-08 09:59:00-05:00",
+    "reason": "stop",
+    "sym": "META",
+    "side": "long",
+    "qty": 0.7479,
+    "costs": 0.0139,
+    "pnl": -5.68,
+    "r_mult": -1.16
+   }
+  },
+  {
+   "sym": "TSLA",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 361.902366,
+    "entry_t": "2026-12-08 14:09:00-05:00",
+    "exit": 365.26192445678714,
+    "exit_t": "2026-12-08 15:50:00-05:00",
+    "reason": "time",
+    "sym": "TSLA",
+    "side": "long",
+    "qty": 0.5056,
+    "costs": 0.0052,
+    "pnl": 1.69,
+    "r_mult": 0.34
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "TSLA",
+    "side": "long",
+    "qty": 0.8264
+   }
+  }
+ ]
+}
