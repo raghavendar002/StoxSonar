@@ -1,20 +1,9 @@
 {
- "checked_utc": "2026-12-08T15:16:11+00:00",
+ "checked_utc": "2026-12-08T22:07:21+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
    "days": [
-    {
-     "date": "2026-12-01",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 4,
-     "settled": true,
-     "scored": 4,
-     "twin_trades": 0,
-     "judge_trades": 0,
-     "state": "learned"
-    },
     {
      "date": "2026-12-02",
      "scanned": true,
@@ -58,22 +47,11 @@
      "twin_trades": 0,
      "judge_trades": 0,
      "state": "learned"
-    },
-    {
-     "date": "2026-12-08",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 4,
-     "settled": true,
-     "scored": 4,
-     "twin_trades": 2,
-     "judge_trades": 0,
-     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-08",
-   "last_learned": "2026-12-08"
+   "last_ok": "2026-12-07",
+   "last_learned": "2026-12-07"
   },
   "us-intra": {
    "name": "US intraday",
@@ -132,25 +110,26 @@
      "twin_trades": 0,
      "judge_trades": 0,
      "state": "no_candidates"
+    },
+    {
+     "date": "2026-12-08",
+     "scanned": true,
+     "replayed": false,
+     "candidates": 3,
+     "settled": true,
+     "scored": 3,
+     "twin_trades": 2,
+     "judge_trades": 0,
+     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-07",
-   "last_learned": "2026-12-04"
+   "last_ok": "2026-12-08",
+   "last_learned": "2026-12-08"
   },
   "in-mid": {
    "name": "India mid-term",
    "days": [
-    {
-     "date": "2026-12-01",
-     "ran": true,
-     "candidates": 1,
-     "debated": 1,
-     "twin": 1,
-     "closed": 3,
-     "late": false,
-     "state": "learned"
-    },
     {
      "date": "2026-12-02",
      "ran": true,
@@ -238,11 +217,21 @@
      "closed": 0,
      "late": false,
      "state": "no_candidates"
+    },
+    {
+     "date": "2026-12-07",
+     "ran": true,
+     "candidates": 1,
+     "debated": 1,
+     "twin": 1,
+     "closed": 0,
+     "late": false,
+     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-04",
-   "last_learned": null
+   "last_ok": "2026-12-07",
+   "last_learned": "2026-12-07"
   }
  },
  "alerts": [],
