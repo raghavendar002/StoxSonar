@@ -1,0 +1,85 @@
+{
+ "decided": "2026-12-09T04:04:07+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "SWIGGY",
+   "side": "long",
+   "trigger": 179.69,
+   "stop": 169.16,
+   "target": 200.75,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "ETERNAL",
+   "side": "long",
+   "trigger": 394.7,
+   "stop": 381.8,
+   "target": 420.49,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "STARHEALTH",
+   "side": "long",
+   "trigger": 641.92,
+   "stop": 633.4,
+   "target": 655.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "INDUSINDBK",
+    "side": "long",
+    "trigger": 971.24,
+    "stop": 948.0,
+    "target": 1017.71,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "SBILIFE",
+    "side": "long",
+    "trigger": 1804.4,
+    "stop": 1775.8,
+    "target": 1861.61,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "SWIGGY",
+    "side": "long",
+    "trigger": 179.69,
+    "stop": 169.16,
+    "target": 200.75,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "ETERNAL",
+    "side": "long",
+    "trigger": 394.7,
+    "stop": 381.8,
+    "target": 420.49,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
