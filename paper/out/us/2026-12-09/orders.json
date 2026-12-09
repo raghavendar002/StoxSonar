@@ -1,0 +1,26 @@
+{
+ "decided": "2026-12-09T14:47:59+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "CHTR",
+   "side": "long",
+   "trigger": 180.54,
+   "stop": 174.12,
+   "target": 193.37,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  },
+  {
+   "sym": "SPG",
+   "side": "long",
+   "trigger": 230.64,
+   "stop": 229.1,
+   "target": 233.71,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
