@@ -1,0 +1,105 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 180.57610799999998,
+    "entry_t": "2026-12-09 09:52:00-05:00",
+    "exit": 181.44369972839357,
+    "exit_t": "2026-12-09 15:50:00-05:00",
+    "reason": "time",
+    "sym": "CHTR",
+    "side": "long",
+    "qty": 0.7788,
+    "costs": 0.0041,
+    "pnl": 0.67,
+    "r_mult": 0.13
+   },
+   {
+    "status": "closed",
+    "entry": 230.7261286743164,
+    "entry_t": "2026-12-09 12:49:00-05:00",
+    "exit": 229.05418,
+    "exit_t": "2026-12-09 14:00:00-05:00",
+    "reason": "stop",
+    "sym": "SPG",
+    "side": "long",
+    "qty": 2.1679,
+    "costs": 0.0142,
+    "pnl": -3.64,
+    "r_mult": -1.09
+   }
+  ],
+  "end_cash": 997.03
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "CHTR",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 180.57610799999998,
+    "entry_t": "2026-12-09 09:52:00-05:00",
+    "exit": 181.44369972839357,
+    "exit_t": "2026-12-09 15:50:00-05:00",
+    "reason": "time",
+    "sym": "CHTR",
+    "side": "long",
+    "qty": 0.7788,
+    "costs": 0.0041,
+    "pnl": 0.67,
+    "r_mult": 0.13
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 180.57610799999998,
+    "entry_t": "2026-12-09 09:52:00-05:00",
+    "exit": 183.4633,
+    "exit_t": "2026-12-09 10:50:00-05:00",
+    "reason": "target",
+    "sym": "CHTR",
+    "side": "long",
+    "qty": 2.7695,
+    "costs": 0.0146,
+    "pnl": 7.98,
+    "r_mult": 1.76
+   }
+  },
+  {
+   "sym": "SPG",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 230.7261286743164,
+    "entry_t": "2026-12-09 12:49:00-05:00",
+    "exit": 229.05418,
+    "exit_t": "2026-12-09 14:00:00-05:00",
+    "reason": "stop",
+    "sym": "SPG",
+    "side": "long",
+    "qty": 2.1679,
+    "costs": 0.0142,
+    "pnl": -3.64,
+    "r_mult": -1.09
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 230.7261286743164,
+    "entry_t": "2026-12-09 12:49:00-05:00",
+    "exit": 229.74403528747558,
+    "exit_t": "2026-12-09 13:21:00-05:00",
+    "reason": "stop",
+    "sym": "SPG",
+    "side": "long",
+    "qty": 2.1679,
+    "costs": 0.0142,
+    "pnl": -2.14,
+    "r_mult": -1.25
+   }
+  }
+ ]
+}
