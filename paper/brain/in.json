@@ -61,6 +61,47 @@
     "2026-12-02 ABCAPITAL",
     "2026-12-02 BIOCON"
    ]
+  },
+  {
+   "id": 4,
+   "version": 3,
+   "text": "Take long setups when relative volume is under 5; the rule plan made money in 7 of the 10 filled such cases, yet the Judge refused five of those winners. Refusing these is too cautious.",
+   "n_cases": 10,
+   "added": "2026-12-09",
+   "cases": [
+    "2026-11-16 GRASIM",
+    "2026-11-17 CANBK",
+    "2026-11-17 EICHERMOT",
+    "2026-11-19 HINDALCO",
+    "2026-11-19 PNB",
+    "2026-11-19 BANKBARODA",
+    "2026-11-20 MUTHOOTFIN",
+    "2026-11-20 TECHM",
+    "2026-12-04 GILLETTE",
+    "2026-12-07 TECHM"
+   ]
+  },
+  {
+   "id": 5,
+   "version": 3,
+   "text": "Pass on long setups when relative volume is 5 or higher unless there is a clear extra reason; the rule plan lost in 15 of the 19 filled such cases. The Judge's own longs there lost in 5 of 7, even at conviction 3.",
+   "n_cases": 13,
+   "added": "2026-12-09",
+   "cases": [
+    "2026-11-25 BRIGADE",
+    "2026-11-25 SOBHA",
+    "2026-11-26 SCHAEFFLER",
+    "2026-11-26 TITAGARH",
+    "2026-11-30 VTL",
+    "2026-12-03 THERMAX",
+    "2026-12-03 UNOMINDA",
+    "2026-12-03 ABCAPITAL",
+    "2026-12-03 BHARATFORG",
+    "2026-12-04 HINDUNILVR",
+    "2026-12-08 ADANIPOWER",
+    "2026-12-08 ANTHEM",
+    "2026-12-09 STARHEALTH"
+   ]
   }
  ],
  "reviews": [
@@ -87,6 +128,17 @@
    ],
    "summary": "The Judge was right on shorts taken with the index and the stock both down, and right to pass on stretched longs and on shorts against a rising index or a green stock. It was wrong to refuse modest longs sitting just above VWAP: four of those refusals missed rule-plan winners. It was also wrong to take high-conviction, stretched longs far above VWAP, all of which lost, so the two current lessons are restated with the larger sample, which still supports them.",
    "cost_usd": 0.06947
+  },
+  {
+   "created_utc": "2026-12-09T10:16:48+00:00",
+   "version": 3,
+   "n_scored": 44,
+   "status": "done",
+   "added": 2,
+   "dropped": 0,
+   "rejected": [],
+   "summary": "The Judge did well on shorts that went with a falling index and a stock already down on the day, and on refusing heavy-volume longs that then failed. Its biggest mistakes were refusing moderate-volume longs with relative volume under 5 that the rule plan won, and taking high-volume, high-conviction longs that hit their stops. Lesson 3 still holds in every filled short case, but the Judge refused two winning shorts that fit it.",
+   "cost_usd": 0.07832
   }
  ]
 }
