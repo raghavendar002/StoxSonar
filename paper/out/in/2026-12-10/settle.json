@@ -1,0 +1,165 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 153.44324000000003,
+    "entry_t": "2026-12-10 09:36:00+05:30",
+    "exit": 156.74833499999997,
+    "exit_t": "2026-12-10 13:22:00+05:30",
+    "reason": "stop",
+    "sym": "SAIL",
+    "side": "short",
+    "qty": 158.0,
+    "costs": 26.04,
+    "pnl": -548.25,
+    "r_mult": -1.1
+   },
+   {
+    "status": "not_triggered",
+    "sym": "GRASIM",
+    "side": "long",
+    "qty": 5.0
+   }
+  ],
+  "end_cash": 99451.75
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "SAIL",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 153.44324000000003,
+    "entry_t": "2026-12-10 09:36:00+05:30",
+    "exit": 156.74833499999997,
+    "exit_t": "2026-12-10 13:22:00+05:30",
+    "reason": "stop",
+    "sym": "SAIL",
+    "side": "short",
+    "qty": 158.0,
+    "costs": 26.04,
+    "pnl": -548.25,
+    "r_mult": -1.1
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 153.44324000000003,
+    "entry_t": "2026-12-10 09:36:00+05:30",
+    "exit": 155.27759999999998,
+    "exit_t": "2026-12-10 10:39:00+05:30",
+    "reason": "stop",
+    "sym": "SAIL",
+    "side": "short",
+    "qty": 297.0,
+    "costs": 48.68,
+    "pnl": -593.48,
+    "r_mult": -1.19
+   }
+  },
+  {
+   "sym": "GRASIM",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "GRASIM",
+    "side": "long",
+    "qty": 5.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "GRASIM",
+    "side": "long",
+    "qty": 14.0
+   }
+  },
+  {
+   "sym": "ZYDUSLIFE",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "ZYDUSLIFE",
+    "side": "long",
+    "qty": 24.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "ZYDUSLIFE",
+    "side": "long",
+    "qty": 39.0
+   }
+  },
+  {
+   "sym": "HBLENGINE",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "HBLENGINE",
+    "side": "long",
+    "qty": 14.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "HBLENGINE",
+    "side": "long",
+    "qty": 45.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 153.44324000000003,
+     "entry_t": "2026-12-10 09:36:00+05:30",
+     "exit": 156.74833499999997,
+     "exit_t": "2026-12-10 13:22:00+05:30",
+     "reason": "stop",
+     "sym": "SAIL",
+     "side": "short",
+     "qty": 158.0,
+     "costs": 26.04,
+     "pnl": -548.25,
+     "r_mult": -1.1
+    },
+    {
+     "status": "not_triggered",
+     "sym": "GRASIM",
+     "side": "long",
+     "qty": 5.0
+    }
+   ],
+   "end_cash": 99451.75
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 153.44324000000003,
+     "entry_t": "2026-12-10 09:36:00+05:30",
+     "exit": 156.74833499999997,
+     "exit_t": "2026-12-10 13:22:00+05:30",
+     "reason": "stop",
+     "sym": "SAIL",
+     "side": "short",
+     "qty": 158.0,
+     "costs": 26.04,
+     "pnl": -548.25,
+     "r_mult": -1.1
+    },
+    {
+     "status": "not_triggered",
+     "sym": "GRASIM",
+     "side": "long",
+     "qty": 5.0
+    }
+   ],
+   "end_cash": 99451.75
+  }
+ }
+}
