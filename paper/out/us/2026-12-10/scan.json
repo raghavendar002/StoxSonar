@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "date": "2026-12-10",
+  "market": "us",
+  "checkpoint_et": "2026-12-10 09:50:00-05:00",
+  "spy_move_today": 0.0055009473048233115,
+  "universe": 100,
+  "signals": 0,
+  "near_misses": [
+   {
+    "sym": "ADBE",
+    "relvol": 10.9906,
+    "dist_or_hi": -0.0081,
+    "move_today": 0.0285
+   },
+   {
+    "sym": "AIG",
+    "relvol": 2.7785,
+    "dist_or_hi": -0.0034,
+    "move_today": 0.0012
+   },
+   {
+    "sym": "AVGO",
+    "relvol": 2.6875,
+    "dist_or_hi": -0.0047,
+    "move_today": 0.029
+   },
+   {
+    "sym": "TMUS",
+    "relvol": 2.181,
+    "dist_or_hi": -0.0145,
+    "move_today": -0.0116
+   },
+   {
+    "sym": "GM",
+    "relvol": 1.8868,
+    "dist_or_hi": -0.0065,
+    "move_today": -0.0065
+   },
+   {
+    "sym": "CAT",
+    "relvol": 1.8175,
+    "dist_or_hi": -0.0106,
+    "move_today": -0.0027
+   },
+   {
+    "sym": "IBM",
+    "relvol": 1.6644,
+    "dist_or_hi": -0.0042,
+    "move_today": 0.0066
+   },
+   {
+    "sym": "PFE",
+    "relvol": 1.4793,
+    "dist_or_hi": -0.0128,
+    "move_today": -0.0038
+   },
+   {
+    "sym": "UPS",
+    "relvol": 1.372,
+    "dist_or_hi": -0.0044,
+    "move_today": -0.0013
+   },
+   {
+    "sym": "TGT",
+    "relvol": 1.3395,
+    "dist_or_hi": -0.0071,
+    "move_today": 0.0048
+   }
+  ]
+ },
+ "candidates": []
+}
