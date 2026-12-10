@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-10T04:04:33+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "SAIL",
+   "side": "short",
+   "trigger": 153.52,
+   "stop": 156.67,
+   "target": 147.23,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "GRASIM",
+   "side": "long",
+   "trigger": 3231.61,
+   "stop": 3145.1,
+   "target": 3404.64,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "SAIL",
+    "side": "short",
+    "trigger": 153.52,
+    "stop": 156.67,
+    "target": 147.23,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "GRASIM",
+    "side": "long",
+    "trigger": 3231.61,
+    "stop": 3145.1,
+    "target": 3404.64,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "SAIL",
+    "side": "short",
+    "trigger": 153.52,
+    "stop": 156.67,
+    "target": 147.23,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "GRASIM",
+    "side": "long",
+    "trigger": 3231.61,
+    "stop": 3145.1,
+    "target": 3404.64,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
