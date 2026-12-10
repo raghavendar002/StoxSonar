@@ -1,20 +1,9 @@
 {
- "checked_utc": "2026-12-09T15:16:26+00:00",
+ "checked_utc": "2026-12-10T01:09:15+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
    "days": [
-    {
-     "date": "2026-12-02",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 4,
-     "settled": true,
-     "scored": 4,
-     "twin_trades": 2,
-     "judge_trades": 2,
-     "state": "learned"
-    },
     {
      "date": "2026-12-03",
      "scanned": true,
@@ -58,22 +47,11 @@
      "twin_trades": 2,
      "judge_trades": 0,
      "state": "learned"
-    },
-    {
-     "date": "2026-12-09",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 4,
-     "settled": true,
-     "scored": 4,
-     "twin_trades": 1,
-     "judge_trades": 1,
-     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-09",
-   "last_learned": "2026-12-09"
+   "last_ok": "2026-12-08",
+   "last_learned": "2026-12-08"
   },
   "us-intra": {
    "name": "US intraday",
@@ -132,25 +110,26 @@
      "twin_trades": 2,
      "judge_trades": 0,
      "state": "learned"
+    },
+    {
+     "date": "2026-12-09",
+     "scanned": true,
+     "replayed": false,
+     "candidates": 2,
+     "settled": true,
+     "scored": 2,
+     "twin_trades": 2,
+     "judge_trades": 0,
+     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-08",
-   "last_learned": "2026-12-08"
+   "last_ok": "2026-12-09",
+   "last_learned": "2026-12-09"
   },
   "in-mid": {
    "name": "India mid-term",
    "days": [
-    {
-     "date": "2026-12-02",
-     "ran": true,
-     "candidates": 1,
-     "debated": 1,
-     "twin": 1,
-     "closed": 1,
-     "late": false,
-     "state": "learned"
-    },
     {
      "date": "2026-12-03",
      "ran": true,
@@ -238,10 +217,20 @@
      "closed": 0,
      "late": false,
      "state": "learned"
+    },
+    {
+     "date": "2026-12-08",
+     "ran": true,
+     "candidates": 0,
+     "debated": 0,
+     "twin": 1,
+     "closed": 0,
+     "late": false,
+     "state": "no_candidates"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-07",
+   "last_ok": "2026-12-08",
    "last_learned": "2026-12-07"
   }
  },
