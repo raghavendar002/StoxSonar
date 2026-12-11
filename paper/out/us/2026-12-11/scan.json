@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "date": "2026-12-11",
+  "market": "us",
+  "checkpoint_et": "2026-12-11 09:50:00-05:00",
+  "spy_move_today": -0.0002419383342084913,
+  "universe": 100,
+  "signals": 0,
+  "near_misses": [
+   {
+    "sym": "INTU",
+    "relvol": 2.4914,
+    "dist_or_hi": -0.0084,
+    "move_today": 0.0155
+   },
+   {
+    "sym": "BAC",
+    "relvol": 2.0513,
+    "dist_or_hi": -0.0066,
+    "move_today": 0.001
+   },
+   {
+    "sym": "META",
+    "relvol": 1.7454,
+    "dist_or_hi": -0.0194,
+    "move_today": -0.0043
+   },
+   {
+    "sym": "CVX",
+    "relvol": 1.6925,
+    "dist_or_hi": -0.0087,
+    "move_today": -0.0045
+   },
+   {
+    "sym": "COST",
+    "relvol": 1.6795,
+    "dist_or_hi": -0.0102,
+    "move_today": -0.0093
+   },
+   {
+    "sym": "GOOGL",
+    "relvol": 1.5866,
+    "dist_or_hi": -0.0193,
+    "move_today": -0.0068
+   },
+   {
+    "sym": "COP",
+    "relvol": 1.5826,
+    "dist_or_hi": -0.0113,
+    "move_today": -0.0044
+   },
+   {
+    "sym": "NFLX",
+    "relvol": 1.5757,
+    "dist_or_hi": -0.0048,
+    "move_today": 0.0107
+   },
+   {
+    "sym": "AVGO",
+    "relvol": 1.5036,
+    "dist_or_hi": -0.0163,
+    "move_today": 0.0067
+   },
+   {
+    "sym": "F",
+    "relvol": 1.4977,
+    "dist_or_hi": -0.0038,
+    "move_today": 0.0174
+   }
+  ]
+ },
+ "candidates": []
+}
