@@ -1,0 +1,209 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "KEC",
+    "side": "long",
+    "qty": 39.0
+   },
+   {
+    "status": "closed",
+    "entry": 510.71522999999996,
+    "entry_t": "2026-12-11 09:47:00+05:30",
+    "exit": 518.8904494018554,
+    "exit_t": "2026-12-11 15:15:00+05:30",
+    "reason": "time",
+    "sym": "KOTAKBANK",
+    "side": "long",
+    "qty": 91.0,
+    "costs": 49.76,
+    "pnl": 694.18,
+    "r_mult": 1.4
+   }
+  ],
+  "end_cash": 100694.18
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "KEC",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "KEC",
+    "side": "long",
+    "qty": 39.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "KEC",
+    "side": "long",
+    "qty": 91.0
+   }
+  },
+  {
+   "sym": "KOTAKBANK",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 510.71522999999996,
+    "entry_t": "2026-12-11 09:47:00+05:30",
+    "exit": 518.8904494018554,
+    "exit_t": "2026-12-11 15:15:00+05:30",
+    "reason": "time",
+    "sym": "KOTAKBANK",
+    "side": "long",
+    "qty": 91.0,
+    "costs": 49.76,
+    "pnl": 694.18,
+    "r_mult": 1.4
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 511.05539999999996,
+    "entry_t": "2026-12-11 10:09:00+05:30",
+    "exit": 515.3422,
+    "exit_t": "2026-12-11 12:37:00+05:30",
+    "reason": "target",
+    "sym": "KOTAKBANK",
+    "side": "long",
+    "qty": 97.0,
+    "costs": 52.84,
+    "pnl": 362.98,
+    "r_mult": 1.21
+   }
+  },
+  {
+   "sym": "CDSL",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 1372.5233950000002,
+    "entry_t": "2026-12-11 09:46:00+05:30",
+    "exit": 1391.7955255737304,
+    "exit_t": "2026-12-11 15:15:00+05:30",
+    "reason": "time",
+    "sym": "CDSL",
+    "side": "short",
+    "qty": 10.0,
+    "costs": 14.68,
+    "pnl": -207.4,
+    "r_mult": -0.45
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1372.5134,
+    "entry_t": "2026-12-11 09:46:00+05:30",
+    "exit": 1389.6944999999998,
+    "exit_t": "2026-12-11 12:57:00+05:30",
+    "reason": "stop",
+    "sym": "CDSL",
+    "side": "short",
+    "qty": 31.0,
+    "costs": 45.46,
+    "pnl": -578.07,
+    "r_mult": -1.18
+   }
+  },
+  {
+   "sym": "SAIL",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 156.97147805023195,
+    "entry_t": "2026-12-11 10:15:00+05:30",
+    "exit": 156.54823622131346,
+    "exit_t": "2026-12-11 15:15:00+05:30",
+    "reason": "time",
+    "sym": "SAIL",
+    "side": "short",
+    "qty": 318.0,
+    "costs": 52.85,
+    "pnl": 81.74,
+    "r_mult": 0.18
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 156.97147805023195,
+    "entry_t": "2026-12-11 10:15:00+05:30",
+    "exit": 156.54823622131346,
+    "exit_t": "2026-12-11 15:15:00+05:30",
+    "reason": "time",
+    "sym": "SAIL",
+    "side": "short",
+    "qty": 318.0,
+    "costs": 52.85,
+    "pnl": 81.74,
+    "r_mult": 0.18
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 301.400625,
+     "entry_t": "2026-12-11 13:02:00+05:30",
+     "exit": 304.9474561004639,
+     "exit_t": "2026-12-11 15:15:00+05:30",
+     "reason": "time",
+     "sym": "BPCL",
+     "side": "long",
+     "qty": 81.0,
+     "costs": 26.07,
+     "pnl": 261.22,
+     "r_mult": 0.52
+    },
+    {
+     "status": "closed",
+     "entry": 510.71522999999996,
+     "entry_t": "2026-12-11 09:47:00+05:30",
+     "exit": 518.8904494018554,
+     "exit_t": "2026-12-11 15:15:00+05:30",
+     "reason": "time",
+     "sym": "KOTAKBANK",
+     "side": "long",
+     "qty": 91.0,
+     "costs": 49.76,
+     "pnl": 694.18,
+     "r_mult": 1.4
+    }
+   ],
+   "end_cash": 100955.41
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "KEC",
+     "side": "long",
+     "qty": 39.0
+    },
+    {
+     "status": "closed",
+     "entry": 510.71522999999996,
+     "entry_t": "2026-12-11 09:47:00+05:30",
+     "exit": 518.8904494018554,
+     "exit_t": "2026-12-11 15:15:00+05:30",
+     "reason": "time",
+     "sym": "KOTAKBANK",
+     "side": "long",
+     "qty": 91.0,
+     "costs": 49.76,
+     "pnl": 694.18,
+     "r_mult": 1.4
+    }
+   ],
+   "end_cash": 100694.18
+  }
+ }
+}
