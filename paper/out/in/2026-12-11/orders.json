@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-11T04:04:16+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "KEC",
+   "side": "long",
+   "trigger": 324.96,
+   "stop": 312.3,
+   "target": 350.29,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  },
+  {
+   "sym": "KOTAKBANK",
+   "side": "long",
+   "trigger": 510.46,
+   "stop": 505.0,
+   "target": 521.37,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "BPCL",
+    "side": "long",
+    "trigger": 301.25,
+    "stop": 295.1,
+    "target": 313.55,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "KOTAKBANK",
+    "side": "long",
+    "trigger": 510.46,
+    "stop": 505.0,
+    "target": 521.37,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "KEC",
+    "side": "long",
+    "trigger": 324.96,
+    "stop": 312.3,
+    "target": 350.29,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   },
+   {
+    "sym": "KOTAKBANK",
+    "side": "long",
+    "trigger": 510.46,
+    "stop": 505.0,
+    "target": 521.37,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
