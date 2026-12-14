@@ -1,0 +1,113 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "AVGO",
+    "side": "long",
+    "qty": 0.3432
+   },
+   {
+    "status": "closed",
+    "entry": 137.68753566284178,
+    "entry_t": "2026-12-14 09:49:00-05:00",
+    "exit": 138.692257220459,
+    "exit_t": "2026-12-14 15:50:00-05:00",
+    "reason": "time",
+    "sym": "PEP",
+    "side": "long",
+    "qty": 2.0576,
+    "costs": 0.0083,
+    "pnl": 2.06,
+    "r_mult": 0.41
+   }
+  ],
+  "end_cash": 1002.06
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "AVGO",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "AVGO",
+    "side": "long",
+    "qty": 0.3432
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "AVGO",
+    "side": "long",
+    "qty": 0.885
+   }
+  },
+  {
+   "sym": "PEP",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 137.68753566284178,
+    "entry_t": "2026-12-14 09:49:00-05:00",
+    "exit": 138.692257220459,
+    "exit_t": "2026-12-14 15:50:00-05:00",
+    "reason": "time",
+    "sym": "PEP",
+    "side": "long",
+    "qty": 2.0576,
+    "costs": 0.0083,
+    "pnl": 2.06,
+    "r_mult": 0.41
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 137.72753999999998,
+    "entry_t": "2026-12-14 09:49:00-05:00",
+    "exit": 138.692257220459,
+    "exit_t": "2026-12-14 15:50:00-05:00",
+    "reason": "time",
+    "sym": "PEP",
+    "side": "long",
+    "qty": 3.6311,
+    "costs": 0.0146,
+    "pnl": 3.49,
+    "r_mult": 0.84
+   }
+  },
+  {
+   "sym": "AXP",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 306.94638676757813,
+    "entry_t": "2026-12-14 09:49:00-05:00",
+    "exit": 302.549478,
+    "exit_t": "2026-12-14 11:42:00-05:00",
+    "reason": "stop",
+    "sym": "AXP",
+    "side": "long",
+    "qty": 1.2788,
+    "costs": 0.011,
+    "pnl": -5.63,
+    "r_mult": -1.13
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 306.94638676757813,
+    "entry_t": "2026-12-14 09:49:00-05:00",
+    "exit": 304.73904000000005,
+    "exit_t": "2026-12-14 10:13:00-05:00",
+    "reason": "stop",
+    "sym": "AXP",
+    "side": "long",
+    "qty": 1.6312,
+    "costs": 0.0141,
+    "pnl": -3.61,
+    "r_mult": -1.29
+   }
+  }
+ ]
+}
