@@ -1,0 +1,26 @@
+{
+ "decided": "2026-12-14T14:48:19+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "AVGO",
+   "side": "long",
+   "trigger": 366.35,
+   "stop": 351.78,
+   "target": 395.5,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  },
+  {
+   "sym": "PEP",
+   "side": "long",
+   "trigger": 137.58,
+   "stop": 135.15,
+   "target": 142.44,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
