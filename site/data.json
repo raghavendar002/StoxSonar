@@ -1,18 +1,74 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-15",
  "engine_version": "0.2.0",
  "site_url": "https://raghavendar002.github.io/StoxSonar/",
  "regime": "Healthy",
  "buys_allowed": true,
  "benchmark_above_rising_sma200": true,
- "stocks": 1295,
+ "stocks": 1292,
  "breadth": {
-  "Basing": 12.7,
-  "Advancing": 44.9,
-  "Topping": 12.4,
-  "Declining": 30.0
+  "Basing": 11.8,
+  "Advancing": 44.6,
+  "Topping": 12.1,
+  "Declining": 31.6
  },
  "breakouts": [
+  {
+   "symbol": "GALAPREC",
+   "grade": "A",
+   "direction": "up",
+   "trigger_date": "2026-12-15",
+   "stage": 2,
+   "stage_now": 2,
+   "stage_age": 132,
+   "template": 8,
+   "rs_rank": 94,
+   "base_len": 23,
+   "depth_pct": 23.2,
+   "vol_ratio": 121.6,
+   "status": "Extended",
+   "score": 0.57,
+   "stop_pct": -12.8,
+   "sessions": 0,
+   "move_pct": 0.0,
+   "source": "live",
+   "plan": {
+    "qty": 2,
+    "max_buy": 1461.09,
+    "stop": 1211.57,
+    "value_rs": 2780,
+    "risk_rs": 356,
+    "worst_risk_rs": 499,
+    "max_buy_pct": 5.1,
+    "stop_pct": -12.8,
+    "exit_by": "2027-01-13"
+   }
+  }
+ ],
+ "breakdowns": [
+  {
+   "symbol": "EPL",
+   "grade": "A",
+   "direction": "down",
+   "trigger_date": "2026-12-15",
+   "stage": 3,
+   "stage_now": 3,
+   "stage_age": 8,
+   "template": 3,
+   "rs_rank": 41,
+   "base_len": 31,
+   "depth_pct": 14.6,
+   "vol_ratio": 1.7,
+   "status": "Active",
+   "score": null,
+   "stop_pct": 8.1,
+   "sessions": 0,
+   "move_pct": 0.0,
+   "source": "live",
+   "plan": null
+  }
+ ],
+ "open_signals": [
   {
    "symbol": "ROTO",
    "grade": "B",
@@ -20,7 +76,7 @@
    "trigger_date": "2026-12-14",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 5,
+   "stage_age": 6,
    "template": 8,
    "rs_rank": 87,
    "base_len": 21,
@@ -29,8 +85,8 @@
    "status": "Active",
    "score": 0.35,
    "stop_pct": -11.2,
-   "sessions": 0,
-   "move_pct": 0.0,
+   "sessions": 1,
+   "move_pct": -4.0,
    "source": "live",
    "plan": {
     "qty": 53,
@@ -43,10 +99,7 @@
     "stop_pct": -11.2,
     "exit_by": "2027-01-12"
    }
-  }
- ],
- "breakdowns": [],
- "open_signals": [
+  },
   {
    "symbol": "BANCOINDIA",
    "grade": "B",
@@ -54,7 +107,7 @@
    "trigger_date": "2026-12-11",
    "stage": 1,
    "stage_now": 2,
-   "stage_age": 0,
+   "stage_age": 1,
    "template": 8,
    "rs_rank": 81,
    "base_len": 15,
@@ -63,8 +116,8 @@
    "status": "Extended",
    "score": 0.52,
    "stop_pct": -9.7,
-   "sessions": 1,
-   "move_pct": -3.3,
+   "sessions": 2,
+   "move_pct": -3.5,
    "source": "live",
    "plan": {
     "qty": 6,
@@ -85,7 +138,7 @@
    "trigger_date": "2026-12-08",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 62,
+   "stage_age": 63,
    "template": 8,
    "rs_rank": 86,
    "base_len": 16,
@@ -94,8 +147,8 @@
    "status": "Active",
    "score": 0.19,
    "stop_pct": -8.1,
-   "sessions": 4,
-   "move_pct": 1.5,
+   "sessions": 5,
+   "move_pct": -0.9,
    "source": "live",
    "plan": {
     "qty": 11,
@@ -116,7 +169,7 @@
    "trigger_date": "2026-12-08",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 119,
+   "stage_age": 120,
    "template": 8,
    "rs_rank": 93,
    "base_len": 15,
@@ -125,8 +178,8 @@
    "status": "Active",
    "score": 0.54,
    "stop_pct": -10.5,
-   "sessions": 4,
-   "move_pct": -1.3,
+   "sessions": 5,
+   "move_pct": -0.5,
    "source": "live",
    "plan": {
     "qty": 15,
@@ -178,7 +231,7 @@
    "trigger_date": "2026-12-04",
    "stage": 4,
    "stage_now": 4,
-   "stage_age": 40,
+   "stage_age": 41,
    "template": 1,
    "rs_rank": 3,
    "base_len": 22,
@@ -187,8 +240,8 @@
    "status": "Active",
    "score": null,
    "stop_pct": 6.9,
-   "sessions": 6,
-   "move_pct": -0.9,
+   "sessions": 7,
+   "move_pct": 5.8,
    "source": "live",
    "plan": null
   },
@@ -199,17 +252,17 @@
    "trigger_date": "2026-12-02",
    "stage": 2,
    "stage_now": 2,
-   "stage_age": 159,
+   "stage_age": 160,
    "template": 8,
    "rs_rank": 99,
    "base_len": 15,
    "depth_pct": 25.1,
    "vol_ratio": 4.3,
-   "status": "Active",
+   "status": "Extended",
    "score": 1.51,
    "stop_pct": -13.9,
-   "sessions": 8,
-   "move_pct": -3.0,
+   "sessions": 9,
+   "move_pct": 1.0,
    "source": "live",
    "plan": {
     "qty": 1,
@@ -222,44 +275,13 @@
     "stop_pct": -13.9,
     "exit_by": "2026-12-31"
    }
-  },
-  {
-   "symbol": "WOCKPHARMA",
-   "grade": "B",
-   "direction": "up",
-   "trigger_date": "2026-12-01",
-   "stage": 2,
-   "stage_now": 2,
-   "stage_age": 132,
-   "template": 8,
-   "rs_rank": 91,
-   "base_len": 45,
-   "depth_pct": 33.2,
-   "vol_ratio": 3.5,
-   "status": "Active",
-   "score": 0.24,
-   "stop_pct": -9.6,
-   "sessions": 9,
-   "move_pct": -5.5,
-   "source": "live",
-   "plan": {
-    "qty": 2,
-    "max_buy": 2538.83,
-    "stop": 2211.13,
-    "value_rs": 4890,
-    "risk_rs": 468,
-    "worst_risk_rs": 655,
-    "max_buy_pct": 3.8,
-    "stop_pct": -9.6,
-    "exit_by": "2026-12-30"
-   }
   }
  ],
  "closed_today": [],
  "track_record_live": [
   {
    "grade": "A",
-   "signals": 2,
+   "signals": 3,
    "closed": 0,
    "confirmed_pct": NaN,
    "failed_pct": NaN,
@@ -272,8 +294,8 @@
   {
    "grade": "B",
    "signals": 12,
-   "closed": 7,
-   "confirmed_pct": 57.1,
+   "closed": 8,
+   "confirmed_pct": 50.0,
    "failed_pct": 0.0,
    "measured_21": 7,
    "avg_excess_21_pct": 2.4,
@@ -283,15 +305,15 @@
   },
   {
    "grade": "C",
-   "signals": 38,
+   "signals": 39,
    "closed": 32,
    "confirmed_pct": 53.1,
    "failed_pct": 15.6,
-   "measured_21": 21,
-   "avg_excess_21_pct": -3.0,
-   "median_excess_21_pct": -3.7,
-   "win_pct_21": 42.9,
-   "avg_r_21": 0.3
+   "measured_21": 24,
+   "avg_excess_21_pct": -2.1,
+   "median_excess_21_pct": -1.0,
+   "win_pct_21": 45.8,
+   "avg_r_21": 0.35
   }
  ],
  "track_record_replay": [
@@ -347,7 +369,7 @@
   },
   {
    "grade": "B",
-   "signals": 9,
+   "signals": 10,
    "closed": 6,
    "confirmed_pct": 83.3,
    "failed_pct": 0.0,
@@ -359,37 +381,37 @@
   },
   {
    "grade": "C",
-   "signals": 40,
-   "closed": 32,
-   "confirmed_pct": 50.0,
-   "failed_pct": 15.6,
-   "measured_21": 24,
-   "avg_excess_21_pct": -1.9,
-   "median_excess_21_pct": -3.9,
-   "win_pct_21": 41.7,
-   "avg_r_21": 0.31
+   "signals": 41,
+   "closed": 33,
+   "confirmed_pct": 48.5,
+   "failed_pct": 15.2,
+   "measured_21": 27,
+   "avg_excess_21_pct": -1.3,
+   "median_excess_21_pct": -1.6,
+   "win_pct_21": 44.4,
+   "avg_r_21": 0.35
   }
  ],
- "live_signals": 81,
+ "live_signals": 84,
  "books": [
   {
    "book": "debated",
    "direction": "down",
    "picks": 4,
-   "closed": 1,
-   "open": 3,
+   "closed": 2,
+   "open": 2,
    "skipped": 0,
-   "avg_r": -1.08,
-   "median_r": -1.08,
+   "avg_r": -1.1,
+   "median_r": -1.1,
    "win_pct": 0.0,
-   "avg_excess_pct": -10.7
+   "avg_excess_pct": -9.2
   },
   {
    "book": "debated",
    "direction": "up",
-   "picks": 6,
+   "picks": 7,
    "closed": 1,
-   "open": 5,
+   "open": 6,
    "skipped": 0,
    "avg_r": 1.05,
    "median_r": 1.05,
@@ -399,9 +421,9 @@
   {
    "book": "raw",
    "direction": "up",
-   "picks": 7,
+   "picks": 8,
    "closed": 0,
-   "open": 5,
+   "open": 6,
    "skipped": 1,
    "avg_r": null,
    "median_r": null,
@@ -411,26 +433,26 @@
   {
    "book": "twin",
    "direction": "down",
-   "picks": 10,
-   "closed": 7,
-   "open": 3,
+   "picks": 11,
+   "closed": 8,
+   "open": 2,
    "skipped": 0,
-   "avg_r": -0.71,
-   "median_r": -1.04,
-   "win_pct": 28.6,
-   "avg_excess_pct": -2.8
+   "avg_r": -0.76,
+   "median_r": -1.05,
+   "win_pct": 25.0,
+   "avg_excess_pct": -3.4
   },
   {
    "book": "twin",
    "direction": "up",
-   "picks": 52,
-   "closed": 33,
-   "open": 18,
+   "picks": 54,
+   "closed": 36,
+   "open": 16,
    "skipped": 0,
-   "avg_r": 0.14,
-   "median_r": -0.0,
-   "win_pct": 48.5,
-   "avg_excess_pct": -2.5
+   "avg_r": 0.18,
+   "median_r": 0.08,
+   "win_pct": 50.0,
+   "avg_excess_pct": -2.0
   }
  ]
 }
