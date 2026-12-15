@@ -1,0 +1,188 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 990.954275,
+    "entry_t": "2026-12-15 09:52:00+05:30",
+    "exit": 996.5980255737304,
+    "exit_t": "2026-12-15 13:22:00+05:30",
+    "reason": "time",
+    "sym": "SONACOMS",
+    "side": "short",
+    "qty": 22.0,
+    "costs": 23.2,
+    "pnl": -147.36,
+    "r_mult": -0.31
+   },
+   {
+    "status": "not_triggered",
+    "sym": "GAIL",
+    "side": "short",
+    "qty": 51.0
+   }
+  ],
+  "end_cash": 99852.64
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 990.954275,
+    "entry_t": "2026-12-15 09:52:00+05:30",
+    "exit": 996.5980255737304,
+    "exit_t": "2026-12-15 13:22:00+05:30",
+    "reason": "time",
+    "sym": "SONACOMS",
+    "side": "short",
+    "qty": 35.0,
+    "costs": 36.91,
+    "pnl": -234.44,
+    "r_mult": -0.48
+   },
+   {
+    "status": "not_triggered",
+    "sym": "GAIL",
+    "side": "short",
+    "qty": 250.0
+   }
+  ],
+  "end_cash": 99765.56
+ },
+ "shadow": [
+  {
+   "sym": "SONACOMS",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 990.954275,
+    "entry_t": "2026-12-15 09:52:00+05:30",
+    "exit": 996.5980255737304,
+    "exit_t": "2026-12-15 13:22:00+05:30",
+    "reason": "time",
+    "sym": "SONACOMS",
+    "side": "short",
+    "qty": 22.0,
+    "costs": 23.2,
+    "pnl": -147.36,
+    "r_mult": -0.31
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 990.954275,
+    "entry_t": "2026-12-15 09:52:00+05:30",
+    "exit": 996.5980255737304,
+    "exit_t": "2026-12-15 13:22:00+05:30",
+    "reason": "time",
+    "sym": "SONACOMS",
+    "side": "short",
+    "qty": 35.0,
+    "costs": 36.91,
+    "pnl": -234.44,
+    "r_mult": -0.48
+   }
+  },
+  {
+   "sym": "GAIL",
+   "side": "short",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "GAIL",
+    "side": "short",
+    "qty": 51.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "GAIL",
+    "side": "short",
+    "qty": 250.0
+   }
+  },
+  {
+   "sym": "TORNTPHARM",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "TORNTPHARM",
+    "side": "long",
+    "qty": 9.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "TORNTPHARM",
+    "side": "long",
+    "qty": 9.0
+   }
+  },
+  {
+   "sym": "SHRIPISTON",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SHRIPISTON",
+    "side": "long",
+    "qty": 4.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SHRIPISTON",
+    "side": "long",
+    "qty": 11.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "not_triggered",
+     "sym": "GAIL",
+     "side": "short",
+     "qty": 57.0
+    },
+    {
+     "status": "closed",
+     "entry": 12217.778055,
+     "entry_t": "2026-12-15 09:50:00+05:30",
+     "exit": 12295.144499999999,
+     "exit_t": "2026-12-15 13:22:00+05:30",
+     "reason": "time",
+     "sym": "ULTRACEMCO",
+     "side": "short",
+     "qty": 2.0,
+     "costs": 26.01,
+     "pnl": -180.74,
+     "r_mult": -0.53
+    }
+   ],
+   "end_cash": 99819.26
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 990.954275,
+     "entry_t": "2026-12-15 09:52:00+05:30",
+     "exit": 996.5980255737304,
+     "exit_t": "2026-12-15 13:22:00+05:30",
+     "reason": "time",
+     "sym": "SONACOMS",
+     "side": "short",
+     "qty": 22.0,
+     "costs": 23.2,
+     "pnl": -147.36,
+     "r_mult": -0.31
+    },
+    {
+     "status": "not_triggered",
+     "sym": "GAIL",
+     "side": "short",
+     "qty": 51.0
+    }
+   ],
+   "end_cash": 99852.64
+  }
+ }
+}
