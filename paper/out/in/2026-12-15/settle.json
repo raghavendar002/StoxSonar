@@ -5,15 +5,15 @@
     "status": "closed",
     "entry": 990.954275,
     "entry_t": "2026-12-15 09:52:00+05:30",
-    "exit": 996.5980255737304,
-    "exit_t": "2026-12-15 13:22:00+05:30",
+    "exit": 998.6991122131348,
+    "exit_t": "2026-12-15 15:15:00+05:30",
     "reason": "time",
     "sym": "SONACOMS",
     "side": "short",
     "qty": 22.0,
-    "costs": 23.2,
-    "pnl": -147.36,
-    "r_mult": -0.31
+    "costs": 23.23,
+    "pnl": -193.62,
+    "r_mult": -0.4
    },
    {
     "status": "not_triggered",
@@ -22,7 +22,7 @@
     "qty": 51.0
    }
   ],
-  "end_cash": 99852.64
+  "end_cash": 99806.38
  },
  "judge": {
   "trades": [
@@ -30,15 +30,15 @@
     "status": "closed",
     "entry": 990.954275,
     "entry_t": "2026-12-15 09:52:00+05:30",
-    "exit": 996.5980255737304,
-    "exit_t": "2026-12-15 13:22:00+05:30",
-    "reason": "time",
+    "exit": 1006.00275,
+    "exit_t": "2026-12-15 13:40:00+05:30",
+    "reason": "stop",
     "sym": "SONACOMS",
     "side": "short",
     "qty": 35.0,
-    "costs": 36.91,
-    "pnl": -234.44,
-    "r_mult": -0.48
+    "costs": 37.12,
+    "pnl": -563.82,
+    "r_mult": -1.15
    },
    {
     "status": "not_triggered",
@@ -47,7 +47,7 @@
     "qty": 250.0
    }
   ],
-  "end_cash": 99765.56
+  "end_cash": 99436.18
  },
  "shadow": [
   {
@@ -57,29 +57,29 @@
     "status": "closed",
     "entry": 990.954275,
     "entry_t": "2026-12-15 09:52:00+05:30",
-    "exit": 996.5980255737304,
-    "exit_t": "2026-12-15 13:22:00+05:30",
+    "exit": 998.6991122131348,
+    "exit_t": "2026-12-15 15:15:00+05:30",
     "reason": "time",
     "sym": "SONACOMS",
     "side": "short",
     "qty": 22.0,
-    "costs": 23.2,
-    "pnl": -147.36,
-    "r_mult": -0.31
+    "costs": 23.23,
+    "pnl": -193.62,
+    "r_mult": -0.4
    },
    "judge_levels": {
     "status": "closed",
     "entry": 990.954275,
     "entry_t": "2026-12-15 09:52:00+05:30",
-    "exit": 996.5980255737304,
-    "exit_t": "2026-12-15 13:22:00+05:30",
-    "reason": "time",
+    "exit": 1006.00275,
+    "exit_t": "2026-12-15 13:40:00+05:30",
+    "reason": "stop",
     "sym": "SONACOMS",
     "side": "short",
     "qty": 35.0,
-    "costs": 36.91,
-    "pnl": -234.44,
-    "r_mult": -0.48
+    "costs": 37.12,
+    "pnl": -563.82,
+    "r_mult": -1.15
    }
   },
   {
@@ -102,16 +102,32 @@
    "sym": "TORNTPHARM",
    "side": "long",
    "rule": {
-    "status": "not_triggered",
+    "status": "closed",
+    "entry": 5121.61953,
+    "entry_t": "2026-12-15 13:58:00+05:30",
+    "exit": 5114.4415,
+    "exit_t": "2026-12-15 15:15:00+05:30",
+    "reason": "time",
     "sym": "TORNTPHARM",
     "side": "long",
-    "qty": 9.0
+    "qty": 9.0,
+    "costs": 48.84,
+    "pnl": -113.44,
+    "r_mult": -0.28
    },
    "judge_levels": {
-    "status": "not_triggered",
+    "status": "closed",
+    "entry": 5121.559499999999,
+    "entry_t": "2026-12-15 13:58:00+05:30",
+    "exit": 5114.4415,
+    "exit_t": "2026-12-15 15:15:00+05:30",
+    "reason": "time",
     "sym": "TORNTPHARM",
     "side": "long",
-    "qty": 9.0
+    "qty": 9.0,
+    "costs": 48.84,
+    "pnl": -112.9,
+    "r_mult": -0.28
    }
   },
   {
@@ -146,18 +162,18 @@
      "status": "closed",
      "entry": 12217.778055,
      "entry_t": "2026-12-15 09:50:00+05:30",
-     "exit": 12295.144499999999,
-     "exit_t": "2026-12-15 13:22:00+05:30",
+     "exit": 12157.075499999999,
+     "exit_t": "2026-12-15 15:15:00+05:30",
      "reason": "time",
      "sym": "ULTRACEMCO",
      "side": "short",
      "qty": 2.0,
-     "costs": 26.01,
-     "pnl": -180.74,
-     "r_mult": -0.53
+     "costs": 25.84,
+     "pnl": 95.57,
+     "r_mult": 0.28
     }
    ],
-   "end_cash": 99819.26
+   "end_cash": 100095.57
   },
   "wide": {
    "trades": [
@@ -165,15 +181,15 @@
      "status": "closed",
      "entry": 990.954275,
      "entry_t": "2026-12-15 09:52:00+05:30",
-     "exit": 996.5980255737304,
-     "exit_t": "2026-12-15 13:22:00+05:30",
+     "exit": 998.6991122131348,
+     "exit_t": "2026-12-15 15:15:00+05:30",
      "reason": "time",
      "sym": "SONACOMS",
      "side": "short",
      "qty": 22.0,
-     "costs": 23.2,
-     "pnl": -147.36,
-     "r_mult": -0.31
+     "costs": 23.23,
+     "pnl": -193.62,
+     "r_mult": -0.4
     },
     {
      "status": "not_triggered",
@@ -182,7 +198,7 @@
      "qty": 51.0
     }
    ],
-   "end_cash": 99852.64
+   "end_cash": 99806.38
   }
  }
 }
