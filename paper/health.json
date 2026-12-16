@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-16T04:53:34+00:00",
+ "checked_utc": "2026-12-16T05:13:12+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
@@ -67,17 +67,6 @@
   "us-intra": {
    "name": "US intraday",
    "days": [
-    {
-     "date": "2026-12-08",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 3,
-     "settled": true,
-     "scored": 3,
-     "twin_trades": 2,
-     "judge_trades": 0,
-     "state": "learned"
-    },
     {
      "date": "2026-12-09",
      "scanned": true,
@@ -189,16 +178,6 @@
   "us-mid": {
    "name": "US mid-term",
    "days": [
-    {
-     "date": "2026-12-08",
-     "ran": true,
-     "candidates": 0,
-     "debated": 0,
-     "twin": 1,
-     "closed": 0,
-     "late": false,
-     "state": "no_candidates"
-    },
     {
      "date": "2026-12-09",
      "ran": true,
