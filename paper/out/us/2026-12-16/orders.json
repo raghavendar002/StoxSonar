@@ -1,0 +1,26 @@
+{
+ "decided": "2026-12-16T14:48:13+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "SO",
+   "side": "long",
+   "trigger": 91.05,
+   "stop": 90.65,
+   "target": 91.84,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  },
+  {
+   "sym": "BKNG",
+   "side": "long",
+   "trigger": 147.14,
+   "stop": 144.86,
+   "target": 151.71,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
