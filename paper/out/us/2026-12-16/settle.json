@@ -1,0 +1,105 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 91.06821,
+    "entry_t": "2026-12-16 11:46:00-05:00",
+    "exit": 90.63187,
+    "exit_t": "2026-12-16 15:49:00-05:00",
+    "reason": "stop",
+    "sym": "SO",
+    "side": "long",
+    "qty": 5.4915,
+    "costs": 0.0147,
+    "pnl": -2.41,
+    "r_mult": -1.1
+   },
+   {
+    "status": "closed",
+    "entry": 147.16942799999998,
+    "entry_t": "2026-12-16 11:48:00-05:00",
+    "exit": 146.41071444091799,
+    "exit_t": "2026-12-16 15:50:00-05:00",
+    "reason": "time",
+    "sym": "BKNG",
+    "side": "long",
+    "qty": 2.193,
+    "costs": 0.0093,
+    "pnl": -1.67,
+    "r_mult": -0.33
+   }
+  ],
+  "end_cash": 995.92
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "SO",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 91.06821,
+    "entry_t": "2026-12-16 11:46:00-05:00",
+    "exit": 90.63187,
+    "exit_t": "2026-12-16 15:49:00-05:00",
+    "reason": "stop",
+    "sym": "SO",
+    "side": "long",
+    "qty": 5.4915,
+    "costs": 0.0147,
+    "pnl": -2.41,
+    "r_mult": -1.1
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 91.06821,
+    "entry_t": "2026-12-16 11:46:00-05:00",
+    "exit": 90.63187,
+    "exit_t": "2026-12-16 15:49:00-05:00",
+    "reason": "stop",
+    "sym": "SO",
+    "side": "long",
+    "qty": 5.4915,
+    "costs": 0.0147,
+    "pnl": -2.41,
+    "r_mult": -1.1
+   }
+  },
+  {
+   "sym": "BKNG",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 147.16942799999998,
+    "entry_t": "2026-12-16 11:48:00-05:00",
+    "exit": 146.41071444091799,
+    "exit_t": "2026-12-16 15:50:00-05:00",
+    "reason": "time",
+    "sym": "BKNG",
+    "side": "long",
+    "qty": 2.193,
+    "costs": 0.0093,
+    "pnl": -1.67,
+    "r_mult": -0.33
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 147.47949,
+    "entry_t": "2026-12-16 11:53:00-05:00",
+    "exit": 145.9708,
+    "exit_t": "2026-12-16 13:17:00-05:00",
+    "reason": "stop",
+    "sym": "BKNG",
+    "side": "long",
+    "qty": 3.391,
+    "costs": 0.0143,
+    "pnl": -5.13,
+    "r_mult": -1.04
+   }
+  }
+ ]
+}
