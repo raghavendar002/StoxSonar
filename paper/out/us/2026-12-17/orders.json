@@ -1,0 +1,26 @@
+{
+ "decided": "2026-12-17T14:48:30+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "MET",
+   "side": "long",
+   "trigger": 87.26,
+   "stop": 86.15,
+   "target": 89.48,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  },
+  {
+   "sym": "COF",
+   "side": "long",
+   "trigger": 165.83,
+   "stop": 164.77,
+   "target": 167.96,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
