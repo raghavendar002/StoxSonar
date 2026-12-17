@@ -1,0 +1,169 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 87.4374821685791,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 88.58227847442627,
+    "exit_t": "2026-12-17 15:50:00-05:00",
+    "reason": "time",
+    "sym": "MET",
+    "side": "long",
+    "qty": 4.5045,
+    "costs": 0.0118,
+    "pnl": 5.14,
+    "r_mult": 1.03
+   },
+   {
+    "status": "closed",
+    "entry": 165.863166,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 167.926408,
+    "exit_t": "2026-12-17 10:39:00-05:00",
+    "reason": "target",
+    "sym": "COF",
+    "side": "long",
+    "qty": 3.0151,
+    "costs": 0.0146,
+    "pnl": 6.21,
+    "r_mult": 1.94
+   }
+  ],
+  "end_cash": 1011.35
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "MET",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 87.4374821685791,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 88.58227847442627,
+    "exit_t": "2026-12-17 15:50:00-05:00",
+    "reason": "time",
+    "sym": "MET",
+    "side": "long",
+    "qty": 4.5045,
+    "costs": 0.0118,
+    "pnl": 5.14,
+    "r_mult": 1.03
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 87.4374821685791,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 88.38232,
+    "exit_t": "2026-12-17 10:58:00-05:00",
+    "reason": "target",
+    "sym": "MET",
+    "side": "long",
+    "qty": 5.73,
+    "costs": 0.015,
+    "pnl": 5.4,
+    "r_mult": 1.43
+   }
+  },
+  {
+   "sym": "COF",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 165.863166,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 167.926408,
+    "exit_t": "2026-12-17 10:39:00-05:00",
+    "reason": "target",
+    "sym": "COF",
+    "side": "long",
+    "qty": 3.0151,
+    "costs": 0.0146,
+    "pnl": 6.21,
+    "r_mult": 1.94
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 165.863166,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 167.926408,
+    "exit_t": "2026-12-17 10:39:00-05:00",
+    "reason": "target",
+    "sym": "COF",
+    "side": "long",
+    "qty": 3.0151,
+    "costs": 0.0146,
+    "pnl": 6.21,
+    "r_mult": 1.94
+   }
+  },
+  {
+   "sym": "UBER",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 59.66203072814941,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 58.73825,
+    "exit_t": "2026-12-17 15:50:00-05:00",
+    "reason": "time",
+    "sym": "UBER",
+    "side": "long",
+    "qty": 4.0984,
+    "costs": 0.0074,
+    "pnl": -3.79,
+    "r_mult": -0.76
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 59.66203072814941,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 58.933210694885254,
+    "exit_t": "2026-12-17 10:28:00-05:00",
+    "reason": "stop",
+    "sym": "UBER",
+    "side": "long",
+    "qty": 7.8125,
+    "costs": 0.0141,
+    "pnl": -5.71,
+    "r_mult": -1.14
+   }
+  },
+  {
+   "sym": "WFC",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 75.78515064239502,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 76.69465708465576,
+    "exit_t": "2026-12-17 15:50:00-05:00",
+    "reason": "time",
+    "sym": "WFC",
+    "side": "long",
+    "qty": 6.6015,
+    "costs": 0.0152,
+    "pnl": 5.99,
+    "r_mult": 1.28
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 75.78515064239502,
+    "entry_t": "2026-12-17 09:49:00-05:00",
+    "exit": 76.58467999999999,
+    "exit_t": "2026-12-17 11:04:00-05:00",
+    "reason": "target",
+    "sym": "WFC",
+    "side": "long",
+    "qty": 6.6015,
+    "costs": 0.0152,
+    "pnl": 5.26,
+    "r_mult": 1.48
+   }
+  }
+ ]
+}
