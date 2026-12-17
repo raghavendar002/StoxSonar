@@ -1,0 +1,189 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SIEMENS",
+    "side": "long",
+    "qty": 4.0
+   },
+   {
+    "status": "closed",
+    "entry": 822.721155,
+    "entry_t": "2026-12-17 09:35:00+05:30",
+    "exit": 811.0442872009278,
+    "exit_t": "2026-12-17 15:15:00+05:30",
+    "reason": "time",
+    "sym": "CGPOWER",
+    "side": "long",
+    "qty": 26.0,
+    "costs": 22.49,
+    "pnl": -326.09,
+    "r_mult": -0.66
+   }
+  ],
+  "end_cash": 99673.91
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "LUPIN",
+    "side": "short",
+    "qty": 23.0
+   }
+  ],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "SIEMENS",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SIEMENS",
+    "side": "long",
+    "qty": 4.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SIEMENS",
+    "side": "long",
+    "qty": 12.0
+   }
+  },
+  {
+   "sym": "CGPOWER",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 822.721155,
+    "entry_t": "2026-12-17 09:35:00+05:30",
+    "exit": 811.0442872009278,
+    "exit_t": "2026-12-17 15:15:00+05:30",
+    "reason": "time",
+    "sym": "CGPOWER",
+    "side": "long",
+    "qty": 26.0,
+    "costs": 22.49,
+    "pnl": -326.09,
+    "r_mult": -0.66
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 822.721155,
+    "entry_t": "2026-12-17 09:35:00+05:30",
+    "exit": 814.09275,
+    "exit_t": "2026-12-17 11:54:00+05:30",
+    "reason": "stop",
+    "sym": "CGPOWER",
+    "side": "long",
+    "qty": 60.0,
+    "costs": 52.02,
+    "pnl": -569.72,
+    "r_mult": -1.22
+   }
+  },
+  {
+   "sym": "LUPIN",
+   "side": "short",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "LUPIN",
+    "side": "short",
+    "qty": 13.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "LUPIN",
+    "side": "short",
+    "qty": 23.0
+   }
+  },
+  {
+   "sym": "LTM",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 4284.080969999999,
+    "entry_t": "2026-12-17 09:48:00+05:30",
+    "exit": 4222.2877023925785,
+    "exit_t": "2026-12-17 15:15:00+05:30",
+    "reason": "time",
+    "sym": "LTM",
+    "side": "long",
+    "qty": 6.0,
+    "costs": 27.02,
+    "pnl": -397.78,
+    "r_mult": -0.92
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 4284.141,
+    "entry_t": "2026-12-17 09:48:00+05:30",
+    "exit": 4332.8325,
+    "exit_t": "2026-12-17 10:35:00+05:30",
+    "reason": "target",
+    "sym": "LTM",
+    "side": "long",
+    "qty": 11.0,
+    "costs": 50.32,
+    "pnl": 485.29,
+    "r_mult": 1.26
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "SIEMENS",
+     "side": "long",
+     "qty": 4.0
+    },
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "LUPIN",
+     "side": "short",
+     "qty": 13.0
+    }
+   ],
+   "end_cash": 100000.0
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "SIEMENS",
+     "side": "long",
+     "qty": 4.0
+    },
+    {
+     "status": "closed",
+     "entry": 822.721155,
+     "entry_t": "2026-12-17 09:35:00+05:30",
+     "exit": 811.0442872009278,
+     "exit_t": "2026-12-17 15:15:00+05:30",
+     "reason": "time",
+     "sym": "CGPOWER",
+     "side": "long",
+     "qty": 26.0,
+     "costs": 22.49,
+     "pnl": -326.09,
+     "r_mult": -0.66
+    }
+   ],
+   "end_cash": 99673.91
+  }
+ }
+}
