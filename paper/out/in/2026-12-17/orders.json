@@ -1,0 +1,85 @@
+{
+ "decided": "2026-12-17T04:04:01+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "SIEMENS",
+   "side": "long",
+   "trigger": 3924.76,
+   "stop": 3814.4,
+   "target": 4145.48,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "CGPOWER",
+   "side": "long",
+   "trigger": 822.31,
+   "stop": 803.45,
+   "target": 860.03,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "LUPIN",
+   "side": "short",
+   "trigger": 2131.0,
+   "stop": 2143.5,
+   "target": 2106.0,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "SIEMENS",
+    "side": "long",
+    "trigger": 3927.06,
+    "stop": 3814.4,
+    "target": 4152.39,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "LUPIN",
+    "side": "short",
+    "trigger": 2129.93,
+    "stop": 2167.28,
+    "target": 2055.23,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "SIEMENS",
+    "side": "long",
+    "trigger": 3924.76,
+    "stop": 3814.4,
+    "target": 4145.48,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "CGPOWER",
+    "side": "long",
+    "trigger": 822.31,
+    "stop": 803.45,
+    "target": 860.03,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
