@@ -1,0 +1,97 @@
+{
+ "decided": "2026-12-18T04:04:29+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "PARADEEP",
+   "side": "long",
+   "trigger": 162.44,
+   "stop": 154.0,
+   "target": 179.32,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  },
+  {
+   "sym": "ACE",
+   "side": "long",
+   "trigger": 1388.29,
+   "stop": 1338.6,
+   "target": 1487.68,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "judge": [
+  {
+   "sym": "AMBUJACEM",
+   "side": "short",
+   "trigger": 340.58,
+   "stop": 343.3,
+   "target": 335.0,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "UNITDSPR",
+   "side": "short",
+   "trigger": 1389.8,
+   "stop": 1401.5,
+   "target": 1372.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "AMBUJACEM",
+    "side": "short",
+    "trigger": 340.58,
+    "stop": 346.4,
+    "target": 328.94,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "GODREJCP",
+    "side": "short",
+    "trigger": 867.17,
+    "stop": 882.2,
+    "target": 837.1,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "PARADEEP",
+    "side": "long",
+    "trigger": 162.44,
+    "stop": 154.0,
+    "target": 179.32,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   },
+   {
+    "sym": "ACE",
+    "side": "long",
+    "trigger": 1388.29,
+    "stop": 1338.6,
+    "target": 1487.68,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   }
+  ]
+ }
+}
