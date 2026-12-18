@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-18",
- "built_utc": "2026-12-18T10:19:13+00:00",
- "build_s": 132,
+ "built_utc": "2026-12-18T16:30:19+00:00",
+ "build_s": 226,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -291,7 +291,7 @@
    "sym": "DIXON",
    "fo": true,
    "close": 12942.0,
-   "turnover_cr": 494.1,
+   "turnover_cr": 444.7,
    "or_vol_norm": 21370.35,
    "dma20": 12958.9,
    "slip": 0.0005
@@ -1080,15 +1080,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "SBILIFE",
-   "fo": true,
-   "close": 1809.7,
-   "turnover_cr": 180.2,
-   "or_vol_norm": 25532.55,
-   "dma20": 1824.74,
-   "slip": 0.0005
-  },
-  {
    "sym": "VBL",
    "fo": true,
    "close": 436.0,
@@ -1212,6 +1203,15 @@
    "turnover_cr": 165.4,
    "or_vol_norm": 91632.45,
    "dma20": 1531.17,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SBILIFE",
+   "fo": true,
+   "close": 1809.7,
+   "turnover_cr": 164.4,
+   "or_vol_norm": 25532.55,
+   "dma20": 1824.74,
    "slip": 0.0005
   },
   {
@@ -1377,15 +1377,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "GODREJPROP",
-   "fo": true,
-   "close": 1844.7,
-   "turnover_cr": 144.4,
-   "or_vol_norm": 45458.4,
-   "dma20": 1888.43,
-   "slip": 0.0005
-  },
-  {
    "sym": "NESTLEIND",
    "fo": true,
    "close": 1318.1,
@@ -1420,6 +1411,15 @@
    "or_vol_norm": 39628.25,
    "dma20": 1939.43,
    "slip": 0.001
+  },
+  {
+   "sym": "GODREJPROP",
+   "fo": true,
+   "close": 1844.7,
+   "turnover_cr": 139.3,
+   "or_vol_norm": 45458.4,
+   "dma20": 1888.43,
+   "slip": 0.0005
   },
   {
    "sym": "WELCORP",
@@ -1647,15 +1647,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "FORTIS",
-   "fo": true,
-   "close": 909.55,
-   "turnover_cr": 107.8,
-   "or_vol_norm": 106013.65,
-   "dma20": 858.51,
-   "slip": 0.0005
-  },
-  {
    "sym": "PVRINOX",
    "fo": false,
    "close": 1712.7,
@@ -1734,6 +1725,15 @@
    "turnover_cr": 100.5,
    "or_vol_norm": 466967.9,
    "dma20": 89.01,
+   "slip": 0.0005
+  },
+  {
+   "sym": "FORTIS",
+   "fo": true,
+   "close": 909.55,
+   "turnover_cr": 100.3,
+   "or_vol_norm": 106013.65,
+   "dma20": 858.51,
    "slip": 0.0005
   },
   {
@@ -2136,7 +2136,7 @@
    "sym": "RECLTD",
    "fo": true,
    "close": 286.5,
-   "turnover_cr": 69.9,
+   "turnover_cr": 68.1,
    "or_vol_norm": 144595.9,
    "dma20": 292.73,
    "slip": 0.0005
@@ -2187,15 +2187,6 @@
    "slip": 0.001
   },
   {
-   "sym": "HAVELLS",
-   "fo": true,
-   "close": 1073.0,
-   "turnover_cr": 64.6,
-   "or_vol_norm": 30393.35,
-   "dma20": 1123.28,
-   "slip": 0.0005
-  },
-  {
    "sym": "FLUOROCHEM",
    "fo": false,
    "close": 5607.5,
@@ -2221,6 +2212,15 @@
    "or_vol_norm": 274662.95,
    "dma20": 302.61,
    "slip": 0.001
+  },
+  {
+   "sym": "HAVELLS",
+   "fo": true,
+   "close": 1073.0,
+   "turnover_cr": 63.3,
+   "or_vol_norm": 30393.35,
+   "dma20": 1123.28,
+   "slip": 0.0005
   },
   {
    "sym": "HSCL",
@@ -2529,15 +2529,6 @@
    "slip": 0.002
   },
   {
-   "sym": "BLUESTARCO",
-   "fo": true,
-   "close": 1780.2,
-   "turnover_cr": 45.2,
-   "or_vol_norm": 28811.6,
-   "dma20": 1762.68,
-   "slip": 0.0005
-  },
-  {
    "sym": "ASTRAL",
    "fo": true,
    "close": 1221.3,
@@ -2599,6 +2590,15 @@
    "or_vol_norm": 21433.8,
    "dma20": 2713.32,
    "slip": 0.002
+  },
+  {
+   "sym": "BLUESTARCO",
+   "fo": true,
+   "close": 1780.2,
+   "turnover_cr": 43.4,
+   "or_vol_norm": 28811.6,
+   "dma20": 1762.68,
+   "slip": 0.0005
   },
   {
    "sym": "BALRAMCHIN",
