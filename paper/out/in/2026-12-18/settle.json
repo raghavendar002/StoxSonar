@@ -1,0 +1,210 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "PARADEEP",
+    "side": "long",
+    "qty": 59.0
+   },
+   {
+    "status": "closed",
+    "entry": 1391.06658,
+    "entry_t": "2026-12-18 09:35:00+05:30",
+    "exit": 1381.5314487304688,
+    "exit_t": "2026-12-18 15:15:00+05:30",
+    "reason": "time",
+    "sym": "ACE",
+    "side": "long",
+    "qty": 10.0,
+    "costs": 14.69,
+    "pnl": -110.04,
+    "r_mult": -0.22
+   }
+  ],
+  "end_cash": 99889.96
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 340.32975000000005,
+    "entry_t": "2026-12-18 09:35:00+05:30",
+    "exit": 343.47165,
+    "exit_t": "2026-12-18 13:57:00+05:30",
+    "reason": "stop",
+    "sym": "AMBUJACEM",
+    "side": "short",
+    "qty": 146.0,
+    "costs": 52.99,
+    "pnl": -511.71,
+    "r_mult": -1.29
+   },
+   {
+    "status": "not_triggered",
+    "sym": "UNITDSPR",
+    "side": "short",
+    "qty": 35.0
+   }
+  ],
+  "end_cash": 99488.29
+ },
+ "shadow": [
+  {
+   "sym": "PARADEEP",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "PARADEEP",
+    "side": "long",
+    "qty": 59.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "PARADEEP",
+    "side": "long",
+    "qty": 196.0
+   }
+  },
+  {
+   "sym": "ACE",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 1391.06658,
+    "entry_t": "2026-12-18 09:35:00+05:30",
+    "exit": 1381.5314487304688,
+    "exit_t": "2026-12-18 15:15:00+05:30",
+    "reason": "time",
+    "sym": "ACE",
+    "side": "long",
+    "qty": 10.0,
+    "costs": 14.69,
+    "pnl": -110.04,
+    "r_mult": -0.22
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1388.99415,
+    "entry_t": "2026-12-18 09:35:00+05:30",
+    "exit": 1368.81525,
+    "exit_t": "2026-12-18 09:39:00+05:30",
+    "reason": "stop",
+    "sym": "ACE",
+    "side": "long",
+    "qty": 26.0,
+    "costs": 37.96,
+    "pnl": -562.61,
+    "r_mult": -1.15
+   }
+  },
+  {
+   "sym": "AMBUJACEM",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 340.32975000000005,
+    "entry_t": "2026-12-18 09:35:00+05:30",
+    "exit": 340.7202627868652,
+    "exit_t": "2026-12-18 15:15:00+05:30",
+    "reason": "time",
+    "sym": "AMBUJACEM",
+    "side": "short",
+    "qty": 85.0,
+    "costs": 30.7,
+    "pnl": -63.89,
+    "r_mult": -0.13
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 340.32975000000005,
+    "entry_t": "2026-12-18 09:35:00+05:30",
+    "exit": 343.47165,
+    "exit_t": "2026-12-18 13:57:00+05:30",
+    "reason": "stop",
+    "sym": "AMBUJACEM",
+    "side": "short",
+    "qty": 146.0,
+    "costs": 52.99,
+    "pnl": -511.71,
+    "r_mult": -1.29
+   }
+  },
+  {
+   "sym": "UNITDSPR",
+   "side": "short",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "UNITDSPR",
+    "side": "short",
+    "qty": 9.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "UNITDSPR",
+    "side": "short",
+    "qty": 35.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 340.32975000000005,
+     "entry_t": "2026-12-18 09:35:00+05:30",
+     "exit": 340.7202627868652,
+     "exit_t": "2026-12-18 15:15:00+05:30",
+     "reason": "time",
+     "sym": "AMBUJACEM",
+     "side": "short",
+     "qty": 85.0,
+     "costs": 30.7,
+     "pnl": -63.89,
+     "r_mult": -0.13
+    },
+    {
+     "status": "closed",
+     "entry": 866.736415,
+     "entry_t": "2026-12-18 09:42:00+05:30",
+     "exit": 874.0868494262695,
+     "exit_t": "2026-12-18 15:15:00+05:30",
+     "reason": "time",
+     "sym": "GODREJCP",
+     "side": "short",
+     "qty": 33.0,
+     "costs": 30.49,
+     "pnl": -273.05,
+     "r_mult": -0.55
+    }
+   ],
+   "end_cash": 99663.05
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "not_triggered",
+     "sym": "PARADEEP",
+     "side": "long",
+     "qty": 59.0
+    },
+    {
+     "status": "closed",
+     "entry": 1391.06658,
+     "entry_t": "2026-12-18 09:35:00+05:30",
+     "exit": 1381.5314487304688,
+     "exit_t": "2026-12-18 15:15:00+05:30",
+     "reason": "time",
+     "sym": "ACE",
+     "side": "long",
+     "qty": 10.0,
+     "costs": 14.69,
+     "pnl": -110.04,
+     "r_mult": -0.22
+    }
+   ],
+   "end_cash": 99889.96
+  }
+ }
+}

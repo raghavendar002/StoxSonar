@@ -60,7 +60,8 @@
     "2026-11-27 HYUNDAI",
     "2026-12-02 ABCAPITAL",
     "2026-12-02 BIOCON"
-   ]
+   ],
+   "dropped": "2026-12-18"
   },
   {
    "id": 4,
@@ -102,6 +103,35 @@
     "2026-12-08 ANTHEM",
     "2026-12-09 STARHEALTH"
    ]
+  },
+  {
+   "id": 6,
+   "version": 4,
+   "text": "Take shorts when the index is down and the stock is also down on the day. The rule plan made money in 10 of the 12 filled such cases, and the Judge refused two of those winners. Pass on shorts when the index is up or the stock is green on the day, because the rule plan lost or went flat in 6 of the 8 filled such cases.",
+   "n_cases": 20,
+   "added": "2026-12-18",
+   "cases": [
+    "2026-11-16 COALINDIA",
+    "2026-11-16 BRITANNIA",
+    "2026-11-18 MUTHOOTFIN",
+    "2026-11-18 SBIN",
+    "2026-11-18 INDUSINDBK",
+    "2026-11-23 INDUSINDBK",
+    "2026-11-23 AXISBANK",
+    "2026-11-23 CANBK",
+    "2026-11-23 ADANIENT",
+    "2026-11-25 APLAPOLLO",
+    "2026-11-27 ADANIENT",
+    "2026-11-27 HYUNDAI",
+    "2026-12-02 ABCAPITAL",
+    "2026-12-02 BIOCON",
+    "2026-12-10 SAIL",
+    "2026-12-11 CDSL",
+    "2026-12-11 SAIL",
+    "2026-12-15 SONACOMS",
+    "2026-12-16 COROMANDEL",
+    "2026-12-18 AMBUJACEM"
+   ]
   }
  ],
  "reviews": [
@@ -139,6 +169,17 @@
    "rejected": [],
    "summary": "The Judge did well on shorts that went with a falling index and a stock already down on the day, and on refusing heavy-volume longs that then failed. Its biggest mistakes were refusing moderate-volume longs with relative volume under 5 that the rule plan won, and taking high-volume, high-conviction longs that hit their stops. Lesson 3 still holds in every filled short case, but the Judge refused two winning shorts that fit it.",
    "cost_usd": 0.07832
+  },
+  {
+   "created_utc": "2026-12-18T10:16:42+00:00",
+   "version": 4,
+   "n_scored": 55,
+   "status": "done",
+   "added": 1,
+   "dropped": 1,
+   "rejected": [],
+   "summary": "The Judge was right to pass on most high relative volume longs, where the rule plan lost in 19 of 24 filled cases. It was also right to take shorts when the index and the stock were both down, where its shorts mostly won. It was wrong to refuse low relative volume longs, refusing five of the seven rule winners there, and its own conviction-3 longs on very heavy volume still lost; lesson 3 is replaced only because its counts are out of date (10 of 12 now, not all 10).",
+   "cost_usd": 0.09548
   }
  ]
 }
