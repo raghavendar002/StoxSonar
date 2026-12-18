@@ -1,0 +1,26 @@
+{
+ "decided": "2026-12-18T14:48:23+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "SPG",
+   "side": "long",
+   "trigger": 222.38,
+   "stop": 220.77,
+   "target": 225.6,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  },
+  {
+   "sym": "DUK",
+   "side": "long",
+   "trigger": 125.61,
+   "stop": 124.89,
+   "target": 127.07,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
