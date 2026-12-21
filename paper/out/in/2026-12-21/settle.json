@@ -1,0 +1,205 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 1555.38456,
+    "entry_t": "2026-12-21 09:40:00+05:30",
+    "exit": 1582.4287756347655,
+    "exit_t": "2026-12-21 15:15:00+05:30",
+    "reason": "time",
+    "sym": "AFFLE",
+    "side": "long",
+    "qty": 9.0,
+    "costs": 15.0,
+    "pnl": 228.4,
+    "r_mult": 0.49
+   },
+   {
+    "status": "not_triggered",
+    "sym": "HAL",
+    "side": "long",
+    "qty": 2.0
+   }
+  ],
+  "end_cash": 100228.4
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 2070.564297607422,
+    "entry_t": "2026-12-21 09:35:00+05:30",
+    "exit": 2031.0149999999999,
+    "exit_t": "2026-12-21 10:51:00+05:30",
+    "reason": "target",
+    "sym": "WAAREEENER",
+    "side": "short",
+    "qty": 21.0,
+    "costs": 45.58,
+    "pnl": 784.96,
+    "r_mult": 1.6
+   },
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "PREMIERENE",
+    "side": "short",
+    "qty": 65.0
+   }
+  ],
+  "end_cash": 100784.96
+ },
+ "shadow": [
+  {
+   "sym": "AFFLE",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 1555.38456,
+    "entry_t": "2026-12-21 09:40:00+05:30",
+    "exit": 1582.4287756347655,
+    "exit_t": "2026-12-21 15:15:00+05:30",
+    "reason": "time",
+    "sym": "AFFLE",
+    "side": "long",
+    "qty": 9.0,
+    "costs": 15.0,
+    "pnl": 228.4,
+    "r_mult": 0.49
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1553.0761499999999,
+    "entry_t": "2026-12-21 09:40:00+05:30",
+    "exit": 1584.8071755981446,
+    "exit_t": "2026-12-21 15:15:00+05:30",
+    "reason": "time",
+    "sym": "AFFLE",
+    "side": "long",
+    "qty": 17.0,
+    "costs": 28.34,
+    "pnl": 511.09,
+    "r_mult": 1.03
+   }
+  },
+  {
+   "sym": "HAL",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "HAL",
+    "side": "long",
+    "qty": 2.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "HAL",
+    "side": "long",
+    "qty": 7.0
+   }
+  },
+  {
+   "sym": "WAAREEENER",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 2070.564297607422,
+    "entry_t": "2026-12-21 09:35:00+05:30",
+    "exit": 2000.799948852539,
+    "exit_t": "2026-12-21 15:15:00+05:30",
+    "reason": "time",
+    "sym": "WAAREEENER",
+    "side": "short",
+    "qty": 7.0,
+    "costs": 15.06,
+    "pnl": 473.29,
+    "r_mult": 1.04
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 2070.564297607422,
+    "entry_t": "2026-12-21 09:35:00+05:30",
+    "exit": 2031.0149999999999,
+    "exit_t": "2026-12-21 10:51:00+05:30",
+    "reason": "target",
+    "sym": "WAAREEENER",
+    "side": "short",
+    "qty": 21.0,
+    "costs": 45.58,
+    "pnl": 784.96,
+    "r_mult": 1.6
+   }
+  },
+  {
+   "sym": "PREMIERENE",
+   "side": "short",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "PREMIERENE",
+    "side": "short",
+    "qty": 21.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "PREMIERENE",
+    "side": "short",
+    "qty": 65.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "not_triggered",
+     "sym": "HAL",
+     "side": "long",
+     "qty": 2.0
+    },
+    {
+     "status": "closed",
+     "entry": 296.40172500000006,
+     "entry_t": "2026-12-21 12:44:00+05:30",
+     "exit": 297.14849999999996,
+     "exit_t": "2026-12-21 15:15:00+05:30",
+     "reason": "time",
+     "sym": "BPCL",
+     "side": "short",
+     "qty": 168.0,
+     "costs": 52.89,
+     "pnl": -178.35,
+     "r_mult": -0.62
+    }
+   ],
+   "end_cash": 99821.65
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 1555.38456,
+     "entry_t": "2026-12-21 09:40:00+05:30",
+     "exit": 1582.4287756347655,
+     "exit_t": "2026-12-21 15:15:00+05:30",
+     "reason": "time",
+     "sym": "AFFLE",
+     "side": "long",
+     "qty": 9.0,
+     "costs": 15.0,
+     "pnl": 228.4,
+     "r_mult": 0.49
+    },
+    {
+     "status": "not_triggered",
+     "sym": "HAL",
+     "side": "long",
+     "qty": 2.0
+    }
+   ],
+   "end_cash": 100228.4
+  }
+ }
+}
