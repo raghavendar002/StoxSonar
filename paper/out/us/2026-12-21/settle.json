@@ -1,0 +1,59 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 341.678322,
+    "entry_t": "2026-12-21 10:55:00-05:00",
+    "exit": 342.31152888183595,
+    "exit_t": "2026-12-21 15:50:00-05:00",
+    "reason": "time",
+    "sym": "AAPL",
+    "side": "long",
+    "qty": 0.9091,
+    "costs": 0.0088,
+    "pnl": 0.57,
+    "r_mult": 0.11
+   }
+  ],
+  "end_cash": 1000.57
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "AAPL",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 341.678322,
+    "entry_t": "2026-12-21 10:55:00-05:00",
+    "exit": 342.31152888183595,
+    "exit_t": "2026-12-21 15:50:00-05:00",
+    "reason": "time",
+    "sym": "AAPL",
+    "side": "long",
+    "qty": 0.9091,
+    "costs": 0.0088,
+    "pnl": 0.57,
+    "r_mult": 0.11
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 341.678322,
+    "entry_t": "2026-12-21 10:55:00-05:00",
+    "exit": 339.23214,
+    "exit_t": "2026-12-21 11:49:00-05:00",
+    "reason": "stop",
+    "sym": "AAPL",
+    "side": "long",
+    "qty": 1.4637,
+    "costs": 0.014,
+    "pnl": -3.59,
+    "r_mult": -1.06
+   }
+  }
+ ]
+}
