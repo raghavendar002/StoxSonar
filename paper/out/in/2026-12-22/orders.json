@@ -1,0 +1,121 @@
+{
+ "decided": "2026-12-22T04:04:48+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "WAAREEENER",
+   "side": "short",
+   "trigger": 1959.22,
+   "stop": 2008.0,
+   "target": 1861.66,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "VMM",
+   "side": "short",
+   "trigger": 82.37,
+   "stop": 84.63,
+   "target": 77.85,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "WAAREEENER",
+   "side": "short",
+   "trigger": 1959.2,
+   "stop": 1990.0,
+   "target": 1905.0,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "VMM",
+   "side": "short",
+   "trigger": 82.37,
+   "stop": 83.4,
+   "target": 80.75,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "PFC",
+   "side": "short",
+   "trigger": 302.45,
+   "stop": 304.6,
+   "target": 298.8,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "SBILIFE",
+   "side": "short",
+   "trigger": 1770.9,
+   "stop": 1781,
+   "target": 1755.7,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "PFC",
+    "side": "short",
+    "trigger": 302.35,
+    "stop": 307.19,
+    "target": 292.67,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "SBILIFE",
+    "side": "short",
+    "trigger": 1770.91,
+    "stop": 1800.24,
+    "target": 1712.26,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "WAAREEENER",
+    "side": "short",
+    "trigger": 1959.22,
+    "stop": 2008.0,
+    "target": 1861.66,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "VMM",
+    "side": "short",
+    "trigger": 82.37,
+    "stop": 84.63,
+    "target": 77.85,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
