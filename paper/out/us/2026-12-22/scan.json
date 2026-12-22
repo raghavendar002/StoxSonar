@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "date": "2026-12-22",
+  "market": "us",
+  "checkpoint_et": "2026-12-22 09:50:00-05:00",
+  "spy_move_today": -0.0017286455253419097,
+  "universe": 100,
+  "signals": 0,
+  "near_misses": [
+   {
+    "sym": "GILD",
+    "relvol": 3.3961,
+    "dist_or_hi": -0.0039,
+    "move_today": 0.0107
+   },
+   {
+    "sym": "QCOM",
+    "relvol": 1.7587,
+    "dist_or_hi": -0.0088,
+    "move_today": -0.0087
+   },
+   {
+    "sym": "NFLX",
+    "relvol": 1.5261,
+    "dist_or_hi": -0.0114,
+    "move_today": 0.002
+   },
+   {
+    "sym": "AAPL",
+    "relvol": 1.458,
+    "dist_or_hi": -0.0064,
+    "move_today": -0.0047
+   },
+   {
+    "sym": "CRM",
+    "relvol": 1.4547,
+    "dist_or_hi": -0.0052,
+    "move_today": 0.001
+   },
+   {
+    "sym": "NVDA",
+    "relvol": 1.4436,
+    "dist_or_hi": -0.0048,
+    "move_today": 0.0049
+   },
+   {
+    "sym": "INTC",
+    "relvol": 1.2765,
+    "dist_or_hi": -0.0212,
+    "move_today": -0.0212
+   },
+   {
+    "sym": "GM",
+    "relvol": 1.2283,
+    "dist_or_hi": -0.0142,
+    "move_today": -0.0109
+   }
+  ]
+ },
+ "candidates": []
+}
