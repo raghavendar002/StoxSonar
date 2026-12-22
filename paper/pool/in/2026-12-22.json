@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-22",
- "built_utc": "2026-12-22T10:18:54+00:00",
- "build_s": 124,
+ "built_utc": "2026-12-22T17:41:06+00:00",
+ "build_s": 152,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -723,18 +723,9 @@
    "sym": "INDUSINDBK",
    "fo": true,
    "close": 990.85,
-   "turnover_cr": 235.0,
+   "turnover_cr": 233.8,
    "or_vol_norm": 120873.4,
    "dma20": 965.05,
-   "slip": 0.0005
-  },
-  {
-   "sym": "MPHASIS",
-   "fo": true,
-   "close": 2383.1,
-   "turnover_cr": 230.7,
-   "or_vol_norm": 62771.85,
-   "dma20": 2445.43,
    "slip": 0.0005
   },
   {
@@ -744,6 +735,15 @@
    "turnover_cr": 230.1,
    "or_vol_norm": 121451.55,
    "dma20": 1332.82,
+   "slip": 0.0005
+  },
+  {
+   "sym": "MPHASIS",
+   "fo": true,
+   "close": 2383.1,
+   "turnover_cr": 228.7,
+   "or_vol_norm": 62771.85,
+   "dma20": 2445.43,
    "slip": 0.0005
   },
   {
@@ -867,7 +867,7 @@
    "sym": "AUBANK",
    "fo": true,
    "close": 944.0,
-   "turnover_cr": 204.2,
+   "turnover_cr": 202.6,
    "or_vol_norm": 110799.4,
    "dma20": 969.22,
    "slip": 0.0005
@@ -2811,7 +2811,7 @@
    "sym": "GODFRYPHLP",
    "fo": true,
    "close": 1615.9,
-   "turnover_cr": 35.2,
+   "turnover_cr": 35.1,
    "or_vol_norm": 31851.75,
    "dma20": 1744.5,
    "slip": 0.0005
