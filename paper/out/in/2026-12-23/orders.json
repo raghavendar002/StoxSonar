@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-23T04:04:37+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "NBCC",
+   "side": "long",
+   "trigger": 73.37,
+   "stop": 71.9,
+   "target": 76.3,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "ESCORTS",
+   "side": "long",
+   "trigger": 2465.13,
+   "stop": 2360.4,
+   "target": 2674.6,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "INDIGO",
+    "side": "short",
+    "trigger": 5347.33,
+    "stop": 5427.58,
+    "target": 5186.83,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "MARUTI",
+    "side": "short",
+    "trigger": 13411.29,
+    "stop": 13540.0,
+    "target": 13153.87,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "NBCC",
+    "side": "long",
+    "trigger": 73.37,
+    "stop": 71.9,
+    "target": 76.3,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "ESCORTS",
+    "side": "long",
+    "trigger": 2465.13,
+    "stop": 2360.4,
+    "target": 2674.6,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   }
+  ]
+ }
+}
