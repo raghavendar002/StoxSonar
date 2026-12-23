@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "date": "2026-12-23",
+  "market": "us",
+  "checkpoint_et": "2026-12-23 09:50:00-05:00",
+  "spy_move_today": 0.003042081088426629,
+  "universe": 100,
+  "signals": 0,
+  "near_misses": [
+   {
+    "sym": "INTC",
+    "relvol": 1.4119,
+    "dist_or_hi": -0.0011,
+    "move_today": 0.0092
+   }
+  ]
+ },
+ "candidates": []
+}
