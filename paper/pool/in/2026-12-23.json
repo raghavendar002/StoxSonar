@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-23",
- "built_utc": "2026-12-23T10:18:17+00:00",
- "build_s": 94,
+ "built_utc": "2026-12-23T17:32:44+00:00",
+ "build_s": 181,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -111,7 +111,7 @@
    "sym": "AXISBANK",
    "fo": true,
    "close": 1401.1,
-   "turnover_cr": 751.7,
+   "turnover_cr": 749.1,
    "or_vol_norm": 245410.75,
    "dma20": 1421.43,
    "slip": 0.0005
@@ -156,7 +156,7 @@
    "sym": "DIVISLAB",
    "fo": true,
    "close": 12887.0,
-   "turnover_cr": 649.1,
+   "turnover_cr": 648.5,
    "or_vol_norm": 32282.8,
    "dma20": 12566.73,
    "slip": 0.0005
@@ -210,7 +210,7 @@
    "sym": "TITAN",
    "fo": true,
    "close": 4845.0,
-   "turnover_cr": 547.8,
+   "turnover_cr": 541.7,
    "or_vol_norm": 67714.5,
    "dma20": 4721.99,
    "slip": 0.0005
@@ -846,21 +846,21 @@
    "slip": 0.0005
   },
   {
-   "sym": "CHOLAFIN",
-   "fo": true,
-   "close": 1734.0,
-   "turnover_cr": 201.6,
-   "or_vol_norm": 44100.75,
-   "dma20": 1765.87,
-   "slip": 0.0005
-  },
-  {
    "sym": "CDSL",
    "fo": true,
    "close": 1379.9,
    "turnover_cr": 200.8,
    "or_vol_norm": 119249.75,
    "dma20": 1422.46,
+   "slip": 0.0005
+  },
+  {
+   "sym": "CHOLAFIN",
+   "fo": true,
+   "close": 1734.0,
+   "turnover_cr": 199.4,
+   "or_vol_norm": 44100.75,
+   "dma20": 1765.87,
    "slip": 0.0005
   },
   {
@@ -1035,15 +1035,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "LUPIN",
-   "fo": true,
-   "close": 2153.3,
-   "turnover_cr": 171.7,
-   "or_vol_norm": 40349.9,
-   "dma20": 2122.57,
-   "slip": 0.0005
-  },
-  {
    "sym": "GRASIM",
    "fo": true,
    "close": 3103.0,
@@ -1107,6 +1098,15 @@
    "slip": 0.0005
   },
   {
+   "sym": "LUPIN",
+   "fo": true,
+   "close": 2153.3,
+   "turnover_cr": 167.5,
+   "or_vol_norm": 40349.9,
+   "dma20": 2122.57,
+   "slip": 0.0005
+  },
+  {
    "sym": "RADICO",
    "fo": true,
    "close": 4310.9,
@@ -1152,15 +1152,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "HINDZINC",
-   "fo": true,
-   "close": 532.95,
-   "turnover_cr": 163.6,
-   "or_vol_norm": 161492.3,
-   "dma20": 540.31,
-   "slip": 0.0005
-  },
-  {
    "sym": "DLF",
    "fo": true,
    "close": 789.6,
@@ -1194,6 +1185,15 @@
    "turnover_cr": 159.3,
    "or_vol_norm": 25985.45,
    "dma20": 4241.6,
+   "slip": 0.0005
+  },
+  {
+   "sym": "HINDZINC",
+   "fo": true,
+   "close": 532.95,
+   "turnover_cr": 156.8,
+   "or_vol_norm": 161492.3,
+   "dma20": 540.31,
    "slip": 0.0005
   },
   {
@@ -1431,15 +1431,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "PRESTIGE",
-   "fo": true,
-   "close": 1677.4,
-   "turnover_cr": 135.1,
-   "or_vol_norm": 32532.2,
-   "dma20": 1757.52,
-   "slip": 0.0005
-  },
-  {
    "sym": "BEML",
    "fo": false,
    "close": 2428.7,
@@ -1464,6 +1455,15 @@
    "turnover_cr": 133.4,
    "or_vol_norm": 7814.85,
    "dma20": 9540.65,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PRESTIGE",
+   "fo": true,
+   "close": 1677.4,
+   "turnover_cr": 132.9,
+   "or_vol_norm": 32532.2,
+   "dma20": 1757.52,
    "slip": 0.0005
   },
   {
@@ -2232,21 +2232,21 @@
    "slip": 0.001
   },
   {
-   "sym": "SBICARD",
-   "fo": true,
-   "close": 536.95,
-   "turnover_cr": 59.9,
-   "or_vol_norm": 26854.65,
-   "dma20": 561.66,
-   "slip": 0.0005
-  },
-  {
    "sym": "HAVELLS",
    "fo": true,
    "close": 1034.8,
    "turnover_cr": 59.8,
    "or_vol_norm": 27848.95,
    "dma20": 1100.19,
+   "slip": 0.0005
+  },
+  {
+   "sym": "SBICARD",
+   "fo": true,
+   "close": 536.95,
+   "turnover_cr": 59.8,
+   "or_vol_norm": 26854.65,
+   "dma20": 561.66,
    "slip": 0.0005
   },
   {
@@ -2601,15 +2601,6 @@
    "slip": 0.002
   },
   {
-   "sym": "SHREECEM",
-   "fo": true,
-   "close": 22280.0,
-   "turnover_cr": 43.5,
-   "or_vol_norm": 676.6,
-   "dma20": 24030.0,
-   "slip": 0.0005
-  },
-  {
    "sym": "BLUESTARCO",
    "fo": true,
    "close": 1637.2,
@@ -2626,6 +2617,15 @@
    "or_vol_norm": 79899.3,
    "dma20": 671.12,
    "slip": 0.002
+  },
+  {
+   "sym": "SHREECEM",
+   "fo": true,
+   "close": 22280.0,
+   "turnover_cr": 43.2,
+   "or_vol_norm": 676.6,
+   "dma20": 24030.0,
+   "slip": 0.0005
   },
   {
    "sym": "TIINDIA",
