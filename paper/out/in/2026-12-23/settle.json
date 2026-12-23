@@ -1,0 +1,191 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "NBCC",
+    "side": "long",
+    "qty": 340.0
+   },
+   {
+    "status": "closed",
+    "entry": 2470.06026,
+    "entry_t": "2026-12-23 09:53:00+05:30",
+    "exit": 2461.068,
+    "exit_t": "2026-12-23 15:15:00+05:30",
+    "reason": "time",
+    "sym": "ESCORTS",
+    "side": "long",
+    "qty": 4.0,
+    "costs": 10.45,
+    "pnl": -46.42,
+    "r_mult": -0.11
+   }
+  ],
+  "end_cash": 99953.58
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "NBCC",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "NBCC",
+    "side": "long",
+    "qty": 340.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "NBCC",
+    "side": "long",
+    "qty": 609.0
+   }
+  },
+  {
+   "sym": "ESCORTS",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 2470.06026,
+    "entry_t": "2026-12-23 09:53:00+05:30",
+    "exit": 2461.068,
+    "exit_t": "2026-12-23 15:15:00+05:30",
+    "reason": "time",
+    "sym": "ESCORTS",
+    "side": "long",
+    "qty": 4.0,
+    "costs": 10.45,
+    "pnl": -46.42,
+    "r_mult": -0.11
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 2466.3325499999996,
+    "entry_t": "2026-12-23 09:53:00+05:30",
+    "exit": 2464.7670000000003,
+    "exit_t": "2026-12-23 15:15:00+05:30",
+    "reason": "time",
+    "sym": "ESCORTS",
+    "side": "long",
+    "qty": 11.0,
+    "costs": 28.76,
+    "pnl": -45.98,
+    "r_mult": -0.09
+   }
+  },
+  {
+   "sym": "POLYMED",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 1984.25058,
+    "entry_t": "2026-12-23 10:41:00+05:30",
+    "exit": 1992.7065512695312,
+    "exit_t": "2026-12-23 15:15:00+05:30",
+    "reason": "time",
+    "sym": "POLYMED",
+    "side": "long",
+    "qty": 8.0,
+    "costs": 16.88,
+    "pnl": 50.77,
+    "r_mult": 0.1
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1981.2901499999998,
+    "entry_t": "2026-12-23 10:41:00+05:30",
+    "exit": 1995.7016011962892,
+    "exit_t": "2026-12-23 15:15:00+05:30",
+    "reason": "time",
+    "sym": "POLYMED",
+    "side": "long",
+    "qty": 17.0,
+    "costs": 35.87,
+    "pnl": 209.12,
+    "r_mult": 0.43
+   }
+  },
+  {
+   "sym": "KAYNES",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "KAYNES",
+    "side": "long",
+    "qty": 3.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "KAYNES",
+    "side": "long",
+    "qty": 12.0
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 5338.329500000001,
+     "entry_t": "2026-12-23 09:35:00+05:30",
+     "exit": 5395.19625,
+     "exit_t": "2026-12-23 15:15:00+05:30",
+     "reason": "time",
+     "sym": "INDIGO",
+     "side": "short",
+     "qty": 6.0,
+     "costs": 34.18,
+     "pnl": -375.38,
+     "r_mult": -0.78
+    },
+    {
+     "status": "closed",
+     "entry": 13404.584355,
+     "entry_t": "2026-12-23 10:19:00+05:30",
+     "exit": 13333.663499999999,
+     "exit_t": "2026-12-23 15:15:00+05:30",
+     "reason": "time",
+     "sym": "MARUTI",
+     "side": "short",
+     "qty": 3.0,
+     "costs": 42.51,
+     "pnl": 170.25,
+     "r_mult": 0.44
+    }
+   ],
+   "end_cash": 99794.87
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "not_triggered",
+     "sym": "NBCC",
+     "side": "long",
+     "qty": 340.0
+    },
+    {
+     "status": "closed",
+     "entry": 2470.06026,
+     "entry_t": "2026-12-23 09:53:00+05:30",
+     "exit": 2461.068,
+     "exit_t": "2026-12-23 15:15:00+05:30",
+     "reason": "time",
+     "sym": "ESCORTS",
+     "side": "long",
+     "qty": 4.0,
+     "costs": 10.45,
+     "pnl": -46.42,
+     "r_mult": -0.11
+    }
+   ],
+   "end_cash": 99953.58
+  }
+ }
+}
