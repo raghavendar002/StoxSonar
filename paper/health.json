@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-24T15:16:39+00:00",
+ "checked_utc": "2026-12-24T17:29:10+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
@@ -132,10 +132,18 @@
      "twin_trades": 0,
      "judge_trades": 0,
      "state": "no_candidates"
+    },
+    {
+     "date": "2026-12-24",
+     "scanned": true,
+     "replayed": false,
+     "candidates": 0,
+     "settled": false,
+     "state": "no_candidates"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-23",
+   "last_ok": "2026-12-24",
    "last_learned": "2026-12-21"
   },
   "in-mid": {
@@ -190,11 +198,21 @@
      "closed": 4,
      "late": false,
      "state": "learned"
+    },
+    {
+     "date": "2026-12-24",
+     "ran": true,
+     "candidates": 2,
+     "debated": 2,
+     "twin": 2,
+     "closed": 4,
+     "late": false,
+     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-23",
-   "last_learned": "2026-12-23"
+   "last_ok": "2026-12-24",
+   "last_learned": "2026-12-24"
   },
   "us-mid": {
    "name": "US mid-term",
