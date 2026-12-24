@@ -1,0 +1,109 @@
+{
+ "decided": "2026-12-24T04:04:23+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "ADANIENSOL",
+   "side": "long",
+   "trigger": 1277.54,
+   "stop": 1220.7,
+   "target": 1391.22,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "COROMANDEL",
+   "side": "long",
+   "trigger": 2111.96,
+   "stop": 2085.0,
+   "target": 2165.87,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "COROMANDEL",
+   "side": "long",
+   "trigger": 2111.96,
+   "stop": 2098.0,
+   "target": 2134.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "ADANIGREEN",
+   "side": "long",
+   "trigger": 1083.3,
+   "stop": 1067.5,
+   "target": 1108.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "BHARTIARTL",
+   "side": "short",
+   "trigger": 1953.0,
+   "stop": 1964.0,
+   "target": 1931.0,
+   "conviction": 3,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "BHARTIARTL",
+    "side": "short",
+    "trigger": 1953.02,
+    "stop": 1977.7,
+    "target": 1903.67,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "ICICIBANK",
+    "side": "long",
+    "trigger": 1633.22,
+    "stop": 1627.0,
+    "target": 1645.65,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "ADANIENSOL",
+    "side": "long",
+    "trigger": 1277.54,
+    "stop": 1220.7,
+    "target": 1391.22,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "COROMANDEL",
+    "side": "long",
+    "trigger": 2111.96,
+    "stop": 2085.0,
+    "target": 2165.87,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
