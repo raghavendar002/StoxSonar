@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "date": "2026-12-24",
+  "market": "us",
+  "checkpoint_et": "2026-12-24 09:50:00-05:00",
+  "spy_move_today": 0.002018016399666589,
+  "universe": 100,
+  "signals": 0,
+  "near_misses": [
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   },
+   {
+    "sym": NaN,
+    "relvol": NaN,
+    "dist_or_hi": NaN,
+    "move_today": NaN
+   }
+  ]
+ },
+ "candidates": []
+}
