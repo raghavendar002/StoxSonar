@@ -1,0 +1,217 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "ADANIENSOL",
+    "side": "long",
+    "qty": 8.0
+   },
+   {
+    "status": "closed",
+    "entry": 2113.01598,
+    "entry_t": "2026-12-24 09:37:00+05:30",
+    "exit": 2083.9575,
+    "exit_t": "2026-12-24 10:44:00+05:30",
+    "reason": "stop",
+    "sym": "COROMANDEL",
+    "side": "long",
+    "qty": 18.0,
+    "costs": 40.0,
+    "pnl": -563.05,
+    "r_mult": -1.16
+   }
+  ],
+  "end_cash": 99436.95
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 2113.01598,
+    "entry_t": "2026-12-24 09:37:00+05:30",
+    "exit": 2132.933,
+    "exit_t": "2026-12-24 10:07:00+05:30",
+    "reason": "target",
+    "sym": "COROMANDEL",
+    "side": "long",
+    "qty": 23.0,
+    "costs": 51.83,
+    "pnl": 406.26,
+    "r_mult": 1.27
+   },
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "ADANIGREEN",
+    "side": "long",
+    "qty": 31.0
+   }
+  ],
+  "end_cash": 100406.26
+ },
+ "shadow": [
+  {
+   "sym": "ADANIENSOL",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "ADANIENSOL",
+    "side": "long",
+    "qty": 8.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "ADANIENSOL",
+    "side": "long",
+    "qty": 22.0
+   }
+  },
+  {
+   "sym": "COROMANDEL",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 2113.01598,
+    "entry_t": "2026-12-24 09:37:00+05:30",
+    "exit": 2083.9575,
+    "exit_t": "2026-12-24 10:44:00+05:30",
+    "reason": "stop",
+    "sym": "COROMANDEL",
+    "side": "long",
+    "qty": 18.0,
+    "costs": 40.0,
+    "pnl": -563.05,
+    "r_mult": -1.16
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 2113.01598,
+    "entry_t": "2026-12-24 09:37:00+05:30",
+    "exit": 2132.933,
+    "exit_t": "2026-12-24 10:07:00+05:30",
+    "reason": "target",
+    "sym": "COROMANDEL",
+    "side": "long",
+    "qty": 23.0,
+    "costs": 51.83,
+    "pnl": 406.26,
+    "r_mult": 1.27
+   }
+  },
+  {
+   "sym": "ADANIGREEN",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "ADANIGREEN",
+    "side": "long",
+    "qty": 12.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "ADANIGREEN",
+    "side": "long",
+    "qty": 31.0
+   }
+  },
+  {
+   "sym": "BHARTIARTL",
+   "side": "short",
+   "rule": {
+    "status": "closed",
+    "entry": 1952.04349,
+    "entry_t": "2026-12-24 09:45:00+05:30",
+    "exit": 1935.5672755737303,
+    "exit_t": "2026-12-24 15:15:00+05:30",
+    "reason": "time",
+    "sym": "BHARTIARTL",
+    "side": "short",
+    "qty": 17.0,
+    "costs": 35.01,
+    "pnl": 245.09,
+    "r_mult": 0.51
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 1952.0235,
+    "entry_t": "2026-12-24 09:45:00+05:30",
+    "exit": 1931.9654999999998,
+    "exit_t": "2026-12-24 12:41:00+05:30",
+    "reason": "target",
+    "sym": "BHARTIARTL",
+    "side": "short",
+    "qty": 25.0,
+    "costs": 51.43,
+    "pnl": 450.02,
+    "r_mult": 1.64
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 1952.04349,
+     "entry_t": "2026-12-24 09:45:00+05:30",
+     "exit": 1935.5672755737303,
+     "exit_t": "2026-12-24 15:15:00+05:30",
+     "reason": "time",
+     "sym": "BHARTIARTL",
+     "side": "short",
+     "qty": 20.0,
+     "costs": 41.19,
+     "pnl": 288.33,
+     "r_mult": 0.58
+    },
+    {
+     "status": "closed",
+     "entry": 1634.0366099999999,
+     "entry_t": "2026-12-24 12:57:00+05:30",
+     "exit": 1630.484398803711,
+     "exit_t": "2026-12-24 15:15:00+05:30",
+     "reason": "time",
+     "sym": "ICICIBANK",
+     "side": "long",
+     "qty": 30.0,
+     "costs": 51.92,
+     "pnl": -158.49,
+     "r_mult": -0.85
+    }
+   ],
+   "end_cash": 100129.85
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "ADANIENSOL",
+     "side": "long",
+     "qty": 8.0
+    },
+    {
+     "status": "closed",
+     "entry": 2113.01598,
+     "entry_t": "2026-12-24 09:37:00+05:30",
+     "exit": 2083.9575,
+     "exit_t": "2026-12-24 10:44:00+05:30",
+     "reason": "stop",
+     "sym": "COROMANDEL",
+     "side": "long",
+     "qty": 18.0,
+     "costs": 40.0,
+     "pnl": -563.05,
+     "r_mult": -1.16
+    }
+   ],
+   "end_cash": 99436.95
+  }
+ }
+}
