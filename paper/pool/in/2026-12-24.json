@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-24",
- "built_utc": "2026-12-24T10:18:29+00:00",
- "build_s": 102,
+ "built_utc": "2026-12-24T17:27:53+00:00",
+ "build_s": 223,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -193,7 +193,7 @@
    "fo": false,
    "close": 405.35,
    "turnover_cr": 570.0,
-   "or_vol_norm": 1729307.0,
+   "or_vol_norm": 1472989.3,
    "dma20": 434.56,
    "slip": 0.001
   },
@@ -238,7 +238,7 @@
    "fo": false,
    "close": 239.82,
    "turnover_cr": 454.3,
-   "or_vol_norm": 1615901.55,
+   "or_vol_norm": 1579069.15,
    "dma20": 234.74,
    "slip": 0.001
   },
@@ -508,7 +508,7 @@
    "fo": false,
    "close": 266.5,
    "turnover_cr": 295.5,
-   "or_vol_norm": 908106.4,
+   "or_vol_norm": 757638.35,
    "dma20": 265.74,
    "slip": 0.001
   },
@@ -580,7 +580,7 @@
    "fo": false,
    "close": 401.1,
    "turnover_cr": 279.7,
-   "or_vol_norm": 262702.5,
+   "or_vol_norm": 261676.25,
    "dma20": 418.3,
    "slip": 0.001
   },
@@ -589,7 +589,7 @@
    "fo": false,
    "close": 349.85,
    "turnover_cr": 274.3,
-   "or_vol_norm": 485956.65,
+   "or_vol_norm": 452816.05,
    "dma20": 377.74,
    "slip": 0.001
   },
@@ -751,7 +751,7 @@
    "fo": false,
    "close": 4275.6,
    "turnover_cr": 220.0,
-   "or_vol_norm": 61511.45,
+   "or_vol_norm": 55514.65,
    "dma20": 4361.46,
    "slip": 0.001
   },
@@ -814,7 +814,7 @@
    "fo": false,
    "close": 712.3,
    "turnover_cr": 208.3,
-   "or_vol_norm": 229194.65,
+   "or_vol_norm": 210609.4,
    "dma20": 719.62,
    "slip": 0.001
   },
@@ -922,7 +922,7 @@
    "fo": false,
    "close": 2284.8,
    "turnover_cr": 183.2,
-   "or_vol_norm": 108614.35,
+   "or_vol_norm": 113404.2,
    "dma20": 2343.27,
    "slip": 0.001
   },
@@ -949,7 +949,7 @@
    "fo": false,
    "close": 7366.5,
    "turnover_cr": 181.1,
-   "or_vol_norm": 55676.45,
+   "or_vol_norm": 54603.25,
    "dma20": 6989.93,
    "slip": 0.001
   },
@@ -1030,7 +1030,7 @@
    "fo": false,
    "close": 621.7,
    "turnover_cr": 170.6,
-   "or_vol_norm": 239872.85,
+   "or_vol_norm": 248343.9,
    "dma20": 646.43,
    "slip": 0.001
   },
@@ -1048,7 +1048,7 @@
    "fo": false,
    "close": 474.95,
    "turnover_cr": 168.9,
-   "or_vol_norm": 374625.3,
+   "or_vol_norm": 336463.35,
    "dma20": 528.16,
    "slip": 0.001
   },
@@ -1084,7 +1084,7 @@
    "fo": false,
    "close": 200.67,
    "turnover_cr": 166.3,
-   "or_vol_norm": 581414.95,
+   "or_vol_norm": 562426.1,
    "dma20": 192.68,
    "slip": 0.001
   },
@@ -1174,7 +1174,7 @@
    "fo": false,
    "close": 2250.6,
    "turnover_cr": 156.6,
-   "or_vol_norm": 40193.05,
+   "or_vol_norm": 37174.5,
    "dma20": 2015.26,
    "slip": 0.001
   },
@@ -1192,7 +1192,7 @@
    "fo": false,
    "close": 1021.9,
    "turnover_cr": 155.8,
-   "or_vol_norm": 199757.2,
+   "or_vol_norm": 248805.25,
    "dma20": 1024.53,
    "slip": 0.001
   },
@@ -1236,7 +1236,7 @@
    "sym": "ACUTAAS",
    "fo": true,
    "close": 4540.0,
-   "turnover_cr": 152.0,
+   "turnover_cr": 151.4,
    "or_vol_norm": 25531.7,
    "dma20": 4264.6,
    "slip": 0.0005
@@ -1309,7 +1309,7 @@
    "fo": false,
    "close": 216.1,
    "turnover_cr": 146.0,
-   "or_vol_norm": 811804.15,
+   "or_vol_norm": 818723.2,
    "dma20": 230.49,
    "slip": 0.001
   },
@@ -1417,7 +1417,7 @@
    "fo": false,
    "close": 2383.5,
    "turnover_cr": 133.6,
-   "or_vol_norm": 96200.05,
+   "or_vol_norm": 121709.9,
    "dma20": 2385.59,
    "slip": 0.001
   },
@@ -1489,7 +1489,7 @@
    "fo": false,
    "close": 377.5,
    "turnover_cr": 122.3,
-   "or_vol_norm": 282814.55,
+   "or_vol_norm": 250456.4,
    "dma20": 395.55,
    "slip": 0.001
   },
@@ -1516,7 +1516,7 @@
    "fo": false,
    "close": 2286.8,
    "turnover_cr": 119.5,
-   "or_vol_norm": 41813.1,
+   "or_vol_norm": 41953.75,
    "dma20": 2304.5,
    "slip": 0.001
   },
@@ -1543,7 +1543,7 @@
    "fo": false,
    "close": 271.21,
    "turnover_cr": 114.3,
-   "or_vol_norm": 302457.35,
+   "or_vol_norm": 289281.65,
    "dma20": 259.24,
    "slip": 0.001
   },
@@ -1579,7 +1579,7 @@
    "fo": false,
    "close": 323.25,
    "turnover_cr": 112.6,
-   "or_vol_norm": 669530.15,
+   "or_vol_norm": 582360.2,
    "dma20": 344.62,
    "slip": 0.001
   },
@@ -1588,7 +1588,7 @@
    "fo": false,
    "close": 2784.8,
    "turnover_cr": 108.7,
-   "or_vol_norm": 61562.65,
+   "or_vol_norm": 56173.7,
    "dma20": 2667.93,
    "slip": 0.001
   },
@@ -1615,7 +1615,7 @@
    "fo": false,
    "close": 333.65,
    "turnover_cr": 104.3,
-   "or_vol_norm": 384221.05,
+   "or_vol_norm": 405323.8,
    "dma20": 309.47,
    "slip": 0.001
   },
@@ -1696,7 +1696,7 @@
    "fo": false,
    "close": 1576.6,
    "turnover_cr": 97.5,
-   "or_vol_norm": 63640.65,
+   "or_vol_norm": 64413.25,
    "dma20": 1401.63,
    "slip": 0.001
   },
@@ -1705,7 +1705,7 @@
    "fo": false,
    "close": 1617.6,
    "turnover_cr": 97.4,
-   "or_vol_norm": 27556.9,
+   "or_vol_norm": 29574.9,
    "dma20": 1676.14,
    "slip": 0.001
   },
@@ -1714,7 +1714,7 @@
    "fo": false,
    "close": 5393.2,
    "turnover_cr": 96.8,
-   "or_vol_norm": 19260.65,
+   "or_vol_norm": 18508.85,
    "dma20": 5200.02,
    "slip": 0.001
   },
@@ -1750,7 +1750,7 @@
    "fo": false,
    "close": 2156.0,
    "turnover_cr": 88.7,
-   "or_vol_norm": 45297.3,
+   "or_vol_norm": 45748.35,
    "dma20": 2194.83,
    "slip": 0.001
   },
@@ -1768,7 +1768,7 @@
    "fo": false,
    "close": 1895.8,
    "turnover_cr": 88.6,
-   "or_vol_norm": 90580.15,
+   "or_vol_norm": 84540.85,
    "dma20": 1915.55,
    "slip": 0.001
   },
@@ -1777,7 +1777,7 @@
    "fo": false,
    "close": 1658.6,
    "turnover_cr": 88.5,
-   "or_vol_norm": 40474.75,
+   "or_vol_norm": 34524.05,
    "dma20": 1739.12,
    "slip": 0.001
   },
@@ -1786,7 +1786,7 @@
    "fo": false,
    "close": 195.81,
    "turnover_cr": 88.3,
-   "or_vol_norm": 1273547.05,
+   "or_vol_norm": 1072025.7,
    "dma20": 198.88,
    "slip": 0.001
   },
@@ -1795,7 +1795,7 @@
    "fo": false,
    "close": 875.05,
    "turnover_cr": 87.9,
-   "or_vol_norm": 48757.1,
+   "or_vol_norm": 44741.6,
    "dma20": 810.28,
    "slip": 0.001
   },
@@ -1804,7 +1804,7 @@
    "fo": false,
    "close": 3362.1,
    "turnover_cr": 86.9,
-   "or_vol_norm": 10954.9,
+   "or_vol_norm": 10512.1,
    "dma20": 3390.37,
    "slip": 0.001
   },
@@ -1831,7 +1831,7 @@
    "fo": false,
    "close": 255.02,
    "turnover_cr": 86.1,
-   "or_vol_norm": 82345.95,
+   "or_vol_norm": 76513.9,
    "dma20": 241.11,
    "slip": 0.001
   },
@@ -1903,7 +1903,7 @@
    "fo": false,
    "close": 25465.0,
    "turnover_cr": 79.0,
-   "or_vol_norm": 2599.25,
+   "or_vol_norm": 2329.3,
    "dma20": 25784.25,
    "slip": 0.001
   },
@@ -1912,7 +1912,7 @@
    "fo": false,
    "close": 157.84,
    "turnover_cr": 78.9,
-   "or_vol_norm": 498304.3,
+   "or_vol_norm": 403550.1,
    "dma20": 165.66,
    "slip": 0.001
   },
@@ -1939,7 +1939,7 @@
    "fo": false,
    "close": 23675.0,
    "turnover_cr": 76.7,
-   "or_vol_norm": 2007.0,
+   "or_vol_norm": 2008.05,
    "dma20": 22323.8,
    "slip": 0.001
   },
@@ -1948,7 +1948,7 @@
    "fo": false,
    "close": 1474.2,
    "turnover_cr": 76.6,
-   "or_vol_norm": 121894.4,
+   "or_vol_norm": 100867.45,
    "dma20": 1390.74,
    "slip": 0.001
   },
@@ -1957,7 +1957,7 @@
    "fo": false,
    "close": 1555.9,
    "turnover_cr": 76.4,
-   "or_vol_norm": 38920.75,
+   "or_vol_norm": 34622.6,
    "dma20": 1609.22,
    "slip": 0.001
   },
@@ -1975,7 +1975,7 @@
    "fo": false,
    "close": 266.9,
    "turnover_cr": 75.0,
-   "or_vol_norm": 335120.5,
+   "or_vol_norm": 319235.65,
    "dma20": 283.94,
    "slip": 0.001
   },
@@ -1993,7 +1993,7 @@
    "fo": false,
    "close": 322.8,
    "turnover_cr": 74.2,
-   "or_vol_norm": 132973.9,
+   "or_vol_norm": 131581.8,
    "dma20": 337.6,
    "slip": 0.001
   },
@@ -2002,7 +2002,7 @@
    "fo": false,
    "close": 532.2,
    "turnover_cr": 73.9,
-   "or_vol_norm": 85741.55,
+   "or_vol_norm": 89734.0,
    "dma20": 515.97,
    "slip": 0.001
   },
@@ -2011,7 +2011,7 @@
    "fo": false,
    "close": 117.97,
    "turnover_cr": 73.7,
-   "or_vol_norm": 695665.35,
+   "or_vol_norm": 647908.7,
    "dma20": 123.4,
    "slip": 0.001
   },
@@ -2020,7 +2020,7 @@
    "fo": false,
    "close": 601.15,
    "turnover_cr": 73.6,
-   "or_vol_norm": 147889.9,
+   "or_vol_norm": 134070.05,
    "dma20": 546.28,
    "slip": 0.001
   },
@@ -2029,7 +2029,7 @@
    "fo": false,
    "close": 1159.4,
    "turnover_cr": 72.8,
-   "or_vol_norm": 74101.8,
+   "or_vol_norm": 72578.2,
    "dma20": 1214.59,
    "slip": 0.001
   },
@@ -2047,7 +2047,7 @@
    "fo": false,
    "close": 2338.3,
    "turnover_cr": 72.2,
-   "or_vol_norm": 14165.8,
+   "or_vol_norm": 14837.25,
    "dma20": 2537.84,
    "slip": 0.001
   },
@@ -2074,7 +2074,7 @@
    "fo": false,
    "close": 310.65,
    "turnover_cr": 69.0,
-   "or_vol_norm": 210758.15,
+   "or_vol_norm": 215844.65,
    "dma20": 316.47,
    "slip": 0.001
   },
@@ -2083,7 +2083,7 @@
    "fo": false,
    "close": 575.35,
    "turnover_cr": 68.7,
-   "or_vol_norm": 315349.8,
+   "or_vol_norm": 314790.6,
    "dma20": 545.56,
    "slip": 0.001
   },
@@ -2101,7 +2101,7 @@
    "fo": false,
    "close": 143.14,
    "turnover_cr": 67.0,
-   "or_vol_norm": 464849.4,
+   "or_vol_norm": 428982.55,
    "dma20": 141.62,
    "slip": 0.001
   },
@@ -2119,7 +2119,7 @@
    "fo": false,
    "close": 5549.2,
    "turnover_cr": 66.5,
-   "or_vol_norm": 9105.45,
+   "or_vol_norm": 10250.15,
    "dma20": 5358.15,
    "slip": 0.001
   },
@@ -2128,7 +2128,7 @@
    "fo": false,
    "close": 465.05,
    "turnover_cr": 66.3,
-   "or_vol_norm": 145147.0,
+   "or_vol_norm": 118923.55,
    "dma20": 471.58,
    "slip": 0.001
   },
@@ -2137,7 +2137,7 @@
    "fo": false,
    "close": 1941.2,
    "turnover_cr": 66.3,
-   "or_vol_norm": 20461.05,
+   "or_vol_norm": 19071.95,
    "dma20": 1993.96,
    "slip": 0.001
   },
@@ -2146,7 +2146,7 @@
    "fo": false,
    "close": 11376.0,
    "turnover_cr": 65.7,
-   "or_vol_norm": 2682.15,
+   "or_vol_norm": 2777.5,
    "dma20": 11863.8,
    "slip": 0.001
   },
@@ -2200,7 +2200,7 @@
    "fo": false,
    "close": 1331.3,
    "turnover_cr": 61.3,
-   "or_vol_norm": 9500.6,
+   "or_vol_norm": 9491.85,
    "dma20": 1391.72,
    "slip": 0.001
   },
@@ -2209,7 +2209,7 @@
    "fo": false,
    "close": 551.35,
    "turnover_cr": 60.2,
-   "or_vol_norm": 103176.75,
+   "or_vol_norm": 103885.5,
    "dma20": 569.17,
    "slip": 0.001
   },
@@ -2218,7 +2218,7 @@
    "fo": false,
    "close": 4393.8,
    "turnover_cr": 60.1,
-   "or_vol_norm": 13314.9,
+   "or_vol_norm": 13647.55,
    "dma20": 4353.98,
    "slip": 0.001
   },
@@ -2254,7 +2254,7 @@
    "fo": false,
    "close": 294.64,
    "turnover_cr": 58.5,
-   "or_vol_norm": 1310970.1,
+   "or_vol_norm": 1274971.6,
    "dma20": 249.23,
    "slip": 0.001
   },
@@ -2281,7 +2281,7 @@
    "fo": false,
    "close": 2960.0,
    "turnover_cr": 58.3,
-   "or_vol_norm": 5768.9,
+   "or_vol_norm": 4921.85,
    "dma20": 2903.94,
    "slip": 0.001
   },
@@ -2290,7 +2290,7 @@
    "fo": false,
    "close": 878.45,
    "turnover_cr": 58.1,
-   "or_vol_norm": 69400.2,
+   "or_vol_norm": 64607.45,
    "dma20": 849.91,
    "slip": 0.001
   },
@@ -2299,7 +2299,7 @@
    "fo": false,
    "close": 1633.8,
    "turnover_cr": 57.9,
-   "or_vol_norm": 23614.3,
+   "or_vol_norm": 23209.5,
    "dma20": 1687.64,
    "slip": 0.001
   },
@@ -2308,7 +2308,7 @@
    "fo": false,
    "close": 1553.1,
    "turnover_cr": 57.7,
-   "or_vol_norm": 34426.45,
+   "or_vol_norm": 29352.6,
    "dma20": 1665.12,
    "slip": 0.001
   },
@@ -2317,7 +2317,7 @@
    "fo": false,
    "close": 1792.4,
    "turnover_cr": 56.6,
-   "or_vol_norm": 13336.35,
+   "or_vol_norm": 13790.4,
    "dma20": 1808.37,
    "slip": 0.001
   },
@@ -2335,7 +2335,7 @@
    "fo": false,
    "close": 2084.8,
    "turnover_cr": 56.3,
-   "or_vol_norm": 21595.1,
+   "or_vol_norm": 21354.65,
    "dma20": 1931.06,
    "slip": 0.001
   },
@@ -2344,7 +2344,7 @@
    "fo": false,
    "close": 844.6,
    "turnover_cr": 56.3,
-   "or_vol_norm": 32606.75,
+   "or_vol_norm": 30124.5,
    "dma20": 842.36,
    "slip": 0.001
   },
@@ -2353,7 +2353,7 @@
    "fo": false,
    "close": 1000.7,
    "turnover_cr": 54.9,
-   "or_vol_norm": 58917.85,
+   "or_vol_norm": 53326.55,
    "dma20": 1142.29,
    "slip": 0.001
   },
@@ -2371,7 +2371,7 @@
    "fo": false,
    "close": 638.2,
    "turnover_cr": 53.9,
-   "or_vol_norm": 274442.05,
+   "or_vol_norm": 176203.0,
    "dma20": 676.97,
    "slip": 0.001
   },
@@ -2380,7 +2380,7 @@
    "fo": false,
    "close": 1068.2,
    "turnover_cr": 53.2,
-   "or_vol_norm": 215137.55,
+   "or_vol_norm": 282408.45,
    "dma20": 1035.5,
    "slip": 0.001
   },
@@ -2389,7 +2389,7 @@
    "fo": false,
    "close": 2686.8,
    "turnover_cr": 52.1,
-   "or_vol_norm": 23288.65,
+   "or_vol_norm": 25792.55,
    "dma20": 2421.06,
    "slip": 0.001
   },
@@ -2398,7 +2398,7 @@
    "fo": false,
    "close": 1162.2,
    "turnover_cr": 51.3,
-   "or_vol_norm": 33940.95,
+   "or_vol_norm": 37144.7,
    "dma20": 1153.96,
    "slip": 0.001
   },
@@ -2416,7 +2416,7 @@
    "fo": false,
    "close": 59.38,
    "turnover_cr": 50.4,
-   "or_vol_norm": 797161.8,
+   "or_vol_norm": 771889.1,
    "dma20": 65.9,
    "slip": 0.001
   },
@@ -2425,7 +2425,7 @@
    "fo": false,
    "close": 1562.8,
    "turnover_cr": 49.4,
-   "or_vol_norm": 20279.85,
+   "or_vol_norm": 19847.1,
    "dma20": 1555.04,
    "slip": 0.002
   },
@@ -2434,7 +2434,7 @@
    "fo": false,
    "close": 309.85,
    "turnover_cr": 49.3,
-   "or_vol_norm": 381235.4,
+   "or_vol_norm": 399227.1,
    "dma20": 298.18,
    "slip": 0.002
   },
@@ -2443,7 +2443,7 @@
    "fo": false,
    "close": 366.15,
    "turnover_cr": 48.9,
-   "or_vol_norm": 76152.55,
+   "or_vol_norm": 84417.8,
    "dma20": 384.18,
    "slip": 0.002
   },
@@ -2497,7 +2497,7 @@
    "fo": false,
    "close": 2235.7,
    "turnover_cr": 46.6,
-   "or_vol_norm": 341569.35,
+   "or_vol_norm": 327714.9,
    "dma20": 2239.63,
    "slip": 0.002
   },
@@ -2515,7 +2515,7 @@
    "fo": false,
    "close": 409.75,
    "turnover_cr": 45.9,
-   "or_vol_norm": 102473.4,
+   "or_vol_norm": 97069.05,
    "dma20": 391.11,
    "slip": 0.002
   },
@@ -2524,7 +2524,7 @@
    "fo": false,
    "close": 1788.8,
    "turnover_cr": 45.5,
-   "or_vol_norm": 10325.1,
+   "or_vol_norm": 12824.85,
    "dma20": 1830.5,
    "slip": 0.002
   },
@@ -2551,7 +2551,7 @@
    "fo": false,
    "close": 265.25,
    "turnover_cr": 44.3,
-   "or_vol_norm": 170947.25,
+   "or_vol_norm": 174034.75,
    "dma20": 285.21,
    "slip": 0.002
   },
@@ -2560,7 +2560,7 @@
    "fo": false,
    "close": 2677.7,
    "turnover_cr": 43.8,
-   "or_vol_norm": 28352.4,
+   "or_vol_norm": 20907.85,
    "dma20": 2714.86,
    "slip": 0.002
   },
@@ -2569,7 +2569,7 @@
    "fo": false,
    "close": 1231.8,
    "turnover_cr": 43.6,
-   "or_vol_norm": 32423.2,
+   "or_vol_norm": 32092.65,
    "dma20": 1231.0,
    "slip": 0.002
   },
@@ -2596,7 +2596,7 @@
    "fo": false,
    "close": 50.02,
    "turnover_cr": 42.3,
-   "or_vol_norm": 1583031.2,
+   "or_vol_norm": 1668401.5,
    "dma20": 54.03,
    "slip": 0.002
   },
@@ -2605,7 +2605,7 @@
    "fo": false,
    "close": 1563.7,
    "turnover_cr": 42.3,
-   "or_vol_norm": 32536.8,
+   "or_vol_norm": 22949.0,
    "dma20": 1509.25,
    "slip": 0.002
   },
@@ -2614,7 +2614,7 @@
    "fo": false,
    "close": 646.9,
    "turnover_cr": 41.9,
-   "or_vol_norm": 56364.1,
+   "or_vol_norm": 54784.8,
    "dma20": 670.97,
    "slip": 0.002
   },
@@ -2623,7 +2623,7 @@
    "fo": false,
    "close": 115.05,
    "turnover_cr": 41.9,
-   "or_vol_norm": 727199.75,
+   "or_vol_norm": 712745.9,
    "dma20": 119.75,
    "slip": 0.002
   },
@@ -2632,7 +2632,7 @@
    "fo": false,
    "close": 783.55,
    "turnover_cr": 41.5,
-   "or_vol_norm": 64335.3,
+   "or_vol_norm": 67640.1,
    "dma20": 810.83,
    "slip": 0.002
   },
@@ -2641,7 +2641,7 @@
    "fo": false,
    "close": 149.14,
    "turnover_cr": 41.5,
-   "or_vol_norm": 270541.0,
+   "or_vol_norm": 239284.7,
    "dma20": 157.23,
    "slip": 0.002
   },
@@ -2650,7 +2650,7 @@
    "fo": false,
    "close": 4543.8,
    "turnover_cr": 40.5,
-   "or_vol_norm": 8368.05,
+   "or_vol_norm": 7640.9,
    "dma20": 4477.83,
    "slip": 0.002
   },
@@ -2659,7 +2659,7 @@
    "fo": false,
    "close": 411.55,
    "turnover_cr": 40.3,
-   "or_vol_norm": 129607.7,
+   "or_vol_norm": 144578.0,
    "dma20": 434.46,
    "slip": 0.002
   },
@@ -2668,7 +2668,7 @@
    "fo": false,
    "close": 848.1,
    "turnover_cr": 40.0,
-   "or_vol_norm": 33100.6,
+   "or_vol_norm": 27791.05,
    "dma20": 838.73,
    "slip": 0.002
   },
@@ -2677,7 +2677,7 @@
    "fo": false,
    "close": 165.1,
    "turnover_cr": 39.8,
-   "or_vol_norm": 72583.85,
+   "or_vol_norm": 71931.3,
    "dma20": 171.41,
    "slip": 0.002
   },
@@ -2695,7 +2695,7 @@
    "fo": false,
    "close": 793.6,
    "turnover_cr": 39.2,
-   "or_vol_norm": 170843.1,
+   "or_vol_norm": 177083.45,
    "dma20": 753.95,
    "slip": 0.002
   },
@@ -2704,7 +2704,7 @@
    "fo": false,
    "close": 866.2,
    "turnover_cr": 38.4,
-   "or_vol_norm": 23808.0,
+   "or_vol_norm": 25084.75,
    "dma20": 945.58,
    "slip": 0.002
   },
@@ -2713,7 +2713,7 @@
    "fo": false,
    "close": 1715.2,
    "turnover_cr": 37.8,
-   "or_vol_norm": 10573.6,
+   "or_vol_norm": 10345.7,
    "dma20": 1758.81,
    "slip": 0.002
   },
@@ -2722,7 +2722,7 @@
    "fo": false,
    "close": 1325.3,
    "turnover_cr": 37.7,
-   "or_vol_norm": 14705.45,
+   "or_vol_norm": 13547.0,
    "dma20": 1423.27,
    "slip": 0.002
   },
@@ -2731,7 +2731,7 @@
    "fo": false,
    "close": 13258.0,
    "turnover_cr": 37.5,
-   "or_vol_norm": 2197.5,
+   "or_vol_norm": 2332.7,
    "dma20": 12790.35,
    "slip": 0.002
   },
@@ -2740,7 +2740,7 @@
    "fo": false,
    "close": 2098.7,
    "turnover_cr": 37.4,
-   "or_vol_norm": 16655.6,
+   "or_vol_norm": 15163.0,
    "dma20": 2018.8,
    "slip": 0.002
   },
@@ -2749,7 +2749,7 @@
    "fo": false,
    "close": 4116.5,
    "turnover_cr": 36.9,
-   "or_vol_norm": 7567.1,
+   "or_vol_norm": 7180.5,
    "dma20": 3895.37,
    "slip": 0.002
   },
@@ -2758,7 +2758,7 @@
    "fo": false,
    "close": 217.72,
    "turnover_cr": 36.7,
-   "or_vol_norm": 579412.4,
+   "or_vol_norm": 601710.8,
    "dma20": 236.91,
    "slip": 0.002
   },
@@ -2767,7 +2767,7 @@
    "fo": false,
    "close": 456.45,
    "turnover_cr": 36.4,
-   "or_vol_norm": 48078.5,
+   "or_vol_norm": 50928.65,
    "dma20": 469.77,
    "slip": 0.002
   },
@@ -2776,7 +2776,7 @@
    "fo": false,
    "close": 726.15,
    "turnover_cr": 35.6,
-   "or_vol_norm": 57823.35,
+   "or_vol_norm": 57166.15,
    "dma20": 734.72,
    "slip": 0.002
   },
@@ -2803,7 +2803,7 @@
    "fo": false,
    "close": 1748.6,
    "turnover_cr": 33.5,
-   "or_vol_norm": 17375.6,
+   "or_vol_norm": 15805.7,
    "dma20": 1784.65,
    "slip": 0.002
   },
@@ -2812,7 +2812,7 @@
    "fo": false,
    "close": 349.15,
    "turnover_cr": 32.9,
-   "or_vol_norm": 38053.85,
+   "or_vol_norm": 38414.1,
    "dma20": 364.39,
    "slip": 0.002
   },
@@ -2821,7 +2821,7 @@
    "fo": false,
    "close": 130485.0,
    "turnover_cr": 32.9,
-   "or_vol_norm": 179.25,
+   "or_vol_norm": 181.0,
    "dma20": 130110.25,
    "slip": 0.002
   },
@@ -2830,7 +2830,7 @@
    "fo": false,
    "close": 480.5,
    "turnover_cr": 32.8,
-   "or_vol_norm": 87357.35,
+   "or_vol_norm": 105345.9,
    "dma20": 539.47,
    "slip": 0.002
   },
@@ -2839,7 +2839,7 @@
    "fo": false,
    "close": 712.05,
    "turnover_cr": 32.7,
-   "or_vol_norm": 63428.3,
+   "or_vol_norm": 60703.75,
    "dma20": 727.06,
    "slip": 0.002
   },
@@ -2848,7 +2848,7 @@
    "fo": false,
    "close": 137.68,
    "turnover_cr": 32.5,
-   "or_vol_norm": 244089.0,
+   "or_vol_norm": 192394.85,
    "dma20": 144.71,
    "slip": 0.002
   },
@@ -2857,7 +2857,7 @@
    "fo": false,
    "close": 171.86,
    "turnover_cr": 32.3,
-   "or_vol_norm": 139474.2,
+   "or_vol_norm": 134660.0,
    "dma20": 165.09,
    "slip": 0.002
   },
@@ -2866,7 +2866,7 @@
    "fo": false,
    "close": 237.15,
    "turnover_cr": 32.2,
-   "or_vol_norm": 94468.05,
+   "or_vol_norm": 91304.45,
    "dma20": 252.42,
    "slip": 0.002
   },
@@ -2875,7 +2875,7 @@
    "fo": false,
    "close": 654.45,
    "turnover_cr": 32.0,
-   "or_vol_norm": 37190.75,
+   "or_vol_norm": 37727.75,
    "dma20": 692.34,
    "slip": 0.002
   },
@@ -2884,7 +2884,7 @@
    "fo": false,
    "close": 1304.9,
    "turnover_cr": 31.9,
-   "or_vol_norm": 7206.45,
+   "or_vol_norm": 7078.45,
    "dma20": 1395.88,
    "slip": 0.002
   },
@@ -2893,7 +2893,7 @@
    "fo": false,
    "close": 1413.1,
    "turnover_cr": 31.7,
-   "or_vol_norm": 18353.9,
+   "or_vol_norm": 16157.25,
    "dma20": 1474.63,
    "slip": 0.002
   },
@@ -2902,7 +2902,7 @@
    "fo": false,
    "close": 548.85,
    "turnover_cr": 31.5,
-   "or_vol_norm": 57384.8,
+   "or_vol_norm": 51911.45,
    "dma20": 561.63,
    "slip": 0.002
   },
@@ -2911,7 +2911,7 @@
    "fo": false,
    "close": 440.5,
    "turnover_cr": 31.3,
-   "or_vol_norm": 48563.45,
+   "or_vol_norm": 45093.1,
    "dma20": 433.08,
    "slip": 0.002
   },
@@ -2920,7 +2920,7 @@
    "fo": false,
    "close": 1967.2,
    "turnover_cr": 31.2,
-   "or_vol_norm": 34305.15,
+   "or_vol_norm": 34555.85,
    "dma20": 2032.85,
    "slip": 0.002
   },
@@ -2929,7 +2929,7 @@
    "fo": false,
    "close": 863.25,
    "turnover_cr": 31.1,
-   "or_vol_norm": 97149.85,
+   "or_vol_norm": 98552.5,
    "dma20": 827.2,
    "slip": 0.002
   },
@@ -2938,7 +2938,7 @@
    "fo": false,
    "close": 425.35,
    "turnover_cr": 30.8,
-   "or_vol_norm": 65887.75,
+   "or_vol_norm": 61500.8,
    "dma20": 441.83,
    "slip": 0.002
   },
@@ -2947,7 +2947,7 @@
    "fo": false,
    "close": 391.5,
    "turnover_cr": 30.8,
-   "or_vol_norm": 97517.55,
+   "or_vol_norm": 89395.8,
    "dma20": 408.72,
    "slip": 0.002
   },
@@ -2956,7 +2956,7 @@
    "fo": false,
    "close": 2267.3,
    "turnover_cr": 30.5,
-   "or_vol_norm": 3806.1,
+   "or_vol_norm": 3622.8,
    "dma20": 2358.03,
    "slip": 0.002
   },
@@ -2965,7 +2965,7 @@
    "fo": false,
    "close": 404.9,
    "turnover_cr": 30.4,
-   "or_vol_norm": 38617.05,
+   "or_vol_norm": 37468.5,
    "dma20": 408.67,
    "slip": 0.002
   },
@@ -2974,7 +2974,7 @@
    "fo": false,
    "close": 337.0,
    "turnover_cr": 30.4,
-   "or_vol_norm": 283304.35,
+   "or_vol_norm": 319632.25,
    "dma20": 338.66,
    "slip": 0.002
   },
@@ -2983,7 +2983,7 @@
    "fo": false,
    "close": 969.35,
    "turnover_cr": 30.2,
-   "or_vol_norm": 41758.9,
+   "or_vol_norm": 38638.45,
    "dma20": 985.68,
    "slip": 0.002
   },
@@ -2992,7 +2992,7 @@
    "fo": false,
    "close": 3691.7,
    "turnover_cr": 30.1,
-   "or_vol_norm": 3639.5,
+   "or_vol_norm": 2984.75,
    "dma20": 3714.41,
    "slip": 0.002
   },
@@ -3001,7 +3001,7 @@
    "fo": false,
    "close": 2856.7,
    "turnover_cr": 29.4,
-   "or_vol_norm": 41184.8,
+   "or_vol_norm": 41334.3,
    "dma20": 2745.76,
    "slip": 0.002
   },
@@ -3010,7 +3010,7 @@
    "fo": false,
    "close": 495.6,
    "turnover_cr": 29.0,
-   "or_vol_norm": 26169.45,
+   "or_vol_norm": 25985.45,
    "dma20": 517.31,
    "slip": 0.002
   },
@@ -3019,7 +3019,7 @@
    "fo": false,
    "close": 1323.2,
    "turnover_cr": 28.8,
-   "or_vol_norm": 36431.75,
+   "or_vol_norm": 34088.55,
    "dma20": 1333.91,
    "slip": 0.002
   },
@@ -3028,7 +3028,7 @@
    "fo": false,
    "close": 255.3,
    "turnover_cr": 28.4,
-   "or_vol_norm": 53449.45,
+   "or_vol_norm": 47139.85,
    "dma20": 272.1,
    "slip": 0.002
   },
@@ -3037,7 +3037,7 @@
    "fo": false,
    "close": 1258.0,
    "turnover_cr": 27.8,
-   "or_vol_norm": 17698.85,
+   "or_vol_norm": 20604.1,
    "dma20": 1322.1,
    "slip": 0.002
   },
@@ -3046,7 +3046,7 @@
    "fo": false,
    "close": 195.94,
    "turnover_cr": 27.7,
-   "or_vol_norm": 417410.1,
+   "or_vol_norm": 426835.95,
    "dma20": 204.22,
    "slip": 0.002
   },
@@ -3055,7 +3055,7 @@
    "fo": false,
    "close": 107.18,
    "turnover_cr": 27.3,
-   "or_vol_norm": 595311.05,
+   "or_vol_norm": 474863.3,
    "dma20": 109.61,
    "slip": 0.002
   },
@@ -3064,7 +3064,7 @@
    "fo": false,
    "close": 112.8,
    "turnover_cr": 27.3,
-   "or_vol_norm": 154672.7,
+   "or_vol_norm": 147207.1,
    "dma20": 122.26,
    "slip": 0.002
   },
@@ -3073,7 +3073,7 @@
    "fo": false,
    "close": 3117.5,
    "turnover_cr": 27.1,
-   "or_vol_norm": 2198.35,
+   "or_vol_norm": 2069.95,
    "dma20": 3191.81,
    "slip": 0.002
   },
@@ -3082,7 +3082,7 @@
    "fo": false,
    "close": 127.26,
    "turnover_cr": 27.1,
-   "or_vol_norm": 172351.0,
+   "or_vol_norm": 156607.75,
    "dma20": 127.25,
    "slip": 0.002
   },
@@ -3091,7 +3091,7 @@
    "fo": false,
    "close": 447.6,
    "turnover_cr": 26.9,
-   "or_vol_norm": 73913.85,
+   "or_vol_norm": 74955.95,
    "dma20": 446.92,
    "slip": 0.002
   },
@@ -3100,7 +3100,7 @@
    "fo": false,
    "close": 495.25,
    "turnover_cr": 26.7,
-   "or_vol_norm": 152767.05,
+   "or_vol_norm": 153831.8,
    "dma20": 471.48,
    "slip": 0.002
   },
@@ -3109,7 +3109,7 @@
    "fo": false,
    "close": 188.43,
    "turnover_cr": 26.3,
-   "or_vol_norm": 510126.5,
+   "or_vol_norm": 482477.15,
    "dma20": 210.79,
    "slip": 0.002
   },
@@ -3118,7 +3118,7 @@
    "fo": false,
    "close": 639.75,
    "turnover_cr": 25.7,
-   "or_vol_norm": 17076.0,
+   "or_vol_norm": 16618.4,
    "dma20": 608.4,
    "slip": 0.002
   },
@@ -3127,7 +3127,7 @@
    "fo": false,
    "close": 3312.8,
    "turnover_cr": 25.3,
-   "or_vol_norm": 2382.75,
+   "or_vol_norm": 2274.95,
    "dma20": 3320.93,
    "slip": 0.002
   },
@@ -3136,7 +3136,7 @@
    "fo": false,
    "close": 821.45,
    "turnover_cr": 24.9,
-   "or_vol_norm": 15746.4,
+   "or_vol_norm": 17030.65,
    "dma20": 835.77,
    "slip": 0.002
   },
@@ -3145,7 +3145,7 @@
    "fo": false,
    "close": 814.9,
    "turnover_cr": 24.8,
-   "or_vol_norm": 17050.1,
+   "or_vol_norm": 18647.55,
    "dma20": 854.33,
    "slip": 0.002
   },
@@ -3154,7 +3154,7 @@
    "fo": false,
    "close": 1119.2,
    "turnover_cr": 24.6,
-   "or_vol_norm": 14069.65,
+   "or_vol_norm": 9163.35,
    "dma20": 1162.02,
    "slip": 0.002
   },
@@ -3163,7 +3163,7 @@
    "fo": false,
    "close": 272.8,
    "turnover_cr": 24.4,
-   "or_vol_norm": 127865.2,
+   "or_vol_norm": 124490.8,
    "dma20": 288.97,
    "slip": 0.002
   },
@@ -3172,7 +3172,7 @@
    "fo": false,
    "close": 2749.3,
    "turnover_cr": 23.6,
-   "or_vol_norm": 3099.2,
+   "or_vol_norm": 2558.55,
    "dma20": 2849.91,
    "slip": 0.002
   },
@@ -3181,7 +3181,7 @@
    "fo": false,
    "close": 219.59,
    "turnover_cr": 23.6,
-   "or_vol_norm": 69557.05,
+   "or_vol_norm": 66269.9,
    "dma20": 226.71,
    "slip": 0.002
   },
@@ -3190,7 +3190,7 @@
    "fo": false,
    "close": 1014.2,
    "turnover_cr": 23.5,
-   "or_vol_norm": 131205.1,
+   "or_vol_norm": 130522.1,
    "dma20": 1050.95,
    "slip": 0.002
   },
@@ -3199,7 +3199,7 @@
    "fo": false,
    "close": 216.89,
    "turnover_cr": 23.4,
-   "or_vol_norm": 265219.4,
+   "or_vol_norm": 252445.8,
    "dma20": 204.88,
    "slip": 0.002
   },
@@ -3208,7 +3208,7 @@
    "fo": false,
    "close": 4530.1,
    "turnover_cr": 23.2,
-   "or_vol_norm": 5683.15,
+   "or_vol_norm": 5428.5,
    "dma20": 4372.2,
    "slip": 0.002
   },
@@ -3217,7 +3217,7 @@
    "fo": false,
    "close": 1312.5,
    "turnover_cr": 22.9,
-   "or_vol_norm": 9550.8,
+   "or_vol_norm": 6430.15,
    "dma20": 1313.5,
    "slip": 0.002
   },
@@ -3226,7 +3226,7 @@
    "fo": false,
    "close": 318.9,
    "turnover_cr": 22.6,
-   "or_vol_norm": 99203.65,
+   "or_vol_norm": 94511.3,
    "dma20": 307.32,
    "slip": 0.002
   },
@@ -3235,7 +3235,7 @@
    "fo": false,
    "close": 1337.8,
    "turnover_cr": 22.6,
-   "or_vol_norm": 14258.35,
+   "or_vol_norm": 12556.75,
    "dma20": 1447.73,
    "slip": 0.002
   },
@@ -3244,7 +3244,7 @@
    "fo": false,
    "close": 815.9,
    "turnover_cr": 22.5,
-   "or_vol_norm": 58411.55,
+   "or_vol_norm": 55077.6,
    "dma20": 756.57,
    "slip": 0.002
   },
@@ -3253,7 +3253,7 @@
    "fo": false,
    "close": 461.85,
    "turnover_cr": 22.3,
-   "or_vol_norm": 79422.95,
+   "or_vol_norm": 78008.85,
    "dma20": 443.45,
    "slip": 0.002
   },
@@ -3262,7 +3262,7 @@
    "fo": false,
    "close": 146.54,
    "turnover_cr": 22.3,
-   "or_vol_norm": 201921.45,
+   "or_vol_norm": 202066.9,
    "dma20": 151.17,
    "slip": 0.002
   },
@@ -3271,7 +3271,7 @@
    "fo": false,
    "close": 189.41,
    "turnover_cr": 21.9,
-   "or_vol_norm": 47359.75,
+   "or_vol_norm": 40798.65,
    "dma20": 190.8,
    "slip": 0.002
   },
@@ -3280,7 +3280,7 @@
    "fo": false,
    "close": 963.0,
    "turnover_cr": 21.9,
-   "or_vol_norm": 8297.3,
+   "or_vol_norm": 8690.15,
    "dma20": 936.19,
    "slip": 0.002
   },
@@ -3289,7 +3289,7 @@
    "fo": false,
    "close": 1570.1,
    "turnover_cr": 21.1,
-   "or_vol_norm": 11078.45,
+   "or_vol_norm": 9946.75,
    "dma20": 1597.17,
    "slip": 0.002
   },
@@ -3298,7 +3298,7 @@
    "fo": false,
    "close": 267.31,
    "turnover_cr": 20.9,
-   "or_vol_norm": 140685.85,
+   "or_vol_norm": 135285.7,
    "dma20": 255.94,
    "slip": 0.002
   },
@@ -3307,7 +3307,7 @@
    "fo": false,
    "close": 152.83,
    "turnover_cr": 20.7,
-   "or_vol_norm": 81557.4,
+   "or_vol_norm": 65445.75,
    "dma20": 161.69,
    "slip": 0.002
   },
@@ -3316,7 +3316,7 @@
    "fo": false,
    "close": 1385.8,
    "turnover_cr": 20.6,
-   "or_vol_norm": 9712.9,
+   "or_vol_norm": 9346.1,
    "dma20": 1317.31,
    "slip": 0.002
   },
@@ -3325,7 +3325,7 @@
    "fo": false,
    "close": 1152.0,
    "turnover_cr": 20.6,
-   "or_vol_norm": 6608.05,
+   "or_vol_norm": 5747.75,
    "dma20": 1167.33,
    "slip": 0.002
   },
@@ -3334,7 +3334,7 @@
    "fo": false,
    "close": 3527.9,
    "turnover_cr": 20.2,
-   "or_vol_norm": 3681.7,
+   "or_vol_norm": 3608.85,
    "dma20": 3558.64,
    "slip": 0.002
   },
@@ -3343,7 +3343,7 @@
    "fo": false,
    "close": 3423.2,
    "turnover_cr": 20.2,
-   "or_vol_norm": 4758.9,
+   "or_vol_norm": 4921.25,
    "dma20": 3634.12,
    "slip": 0.002
   },
@@ -3352,7 +3352,7 @@
    "fo": false,
    "close": 106.97,
    "turnover_cr": 19.5,
-   "or_vol_norm": 77593.15,
+   "or_vol_norm": 76031.2,
    "dma20": 109.02,
    "slip": 0.002
   },
@@ -3361,7 +3361,7 @@
    "fo": false,
    "close": 1519.3,
    "turnover_cr": 19.4,
-   "or_vol_norm": 33378.9,
+   "or_vol_norm": 32785.6,
    "dma20": 1565.98,
    "slip": 0.002
   },
@@ -3370,7 +3370,7 @@
    "fo": false,
    "close": 926.65,
    "turnover_cr": 19.4,
-   "or_vol_norm": 36997.15,
+   "or_vol_norm": 28738.1,
    "dma20": 942.27,
    "slip": 0.002
   },
@@ -3379,7 +3379,7 @@
    "fo": false,
    "close": 292.9,
    "turnover_cr": 19.3,
-   "or_vol_norm": 81193.2,
+   "or_vol_norm": 85158.3,
    "dma20": 292.09,
    "slip": 0.002
   },
@@ -3388,7 +3388,7 @@
    "fo": false,
    "close": 276.47,
    "turnover_cr": 18.6,
-   "or_vol_norm": 455788.4,
+   "or_vol_norm": 450014.25,
    "dma20": 247.59,
    "slip": 0.002
   },
@@ -3397,7 +3397,7 @@
    "fo": false,
    "close": 1376.2,
    "turnover_cr": 18.4,
-   "or_vol_norm": 7053.2,
+   "or_vol_norm": 6912.9,
    "dma20": 1446.16,
    "slip": 0.002
   },
@@ -3406,7 +3406,7 @@
    "fo": false,
    "close": 78.02,
    "turnover_cr": 18.2,
-   "or_vol_norm": 107671.8,
+   "or_vol_norm": 108247.95,
    "dma20": 78.59,
    "slip": 0.002
   },
@@ -3415,7 +3415,7 @@
    "fo": false,
    "close": 2409.3,
    "turnover_cr": 18.2,
-   "or_vol_norm": 6251.95,
+   "or_vol_norm": 5817.8,
    "dma20": 2529.94,
    "slip": 0.002
   },
@@ -3424,7 +3424,7 @@
    "fo": false,
    "close": 72.58,
    "turnover_cr": 18.2,
-   "or_vol_norm": 200008.85,
+   "or_vol_norm": 165330.65,
    "dma20": 75.12,
    "slip": 0.002
   },
@@ -3433,7 +3433,7 @@
    "fo": false,
    "close": 699.95,
    "turnover_cr": 18.2,
-   "or_vol_norm": 13045.2,
+   "or_vol_norm": 11021.4,
    "dma20": 705.62,
    "slip": 0.002
   },
@@ -3442,7 +3442,7 @@
    "fo": false,
    "close": 144.92,
    "turnover_cr": 18.2,
-   "or_vol_norm": 307722.5,
+   "or_vol_norm": 306155.5,
    "dma20": 143.63,
    "slip": 0.002
   },
@@ -3451,7 +3451,7 @@
    "fo": false,
    "close": 425.2,
    "turnover_cr": 18.0,
-   "or_vol_norm": 14558.2,
+   "or_vol_norm": 12978.5,
    "dma20": 451.8,
    "slip": 0.002
   },
@@ -3460,7 +3460,7 @@
    "fo": false,
    "close": 457.0,
    "turnover_cr": 17.9,
-   "or_vol_norm": 29583.35,
+   "or_vol_norm": 24700.65,
    "dma20": 447.58,
    "slip": 0.002
   },
@@ -3469,7 +3469,7 @@
    "fo": false,
    "close": 1970.3,
    "turnover_cr": 17.8,
-   "or_vol_norm": 9361.15,
+   "or_vol_norm": 9960.05,
    "dma20": 1687.47,
    "slip": 0.002
   },
@@ -3478,7 +3478,7 @@
    "fo": false,
    "close": 490.85,
    "turnover_cr": 17.6,
-   "or_vol_norm": 48044.3,
+   "or_vol_norm": 46779.7,
    "dma20": 530.0,
    "slip": 0.002
   },
@@ -3487,7 +3487,7 @@
    "fo": false,
    "close": 106.16,
    "turnover_cr": 17.5,
-   "or_vol_norm": 212235.75,
+   "or_vol_norm": 201561.75,
    "dma20": 107.38,
    "slip": 0.002
   },
@@ -3496,7 +3496,7 @@
    "fo": false,
    "close": 1264.1,
    "turnover_cr": 17.4,
-   "or_vol_norm": 8702.1,
+   "or_vol_norm": 8285.85,
    "dma20": 1264.75,
    "slip": 0.002
   },
@@ -3505,7 +3505,7 @@
    "fo": false,
    "close": 1461.3,
    "turnover_cr": 17.4,
-   "or_vol_norm": 3638.85,
+   "or_vol_norm": 3450.6,
    "dma20": 1512.2,
    "slip": 0.002
   },
@@ -3514,7 +3514,7 @@
    "fo": false,
    "close": 112.81,
    "turnover_cr": 17.3,
-   "or_vol_norm": 199759.2,
+   "or_vol_norm": 194683.95,
    "dma20": 121.07,
    "slip": 0.002
   },
@@ -3523,7 +3523,7 @@
    "fo": false,
    "close": 1447.8,
    "turnover_cr": 17.2,
-   "or_vol_norm": 7718.55,
+   "or_vol_norm": 5625.2,
    "dma20": 1561.78,
    "slip": 0.002
   },
@@ -3532,7 +3532,7 @@
    "fo": false,
    "close": 4050.4,
    "turnover_cr": 17.1,
-   "or_vol_norm": 1904.8,
+   "or_vol_norm": 1936.8,
    "dma20": 4175.18,
    "slip": 0.002
   },
@@ -3541,7 +3541,7 @@
    "fo": false,
    "close": 1044.1,
    "turnover_cr": 16.9,
-   "or_vol_norm": 11805.9,
+   "or_vol_norm": 11147.9,
    "dma20": 1088.45,
    "slip": 0.002
   },
@@ -3550,7 +3550,7 @@
    "fo": false,
    "close": 553.4,
    "turnover_cr": 16.8,
-   "or_vol_norm": 21877.55,
+   "or_vol_norm": 20798.6,
    "dma20": 610.76,
    "slip": 0.002
   },
@@ -3559,7 +3559,7 @@
    "fo": false,
    "close": 697.95,
    "turnover_cr": 16.4,
-   "or_vol_norm": 15356.4,
+   "or_vol_norm": 15285.25,
    "dma20": 716.56,
    "slip": 0.002
   },
@@ -3568,7 +3568,7 @@
    "fo": false,
    "close": 335.35,
    "turnover_cr": 16.3,
-   "or_vol_norm": 32611.8,
+   "or_vol_norm": 36706.95,
    "dma20": 349.41,
    "slip": 0.002
   },
@@ -3577,7 +3577,7 @@
    "fo": false,
    "close": 577.2,
    "turnover_cr": 16.2,
-   "or_vol_norm": 190414.5,
+   "or_vol_norm": 155678.0,
    "dma20": 610.5,
    "slip": 0.002
   },
@@ -3586,7 +3586,7 @@
    "fo": false,
    "close": 234.96,
    "turnover_cr": 16.0,
-   "or_vol_norm": 105944.55,
+   "or_vol_norm": 102036.1,
    "dma20": 240.29,
    "slip": 0.002
   },
@@ -3595,7 +3595,7 @@
    "fo": false,
    "close": 1219.7,
    "turnover_cr": 16.0,
-   "or_vol_norm": 4957.1,
+   "or_vol_norm": 4361.9,
    "dma20": 1276.47,
    "slip": 0.002
   },
@@ -3604,7 +3604,7 @@
    "fo": false,
    "close": 409.4,
    "turnover_cr": 15.9,
-   "or_vol_norm": 95903.75,
+   "or_vol_norm": 94882.3,
    "dma20": 434.84,
    "slip": 0.002
   },
@@ -3613,7 +3613,7 @@
    "fo": false,
    "close": 931.9,
    "turnover_cr": 15.7,
-   "or_vol_norm": 10490.45,
+   "or_vol_norm": 9887.25,
    "dma20": 961.31,
    "slip": 0.002
   },
@@ -3622,7 +3622,7 @@
    "fo": false,
    "close": 662.4,
    "turnover_cr": 15.6,
-   "or_vol_norm": 198708.2,
+   "or_vol_norm": 198800.75,
    "dma20": 587.32,
    "slip": 0.002
   },
@@ -3631,7 +3631,7 @@
    "fo": false,
    "close": 3858.7,
    "turnover_cr": 15.5,
-   "or_vol_norm": 3055.0,
+   "or_vol_norm": 2818.5,
    "dma20": 3922.17,
    "slip": 0.002
   },
@@ -3640,7 +3640,7 @@
    "fo": false,
    "close": 145.91,
    "turnover_cr": 15.5,
-   "or_vol_norm": 45899.6,
+   "or_vol_norm": 38516.05,
    "dma20": 148.05,
    "slip": 0.002
   },
@@ -3649,7 +3649,7 @@
    "fo": false,
    "close": 1048.8,
    "turnover_cr": 15.4,
-   "or_vol_norm": 8297.15,
+   "or_vol_norm": 7870.8,
    "dma20": 1155.03,
    "slip": 0.002
   },
@@ -3658,7 +3658,7 @@
    "fo": false,
    "close": 244.8,
    "turnover_cr": 15.4,
-   "or_vol_norm": 32927.1,
+   "or_vol_norm": 31124.35,
    "dma20": 259.5,
    "slip": 0.002
   },
@@ -3667,7 +3667,7 @@
    "fo": false,
    "close": 1951.0,
    "turnover_cr": 15.3,
-   "or_vol_norm": 2113.9,
+   "or_vol_norm": 1835.25,
    "dma20": 2074.7,
    "slip": 0.002
   },
@@ -3676,7 +3676,7 @@
    "fo": false,
    "close": 1257.4,
    "turnover_cr": 15.0,
-   "or_vol_norm": 7352.3,
+   "or_vol_norm": 5960.55,
    "dma20": 1285.12,
    "slip": 0.002
   },
@@ -3685,7 +3685,7 @@
    "fo": false,
    "close": 347.7,
    "turnover_cr": 14.8,
-   "or_vol_norm": 37112.35,
+   "or_vol_norm": 33840.6,
    "dma20": 356.88,
    "slip": 0.002
   },
@@ -3694,7 +3694,7 @@
    "fo": false,
    "close": 424.5,
    "turnover_cr": 14.5,
-   "or_vol_norm": 32848.0,
+   "or_vol_norm": 31175.9,
    "dma20": 444.66,
    "slip": 0.002
   },
@@ -3703,7 +3703,7 @@
    "fo": false,
    "close": 1964.0,
    "turnover_cr": 14.4,
-   "or_vol_norm": 6845.5,
+   "or_vol_norm": 5326.9,
    "dma20": 2039.55,
    "slip": 0.002
   },
@@ -3712,7 +3712,7 @@
    "fo": false,
    "close": 1372.1,
    "turnover_cr": 14.3,
-   "or_vol_norm": 7983.7,
+   "or_vol_norm": 7381.55,
    "dma20": 1535.66,
    "slip": 0.002
   },
@@ -3721,7 +3721,7 @@
    "fo": false,
    "close": 1114.8,
    "turnover_cr": 14.2,
-   "or_vol_norm": 6352.4,
+   "or_vol_norm": 5558.9,
    "dma20": 1089.3,
    "slip": 0.002
   },
@@ -3730,7 +3730,7 @@
    "fo": false,
    "close": 1630.5,
    "turnover_cr": 14.2,
-   "or_vol_norm": 6269.8,
+   "or_vol_norm": 5663.5,
    "dma20": 1567.44,
    "slip": 0.002
   },
@@ -3739,7 +3739,7 @@
    "fo": false,
    "close": 471.45,
    "turnover_cr": 14.2,
-   "or_vol_norm": 23767.95,
+   "or_vol_norm": 24562.7,
    "dma20": 488.98,
    "slip": 0.002
   },
@@ -3748,7 +3748,7 @@
    "fo": false,
    "close": 562.9,
    "turnover_cr": 14.0,
-   "or_vol_norm": 12122.45,
+   "or_vol_norm": 12255.4,
    "dma20": 573.33,
    "slip": 0.002
   },
@@ -3757,7 +3757,7 @@
    "fo": false,
    "close": 120.19,
    "turnover_cr": 13.8,
-   "or_vol_norm": 44459.35,
+   "or_vol_norm": 44697.6,
    "dma20": 125.41,
    "slip": 0.002
   },
@@ -3766,7 +3766,7 @@
    "fo": false,
    "close": 1608.1,
    "turnover_cr": 13.8,
-   "or_vol_norm": 6475.85,
+   "or_vol_norm": 5541.45,
    "dma20": 1586.73,
    "slip": 0.002
   },
@@ -3775,7 +3775,7 @@
    "fo": false,
    "close": 209.05,
    "turnover_cr": 13.7,
-   "or_vol_norm": 23643.8,
+   "or_vol_norm": 23048.3,
    "dma20": 211.19,
    "slip": 0.002
   },
@@ -3784,7 +3784,7 @@
    "fo": false,
    "close": 4840.0,
    "turnover_cr": 13.5,
-   "or_vol_norm": 807.55,
+   "or_vol_norm": 851.3,
    "dma20": 5003.07,
    "slip": 0.002
   },
@@ -3793,7 +3793,7 @@
    "fo": false,
    "close": 397.05,
    "turnover_cr": 13.4,
-   "or_vol_norm": 16491.0,
+   "or_vol_norm": 15131.4,
    "dma20": 412.11,
    "slip": 0.002
   },
@@ -3802,7 +3802,7 @@
    "fo": false,
    "close": 543.45,
    "turnover_cr": 13.2,
-   "or_vol_norm": 34007.0,
+   "or_vol_norm": 29275.4,
    "dma20": 596.43,
    "slip": 0.002
   },
@@ -3811,7 +3811,7 @@
    "fo": false,
    "close": 336.0,
    "turnover_cr": 13.2,
-   "or_vol_norm": 30118.1,
+   "or_vol_norm": 33263.65,
    "dma20": 367.27,
    "slip": 0.002
   },
@@ -3820,7 +3820,7 @@
    "fo": false,
    "close": 1351.4,
    "turnover_cr": 13.0,
-   "or_vol_norm": 3448.1,
+   "or_vol_norm": 3135.55,
    "dma20": 1397.24,
    "slip": 0.002
   },
@@ -3829,7 +3829,7 @@
    "fo": false,
    "close": 480.45,
    "turnover_cr": 12.6,
-   "or_vol_norm": 108410.4,
+   "or_vol_norm": 109795.7,
    "dma20": 459.35,
    "slip": 0.002
   },
@@ -3838,7 +3838,7 @@
    "fo": false,
    "close": 62.2,
    "turnover_cr": 12.3,
-   "or_vol_norm": 1521279.6,
+   "or_vol_norm": 1508314.95,
    "dma20": 55.54,
    "slip": 0.002
   },
@@ -3847,7 +3847,7 @@
    "fo": false,
    "close": 319.5,
    "turnover_cr": 12.2,
-   "or_vol_norm": 18343.9,
+   "or_vol_norm": 17442.35,
    "dma20": 332.68,
    "slip": 0.002
   },
@@ -3856,7 +3856,7 @@
    "fo": false,
    "close": 620.95,
    "turnover_cr": 12.1,
-   "or_vol_norm": 9927.8,
+   "or_vol_norm": 9759.05,
    "dma20": 649.5,
    "slip": 0.002
   },
@@ -3865,7 +3865,7 @@
    "fo": false,
    "close": 1199.0,
    "turnover_cr": 12.1,
-   "or_vol_norm": 9013.55,
+   "or_vol_norm": 6948.15,
    "dma20": 1301.72,
    "slip": 0.002
   },
@@ -3874,7 +3874,7 @@
    "fo": false,
    "close": 1314.1,
    "turnover_cr": 12.0,
-   "or_vol_norm": 4814.3,
+   "or_vol_norm": 4590.45,
    "dma20": 1314.98,
    "slip": 0.002
   },
@@ -3883,7 +3883,7 @@
    "fo": false,
    "close": 746.4,
    "turnover_cr": 11.8,
-   "or_vol_norm": 7588.75,
+   "or_vol_norm": 6962.35,
    "dma20": 764.31,
    "slip": 0.002
   },
@@ -3892,7 +3892,7 @@
    "fo": false,
    "close": 228.98,
    "turnover_cr": 11.7,
-   "or_vol_norm": 28307.9,
+   "or_vol_norm": 22439.5,
    "dma20": 234.51,
    "slip": 0.002
   },
@@ -3901,7 +3901,7 @@
    "fo": false,
    "close": 1117.6,
    "turnover_cr": 11.7,
-   "or_vol_norm": 6426.85,
+   "or_vol_norm": 5286.65,
    "dma20": 1093.65,
    "slip": 0.002
   },
@@ -3910,7 +3910,7 @@
    "fo": false,
    "close": 495.3,
    "turnover_cr": 11.4,
-   "or_vol_norm": 20032.35,
+   "or_vol_norm": 19458.95,
    "dma20": 523.37,
    "slip": 0.002
   },
@@ -3919,7 +3919,7 @@
    "fo": false,
    "close": 4989.5,
    "turnover_cr": 11.3,
-   "or_vol_norm": 890.2,
+   "or_vol_norm": 817.45,
    "dma20": 5164.01,
    "slip": 0.002
   },
@@ -3928,7 +3928,7 @@
    "fo": false,
    "close": 1143.0,
    "turnover_cr": 10.8,
-   "or_vol_norm": 3811.8,
+   "or_vol_norm": 3933.35,
    "dma20": 1188.94,
    "slip": 0.002
   },
@@ -3937,7 +3937,7 @@
    "fo": false,
    "close": 709.25,
    "turnover_cr": 10.8,
-   "or_vol_norm": 10076.5,
+   "or_vol_norm": 9681.3,
    "dma20": 776.3,
    "slip": 0.002
   },
@@ -3946,7 +3946,7 @@
    "fo": false,
    "close": 410.25,
    "turnover_cr": 10.7,
-   "or_vol_norm": 32764.55,
+   "or_vol_norm": 32851.3,
    "dma20": 416.03,
    "slip": 0.002
   },
@@ -3955,7 +3955,7 @@
    "fo": false,
    "close": 26900.0,
    "turnover_cr": 10.5,
-   "or_vol_norm": 208.2,
+   "or_vol_norm": 170.85,
    "dma20": 27334.75,
    "slip": 0.002
   },
@@ -3964,7 +3964,7 @@
    "fo": false,
    "close": 879.05,
    "turnover_cr": 10.2,
-   "or_vol_norm": 5902.35,
+   "or_vol_norm": 6228.15,
    "dma20": 897.46,
    "slip": 0.002
   },
@@ -3973,7 +3973,7 @@
    "fo": false,
    "close": 626.0,
    "turnover_cr": 10.2,
-   "or_vol_norm": 8752.45,
+   "or_vol_norm": 8602.8,
    "dma20": 652.67,
    "slip": 0.002
   },
@@ -3982,7 +3982,7 @@
    "fo": false,
    "close": 750.4,
    "turnover_cr": 10.1,
-   "or_vol_norm": 5715.8,
+   "or_vol_norm": 5726.6,
    "dma20": 799.33,
    "slip": 0.002
   },
@@ -3991,7 +3991,7 @@
    "fo": false,
    "close": 122.28,
    "turnover_cr": 10.0,
-   "or_vol_norm": 47712.85,
+   "or_vol_norm": 48567.95,
    "dma20": 125.3,
    "slip": 0.002
   }
