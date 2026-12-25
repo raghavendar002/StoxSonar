@@ -180,6 +180,17 @@
    "rejected": [],
    "summary": "The Judge was right to pass on most high relative volume longs, where the rule plan lost in 19 of 24 filled cases. It was also right to take shorts when the index and the stock were both down, where its shorts mostly won. It was wrong to refuse low relative volume longs, refusing five of the seven rule winners there, and its own conviction-3 longs on very heavy volume still lost; lesson 3 is replaced only because its counts are out of date (10 of 12 now, not all 10).",
    "cost_usd": 0.09548
+  },
+  {
+   "created_utc": "2026-12-25T10:16:50+00:00",
+   "version": 5,
+   "n_scored": 65,
+   "status": "done",
+   "added": 0,
+   "dropped": 0,
+   "rejected": [],
+   "summary": "The Judge's calls were best on shorts taken when both the index and the stock were down: 15 of the 18 filled cases of that kind made money under the rule plan, and the Judge's taken trades averaged +0.28R overall. Its longs at relative volume 5 or higher were wrong: 5 of the 7 it took lost even at conviction 3, and the rule plan lost in 20 of the 27 filled cases there. The Judge refused too much on longs at relative volume under 5, turning away five rule-plan winners, and it also passed on two winning shorts with the index down; the three current lessons still hold, and no new pattern is strong enough to add.",
+   "cost_usd": 0.10361
   }
  ]
 }

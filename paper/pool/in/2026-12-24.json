@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-24",
- "built_utc": "2026-12-24T17:27:53+00:00",
- "build_s": 223,
+ "built_utc": "2026-12-25T10:20:19+00:00",
+ "build_s": 192,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -39,7 +39,7 @@
    "sym": "BHARTIARTL",
    "fo": true,
    "close": 1940.0,
-   "turnover_cr": 1276.1,
+   "turnover_cr": 1260.4,
    "or_vol_norm": 164101.5,
    "dma20": 2032.19,
    "slip": 0.0005
@@ -324,21 +324,21 @@
    "slip": 0.0005
   },
   {
-   "sym": "DIXON",
-   "fo": true,
-   "close": 12384.0,
-   "turnover_cr": 386.3,
-   "or_vol_norm": 19997.8,
-   "dma20": 12856.05,
-   "slip": 0.0005
-  },
-  {
    "sym": "HCLTECH",
    "fo": true,
    "close": 1394.0,
    "turnover_cr": 386.0,
    "or_vol_norm": 153262.0,
    "dma20": 1468.71,
+   "slip": 0.0005
+  },
+  {
+   "sym": "DIXON",
+   "fo": true,
+   "close": 12384.0,
+   "turnover_cr": 385.3,
+   "or_vol_norm": 19997.8,
+   "dma20": 12856.05,
    "slip": 0.0005
   },
   {
@@ -417,7 +417,7 @@
    "sym": "DRREDDY",
    "fo": true,
    "close": 1329.5,
-   "turnover_cr": 346.5,
+   "turnover_cr": 345.6,
    "or_vol_norm": 112194.25,
    "dma20": 1381.22,
    "slip": 0.0005
@@ -552,7 +552,7 @@
    "sym": "NTPC",
    "fo": true,
    "close": 316.2,
-   "turnover_cr": 283.7,
+   "turnover_cr": 282.8,
    "or_vol_norm": 216162.5,
    "dma20": 321.31,
    "slip": 0.0005
@@ -918,6 +918,15 @@
    "slip": 0.0005
   },
   {
+   "sym": "PATANJALI",
+   "fo": true,
+   "close": 297.35,
+   "turnover_cr": 184.4,
+   "or_vol_norm": 715640.0,
+   "dma20": 357.33,
+   "slip": 0.0005
+  },
+  {
    "sym": "WOCKPHARMA",
    "fo": false,
    "close": 2284.8,
@@ -952,15 +961,6 @@
    "or_vol_norm": 54603.25,
    "dma20": 6989.93,
    "slip": 0.001
-  },
-  {
-   "sym": "PATANJALI",
-   "fo": true,
-   "close": 297.35,
-   "turnover_cr": 179.9,
-   "or_vol_norm": 715640.0,
-   "dma20": 357.33,
-   "slip": 0.0005
   },
   {
    "sym": "AUBANK",
@@ -999,21 +999,21 @@
    "slip": 0.0005
   },
   {
-   "sym": "PFC",
-   "fo": true,
-   "close": 304.8,
-   "turnover_cr": 172.3,
-   "or_vol_norm": 296137.9,
-   "dma20": 317.95,
-   "slip": 0.0005
-  },
-  {
    "sym": "BHARATFORG",
    "fo": true,
    "close": 1840.9,
    "turnover_cr": 171.7,
    "or_vol_norm": 98281.65,
    "dma20": 1875.38,
+   "slip": 0.0005
+  },
+  {
+   "sym": "PFC",
+   "fo": true,
+   "close": 304.8,
+   "turnover_cr": 171.7,
+   "or_vol_norm": 296137.9,
+   "dma20": 317.95,
    "slip": 0.0005
   },
   {
@@ -1812,7 +1812,7 @@
    "sym": "AMBER",
    "fo": true,
    "close": 6342.0,
-   "turnover_cr": 86.5,
+   "turnover_cr": 86.4,
    "or_vol_norm": 9698.5,
    "dma20": 6697.85,
    "slip": 0.0005
@@ -1884,7 +1884,7 @@
    "sym": "UPL",
    "fo": true,
    "close": 484.1,
-   "turnover_cr": 81.1,
+   "turnover_cr": 80.7,
    "or_vol_norm": 91070.25,
    "dma20": 533.48,
    "slip": 0.0005
@@ -1893,7 +1893,7 @@
    "sym": "SIEMENS",
    "fo": true,
    "close": 3725.0,
-   "turnover_cr": 80.7,
+   "turnover_cr": 80.1,
    "or_vol_norm": 27091.4,
    "dma20": 3714.94,
    "slip": 0.0005
@@ -2055,7 +2055,7 @@
    "sym": "COCHINSHIP",
    "fo": true,
    "close": 1065.0,
-   "turnover_cr": 72.1,
+   "turnover_cr": 71.9,
    "or_vol_norm": 54534.65,
    "dma20": 1116.94,
    "slip": 0.0005
@@ -2244,7 +2244,7 @@
    "sym": "JINDALSTEL",
    "fo": true,
    "close": 1086.7,
-   "turnover_cr": 59.2,
+   "turnover_cr": 58.7,
    "or_vol_norm": 21161.45,
    "dma20": 1114.55,
    "slip": 0.0005
@@ -2257,15 +2257,6 @@
    "or_vol_norm": 1274971.6,
    "dma20": 249.23,
    "slip": 0.001
-  },
-  {
-   "sym": "OIL",
-   "fo": true,
-   "close": 416.3,
-   "turnover_cr": 58.4,
-   "or_vol_norm": 40381.65,
-   "dma20": 429.22,
-   "slip": 0.0005
   },
   {
    "sym": "ANANDRATHI",
@@ -2284,6 +2275,15 @@
    "or_vol_norm": 4921.85,
    "dma20": 2903.94,
    "slip": 0.001
+  },
+  {
+   "sym": "OIL",
+   "fo": true,
+   "close": 416.3,
+   "turnover_cr": 58.3,
+   "or_vol_norm": 40381.65,
+   "dma20": 429.22,
+   "slip": 0.0005
   },
   {
    "sym": "RKFORGE",
