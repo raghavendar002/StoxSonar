@@ -1,0 +1,238 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "DRREDDY",
+    "side": "long",
+    "qty": 13.0
+   },
+   {
+    "status": "closed",
+    "entry": 158.7393336639404,
+    "entry_t": "2026-12-28 09:35:00+05:30",
+    "exit": 159.0104513397217,
+    "exit_t": "2026-12-28 15:15:00+05:30",
+    "reason": "time",
+    "sym": "BANKINDIA",
+    "side": "long",
+    "qty": 134.0,
+    "costs": 22.58,
+    "pnl": 13.75,
+    "r_mult": 0.03
+   }
+  ],
+  "end_cash": 100013.75
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 158.7393336639404,
+    "entry_t": "2026-12-28 09:35:00+05:30",
+    "exit": 159.0104513397217,
+    "exit_t": "2026-12-28 15:15:00+05:30",
+    "reason": "time",
+    "sym": "BANKINDIA",
+    "side": "long",
+    "qty": 315.0,
+    "costs": 53.08,
+    "pnl": 32.32,
+    "r_mult": 0.07
+   },
+   {
+    "status": "closed",
+    "entry": 306.55319999999995,
+    "entry_t": "2026-12-28 10:17:00+05:30",
+    "exit": 309.54515,
+    "exit_t": "2026-12-28 10:51:00+05:30",
+    "reason": "target",
+    "sym": "PFC",
+    "side": "long",
+    "qty": 163.0,
+    "costs": 53.3,
+    "pnl": 434.39,
+    "r_mult": 1.27
+   }
+  ],
+  "end_cash": 100466.71
+ },
+ "shadow": [
+  {
+   "sym": "DRREDDY",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "DRREDDY",
+    "side": "long",
+    "qty": 13.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "DRREDDY",
+    "side": "long",
+    "qty": 37.0
+   }
+  },
+  {
+   "sym": "BANKINDIA",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 158.7393336639404,
+    "entry_t": "2026-12-28 09:35:00+05:30",
+    "exit": 159.0104513397217,
+    "exit_t": "2026-12-28 15:15:00+05:30",
+    "reason": "time",
+    "sym": "BANKINDIA",
+    "side": "long",
+    "qty": 134.0,
+    "costs": 22.58,
+    "pnl": 13.75,
+    "r_mult": 0.03
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 158.7393336639404,
+    "entry_t": "2026-12-28 09:35:00+05:30",
+    "exit": 159.0104513397217,
+    "exit_t": "2026-12-28 15:15:00+05:30",
+    "reason": "time",
+    "sym": "BANKINDIA",
+    "side": "long",
+    "qty": 315.0,
+    "costs": 53.08,
+    "pnl": 32.32,
+    "r_mult": 0.07
+   }
+  },
+  {
+   "sym": "PFC",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 306.55319999999995,
+    "entry_t": "2026-12-28 10:17:00+05:30",
+    "exit": 307.4462061004639,
+    "exit_t": "2026-12-28 15:15:00+05:30",
+    "reason": "time",
+    "sym": "PFC",
+    "side": "long",
+    "qty": 135.0,
+    "costs": 43.96,
+    "pnl": 76.6,
+    "r_mult": 0.15
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 306.55319999999995,
+    "entry_t": "2026-12-28 10:17:00+05:30",
+    "exit": 309.54515,
+    "exit_t": "2026-12-28 10:51:00+05:30",
+    "reason": "target",
+    "sym": "PFC",
+    "side": "long",
+    "qty": 163.0,
+    "costs": 53.3,
+    "pnl": 434.39,
+    "r_mult": 1.27
+   }
+  },
+  {
+   "sym": "EMAMILTD",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 402.5535,
+    "entry_t": "2026-12-28 09:50:00+05:30",
+    "exit": 404.4395,
+    "exit_t": "2026-12-28 13:50:00+05:30",
+    "reason": "target",
+    "sym": "EMAMILTD",
+    "side": "long",
+    "qty": 124.0,
+    "costs": 53.08,
+    "pnl": 180.78,
+    "r_mult": 0.83
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 401.950875,
+    "entry_t": "2026-12-28 09:50:00+05:30",
+    "exit": 405.04737500000005,
+    "exit_t": "2026-12-28 13:50:00+05:30",
+    "reason": "target",
+    "sym": "EMAMILTD",
+    "side": "long",
+    "qty": 124.0,
+    "costs": 53.1,
+    "pnl": 330.87,
+    "r_mult": 1.52
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 1360.55994,
+     "entry_t": "2026-12-28 11:13:00+05:30",
+     "exit": 1351.82375,
+     "exit_t": "2026-12-28 15:15:00+05:30",
+     "reason": "time",
+     "sym": "DRREDDY",
+     "side": "long",
+     "qty": 10.0,
+     "costs": 14.37,
+     "pnl": -101.73,
+     "r_mult": -0.22
+    },
+    {
+     "status": "closed",
+     "entry": 306.55319999999995,
+     "entry_t": "2026-12-28 10:17:00+05:30",
+     "exit": 307.4462061004639,
+     "exit_t": "2026-12-28 15:15:00+05:30",
+     "reason": "time",
+     "sym": "PFC",
+     "side": "long",
+     "qty": 135.0,
+     "costs": 43.96,
+     "pnl": 76.6,
+     "r_mult": 0.15
+    }
+   ],
+   "end_cash": 99974.86
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "stale",
+     "note": "price was already past the trigger when the order went in",
+     "sym": "DRREDDY",
+     "side": "long",
+     "qty": 13.0
+    },
+    {
+     "status": "closed",
+     "entry": 158.7393336639404,
+     "entry_t": "2026-12-28 09:35:00+05:30",
+     "exit": 159.0104513397217,
+     "exit_t": "2026-12-28 15:15:00+05:30",
+     "reason": "time",
+     "sym": "BANKINDIA",
+     "side": "long",
+     "qty": 134.0,
+     "costs": 22.58,
+     "pnl": 13.75,
+     "r_mult": 0.03
+    }
+   ],
+   "end_cash": 100013.75
+  }
+ }
+}
