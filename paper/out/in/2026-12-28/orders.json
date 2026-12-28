@@ -1,0 +1,97 @@
+{
+ "decided": "2026-12-28T04:04:06+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "DRREDDY",
+   "side": "long",
+   "trigger": 1351.28,
+   "stop": 1313.1,
+   "target": 1427.63,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "BANKINDIA",
+   "side": "long",
+   "trigger": 158.39,
+   "stop": 154.68,
+   "target": 165.81,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "judge": [
+  {
+   "sym": "BANKINDIA",
+   "side": "long",
+   "trigger": 158.39,
+   "stop": 156.95,
+   "target": 161.2,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "PFC",
+   "side": "long",
+   "trigger": 306.4,
+   "stop": 304.3,
+   "target": 309.7,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "DRREDDY",
+    "side": "long",
+    "trigger": 1359.88,
+    "stop": 1313.1,
+    "target": 1453.44,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "PFC",
+    "side": "long",
+    "trigger": 306.4,
+    "stop": 302.7,
+    "target": 313.81,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "DRREDDY",
+    "side": "long",
+    "trigger": 1351.28,
+    "stop": 1313.1,
+    "target": 1427.63,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "BANKINDIA",
+    "side": "long",
+    "trigger": 158.39,
+    "stop": 154.68,
+    "target": 165.81,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   }
+  ]
+ }
+}
