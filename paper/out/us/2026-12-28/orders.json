@@ -1,0 +1,17 @@
+{
+ "decided": "2026-12-28T14:47:39+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "TGT",
+   "side": "long",
+   "trigger": 163.97,
+   "stop": 159.0,
+   "target": 173.92,
+   "latest_entry": "14:30",
+   "cutoff": "15:50"
+  }
+ ],
+ "judge": [],
+ "replayed": false
+}
