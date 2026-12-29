@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-29T00:19:00+00:00",
+ "checked_utc": "2026-12-29T01:06:13+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
@@ -192,9 +192,7 @@
    "last_learned": null
   }
  },
- "alerts": [
-  "US intraday 2026-12-28: the day had not been settled; settled it"
- ],
+ "alerts": [],
  "tries": {
   "us-intra:2026-12-28:settle": 1
  },
