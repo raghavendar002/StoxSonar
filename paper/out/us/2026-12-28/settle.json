@@ -1,0 +1,35 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "TGT",
+    "side": "long",
+    "qty": 1.006
+   }
+  ],
+  "end_cash": 1000.0
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 1000.0
+ },
+ "shadow": [
+  {
+   "sym": "TGT",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "TGT",
+    "side": "long",
+    "qty": 1.006
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "TGT",
+    "side": "long",
+    "qty": 2.5381
+   }
+  }
+ ]
+}
