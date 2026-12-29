@@ -1,20 +1,9 @@
 {
- "checked_utc": "2026-12-29T18:19:25+00:00",
+ "checked_utc": "2026-12-29T19:04:17+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
    "days": [
-    {
-     "date": "2026-12-22",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 4,
-     "settled": true,
-     "scored": 4,
-     "twin_trades": 2,
-     "judge_trades": 2,
-     "state": "learned"
-    },
     {
      "date": "2026-12-23",
      "scanned": true,
@@ -47,22 +36,11 @@
      "twin_trades": 1,
      "judge_trades": 2,
      "state": "learned"
-    },
-    {
-     "date": "2026-12-29",
-     "scanned": true,
-     "replayed": false,
-     "candidates": 4,
-     "settled": true,
-     "scored": 4,
-     "twin_trades": 2,
-     "judge_trades": 2,
-     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-29",
-   "last_learned": "2026-12-29"
+   "last_ok": "2026-12-28",
+   "last_learned": "2026-12-28"
   },
   "us-intra": {
    "name": "US intraday",
@@ -128,16 +106,6 @@
    "name": "India mid-term",
    "days": [
     {
-     "date": "2026-12-22",
-     "ran": true,
-     "candidates": 0,
-     "debated": 0,
-     "twin": 0,
-     "closed": 1,
-     "late": false,
-     "state": "no_candidates"
-    },
-    {
      "date": "2026-12-23",
      "ran": true,
      "candidates": 1,
@@ -166,20 +134,10 @@
      "closed": 1,
      "late": false,
      "state": "no_candidates"
-    },
-    {
-     "date": "2026-12-29",
-     "ran": true,
-     "candidates": 0,
-     "debated": 0,
-     "twin": 0,
-     "closed": 1,
-     "late": false,
-     "state": "no_candidates"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-29",
+   "last_ok": "2026-12-28",
    "last_learned": "2026-12-24"
   },
   "us-mid": {
