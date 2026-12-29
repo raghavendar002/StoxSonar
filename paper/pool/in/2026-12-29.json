@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-29",
- "built_utc": "2026-12-29T10:18:43+00:00",
- "build_s": 99,
+ "built_utc": "2026-12-29T18:15:41+00:00",
+ "build_s": 103,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -405,21 +405,21 @@
    "slip": 0.0005
   },
   {
-   "sym": "BAJAJ-AUTO",
-   "fo": true,
-   "close": 10437.0,
-   "turnover_cr": 337.8,
-   "or_vol_norm": 11474.2,
-   "dma20": 10344.6,
-   "slip": 0.0005
-  },
-  {
    "sym": "CANBK",
    "fo": true,
    "close": 121.0,
    "turnover_cr": 335.8,
    "or_vol_norm": 1300374.0,
    "dma20": 129.01,
+   "slip": 0.0005
+  },
+  {
+   "sym": "BAJAJ-AUTO",
+   "fo": true,
+   "close": 10437.0,
+   "turnover_cr": 331.6,
+   "or_vol_norm": 11474.2,
+   "dma20": 10344.6,
    "slip": 0.0005
   },
   {
@@ -471,7 +471,7 @@
    "sym": "HINDUNILVR",
    "fo": true,
    "close": 2149.8,
-   "turnover_cr": 297.9,
+   "turnover_cr": 297.7,
    "or_vol_norm": 66741.95,
    "dma20": 2182.97,
    "slip": 0.0005
@@ -1467,15 +1467,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "NESTLEIND",
-   "fo": true,
-   "close": 1288.9,
-   "turnover_cr": 114.0,
-   "or_vol_norm": 31988.4,
-   "dma20": 1297.3,
-   "slip": 0.0005
-  },
-  {
    "sym": "BEML",
    "fo": false,
    "close": 2422.2,
@@ -1483,6 +1474,15 @@
    "or_vol_norm": 87962.85,
    "dma20": 2391.44,
    "slip": 0.001
+  },
+  {
+   "sym": "NESTLEIND",
+   "fo": true,
+   "close": 1288.9,
+   "turnover_cr": 112.3,
+   "or_vol_norm": 31988.4,
+   "dma20": 1297.3,
+   "slip": 0.0005
   },
   {
    "sym": "ENGINERSIN",
