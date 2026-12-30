@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-30T04:04:21+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "BANDHANBNK",
+   "side": "short",
+   "trigger": 147.39,
+   "stop": 152.74,
+   "target": 136.68,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "PFOCUS",
+   "side": "long",
+   "trigger": 251.04,
+   "stop": 242.83,
+   "target": 267.45,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.001
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "TRENT",
+    "side": "long",
+    "trigger": 3363.68,
+    "stop": 3287.93,
+    "target": 3515.18,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "BAJAJFINSV",
+    "side": "long",
+    "trigger": 1864.63,
+    "stop": 1816.5,
+    "target": 1960.9,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "BANDHANBNK",
+    "side": "short",
+    "trigger": 147.39,
+    "stop": 152.74,
+    "target": 136.68,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "PFOCUS",
+    "side": "long",
+    "trigger": 251.04,
+    "stop": 242.83,
+    "target": 267.45,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.001
+   }
+  ]
+ }
+}
