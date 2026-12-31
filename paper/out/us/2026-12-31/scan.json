@@ -1,0 +1,19 @@
+{
+ "meta": {
+  "date": "2026-12-31",
+  "market": "us",
+  "checkpoint_et": "2026-12-31 09:50:00-05:00",
+  "spy_move_today": -0.00344639545200498,
+  "universe": 100,
+  "signals": 0,
+  "near_misses": [
+   {
+    "sym": "LMT",
+    "relvol": 1.2195,
+    "dist_or_hi": -0.0054,
+    "move_today": -0.0054
+   }
+  ]
+ },
+ "candidates": []
+}
