@@ -1,0 +1,191 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "closed",
+    "entry": 7401.8991,
+    "entry_t": "2026-12-31 09:45:00+05:30",
+    "exit": 7278.85875,
+    "exit_t": "2026-12-31 15:15:00+05:30",
+    "reason": "time",
+    "sym": "POLYCAB",
+    "side": "long",
+    "qty": 2.0,
+    "costs": 15.54,
+    "pnl": -261.62,
+    "r_mult": -0.53
+   },
+   {
+    "status": "not_triggered",
+    "sym": "RRKABEL",
+    "side": "long",
+    "qty": 6.0
+   }
+  ],
+  "end_cash": 99738.38
+ },
+ "judge": {
+  "trades": [],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "POLYCAB",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 7401.8991,
+    "entry_t": "2026-12-31 09:45:00+05:30",
+    "exit": 7278.85875,
+    "exit_t": "2026-12-31 15:15:00+05:30",
+    "reason": "time",
+    "sym": "POLYCAB",
+    "side": "long",
+    "qty": 2.0,
+    "costs": 15.54,
+    "pnl": -261.62,
+    "r_mult": -0.53
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 7401.8991,
+    "entry_t": "2026-12-31 09:45:00+05:30",
+    "exit": 7256.370000000001,
+    "exit_t": "2026-12-31 10:50:00+05:30",
+    "reason": "stop",
+    "sym": "POLYCAB",
+    "side": "long",
+    "qty": 3.0,
+    "costs": 23.27,
+    "pnl": -459.86,
+    "r_mult": -1.11
+   }
+  },
+  {
+   "sym": "RRKABEL",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "RRKABEL",
+    "side": "long",
+    "qty": 6.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "RRKABEL",
+    "side": "long",
+    "qty": 16.0
+   }
+  },
+  {
+   "sym": "BAJAJ-AUTO",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "BAJAJ-AUTO",
+    "side": "long",
+    "qty": 4.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "BAJAJ-AUTO",
+    "side": "long",
+    "qty": 4.0
+   }
+  },
+  {
+   "sym": "NATIONALUM",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 287.733795,
+    "entry_t": "2026-12-31 09:36:00+05:30",
+    "exit": 282.90846279907225,
+    "exit_t": "2026-12-31 15:15:00+05:30",
+    "reason": "time",
+    "sym": "NATIONALUM",
+    "side": "long",
+    "qty": 58.0,
+    "costs": 17.52,
+    "pnl": -297.39,
+    "r_mult": -0.6
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 287.7438,
+    "entry_t": "2026-12-31 09:36:00+05:30",
+    "exit": 284.0579,
+    "exit_t": "2026-12-31 13:00:00+05:30",
+    "reason": "stop",
+    "sym": "NATIONALUM",
+    "side": "long",
+    "qty": 147.0,
+    "costs": 44.51,
+    "pnl": -586.34,
+    "r_mult": -1.17
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 10472.2335,
+     "entry_t": "2026-12-31 09:36:00+05:30",
+     "exit": 10687.6535,
+     "exit_t": "2026-12-31 15:15:00+05:30",
+     "reason": "time",
+     "sym": "BAJAJ-AUTO",
+     "side": "long",
+     "qty": 3.0,
+     "costs": 33.73,
+     "pnl": 612.53,
+     "r_mult": 1.47
+    },
+    {
+     "status": "closed",
+     "entry": 915.8577244262694,
+     "entry_t": "2026-12-31 09:36:00+05:30",
+     "exit": 908.8453377990724,
+     "exit_t": "2026-12-31 15:15:00+05:30",
+     "reason": "time",
+     "sym": "HINDALCO",
+     "side": "long",
+     "qty": 31.0,
+     "costs": 29.97,
+     "pnl": -247.35,
+     "r_mult": -0.5
+    }
+   ],
+   "end_cash": 100365.18
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 7401.8991,
+     "entry_t": "2026-12-31 09:45:00+05:30",
+     "exit": 7278.85875,
+     "exit_t": "2026-12-31 15:15:00+05:30",
+     "reason": "time",
+     "sym": "POLYCAB",
+     "side": "long",
+     "qty": 2.0,
+     "costs": 15.54,
+     "pnl": -261.62,
+     "r_mult": -0.53
+    },
+    {
+     "status": "not_triggered",
+     "sym": "RRKABEL",
+     "side": "long",
+     "qty": 6.0
+    }
+   ],
+   "end_cash": 99738.38
+  }
+ }
+}
