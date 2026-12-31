@@ -1,0 +1,72 @@
+{
+ "decided": "2026-12-31T04:05:08+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "POLYCAB",
+   "side": "long",
+   "trigger": 7398.2,
+   "stop": 7150.0,
+   "target": 7894.59,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "RRKABEL",
+   "side": "long",
+   "trigger": 1601.9,
+   "stop": 1521.5,
+   "target": 1762.7,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.001
+  }
+ ],
+ "judge": [],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "BAJAJ-AUTO",
+    "side": "long",
+    "trigger": 10460.23,
+    "stop": 10321.0,
+    "target": 10738.68,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "HINDALCO",
+    "side": "long",
+    "trigger": 915.21,
+    "stop": 899.1,
+    "target": 947.42,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "POLYCAB",
+    "side": "long",
+    "trigger": 7398.2,
+    "stop": 7150.0,
+    "target": 7894.59,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "RRKABEL",
+    "side": "long",
+    "trigger": 1601.9,
+    "stop": 1521.5,
+    "target": 1762.7,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.001
+   }
+  ]
+ }
+}
