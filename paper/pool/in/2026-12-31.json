@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2026-12-31",
- "built_utc": "2026-12-31T10:18:55+00:00",
- "build_s": 128,
+ "built_utc": "2026-12-31T18:03:15+00:00",
+ "build_s": 156,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -444,7 +444,7 @@
    "sym": "TVSMOTOR",
    "fo": true,
    "close": 4328.1,
-   "turnover_cr": 304.0,
+   "turnover_cr": 302.1,
    "or_vol_norm": 33211.45,
    "dma20": 4344.12,
    "slip": 0.0005
@@ -867,7 +867,7 @@
    "sym": "CGPOWER",
    "fo": true,
    "close": 762.0,
-   "turnover_cr": 188.4,
+   "turnover_cr": 187.5,
    "or_vol_norm": 130748.9,
    "dma20": 793.03,
    "slip": 0.0005
@@ -918,21 +918,21 @@
    "slip": 0.0005
   },
   {
-   "sym": "GRASIM",
-   "fo": true,
-   "close": 3120.2,
-   "turnover_cr": 181.9,
-   "or_vol_norm": 20610.65,
-   "dma20": 3115.2,
-   "slip": 0.0005
-  },
-  {
    "sym": "LICI",
    "fo": true,
    "close": 390.25,
    "turnover_cr": 178.7,
    "or_vol_norm": 116706.25,
    "dma20": 406.5,
+   "slip": 0.0005
+  },
+  {
+   "sym": "GRASIM",
+   "fo": true,
+   "close": 3120.2,
+   "turnover_cr": 177.8,
+   "or_vol_norm": 20610.65,
+   "dma20": 3115.2,
    "slip": 0.0005
   },
   {
@@ -2376,15 +2376,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "CONCOR",
-   "fo": true,
-   "close": 392.0,
-   "turnover_cr": 48.9,
-   "or_vol_norm": 44243.95,
-   "dma20": 402.38,
-   "slip": 0.0005
-  },
-  {
    "sym": "TENNIND",
    "fo": false,
    "close": 522.6,
@@ -2392,6 +2383,15 @@
    "or_vol_norm": 109553.0,
    "dma20": 483.33,
    "slip": 0.002
+  },
+  {
+   "sym": "CONCOR",
+   "fo": true,
+   "close": 392.0,
+   "turnover_cr": 48.8,
+   "or_vol_norm": 44243.95,
+   "dma20": 402.38,
+   "slip": 0.0005
   },
   {
    "sym": "EXIDEIND",
@@ -2685,7 +2685,7 @@
    "sym": "HBLENGINE",
    "fo": true,
    "close": 738.4,
-   "turnover_cr": 36.1,
+   "turnover_cr": 36.0,
    "or_vol_norm": 62034.75,
    "dma20": 733.17,
    "slip": 0.0005
