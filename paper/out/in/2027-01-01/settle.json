@@ -1,0 +1,172 @@
+{
+ "mechanical": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "PATANJALI",
+    "side": "short",
+    "qty": 26.0
+   },
+   {
+    "status": "not_triggered",
+    "sym": "TORNTPOWER",
+    "side": "long",
+    "qty": 16.0
+   }
+  ],
+  "end_cash": 100000.0
+ },
+ "judge": {
+  "trades": [
+   {
+    "status": "not_triggered",
+    "sym": "PATANJALI",
+    "side": "short",
+    "qty": 108.0
+   },
+   {
+    "status": "not_triggered",
+    "sym": "TORNTPOWER",
+    "side": "long",
+    "qty": 39.0
+   }
+  ],
+  "end_cash": 100000.0
+ },
+ "shadow": [
+  {
+   "sym": "PATANJALI",
+   "side": "short",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "PATANJALI",
+    "side": "short",
+    "qty": 26.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "PATANJALI",
+    "side": "short",
+    "qty": 108.0
+   }
+  },
+  {
+   "sym": "TORNTPOWER",
+   "side": "long",
+   "rule": {
+    "status": "not_triggered",
+    "sym": "TORNTPOWER",
+    "side": "long",
+    "qty": 16.0
+   },
+   "judge_levels": {
+    "status": "not_triggered",
+    "sym": "TORNTPOWER",
+    "side": "long",
+    "qty": 39.0
+   }
+  },
+  {
+   "sym": "SUMICHEM",
+   "side": "long",
+   "rule": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SUMICHEM",
+    "side": "long",
+    "qty": 46.0
+   },
+   "judge_levels": {
+    "status": "stale",
+    "note": "price was already past the trigger when the order went in",
+    "sym": "SUMICHEM",
+    "side": "long",
+    "qty": 98.0
+   }
+  },
+  {
+   "sym": "APTUS",
+   "side": "long",
+   "rule": {
+    "status": "closed",
+    "entry": 166.52238,
+    "entry_t": "2027-01-01 09:47:00+05:30",
+    "exit": 163.70193878173828,
+    "exit_t": "2027-01-01 15:15:00+05:30",
+    "reason": "time",
+    "sym": "APTUS",
+    "side": "long",
+    "qty": 116.0,
+    "costs": 20.27,
+    "pnl": -347.44,
+    "r_mult": -0.7
+   },
+   "judge_levels": {
+    "status": "closed",
+    "entry": 166.27309499999998,
+    "entry_t": "2027-01-01 09:47:00+05:30",
+    "exit": 164.21785000000003,
+    "exit_t": "2027-01-01 13:01:00+05:30",
+    "reason": "stop",
+    "sym": "APTUS",
+    "side": "long",
+    "qty": 264.0,
+    "costs": 46.2,
+    "pnl": -588.78,
+    "r_mult": -1.18
+   }
+  }
+ ],
+ "pools": {
+  "f80": {
+   "trades": [
+    {
+     "status": "closed",
+     "entry": 12851.141215,
+     "entry_t": "2027-01-01 13:34:00+05:30",
+     "exit": 13026.509999999998,
+     "exit_t": "2027-01-01 14:26:00+05:30",
+     "reason": "stop",
+     "sym": "MARUTI",
+     "side": "short",
+     "qty": 3.0,
+     "costs": 41.22,
+     "pnl": -567.33,
+     "r_mult": -1.16
+    },
+    {
+     "status": "closed",
+     "entry": 1691.7536755981446,
+     "entry_t": "2027-01-01 09:35:00+05:30",
+     "exit": 1676.0375511474608,
+     "exit_t": "2027-01-01 15:15:00+05:30",
+     "reason": "time",
+     "sym": "SBILIFE",
+     "side": "short",
+     "qty": 25.0,
+     "costs": 44.6,
+     "pnl": 348.3,
+     "r_mult": 0.7
+    }
+   ],
+   "end_cash": 99780.98
+  },
+  "wide": {
+   "trades": [
+    {
+     "status": "not_triggered",
+     "sym": "PATANJALI",
+     "side": "short",
+     "qty": 26.0
+    },
+    {
+     "status": "not_triggered",
+     "sym": "TORNTPOWER",
+     "side": "long",
+     "qty": 16.0
+    }
+   ],
+   "end_cash": 100000.0
+  }
+ }
+}
