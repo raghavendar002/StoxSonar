@@ -1,8 +1,8 @@
 {
  "market": "in",
  "built_on": "2027-01-01",
- "built_utc": "2027-01-01T10:18:37+00:00",
- "build_s": 125,
+ "built_utc": "2027-01-01T18:27:08+00:00",
+ "build_s": 133,
  "nifty500": 496,
  "after_lists": 494,
  "with_daily": 494,
@@ -1017,21 +1017,21 @@
    "slip": 0.001
   },
   {
-   "sym": "LODHA",
-   "fo": true,
-   "close": 1245.0,
-   "turnover_cr": 157.5,
-   "or_vol_norm": 79337.9,
-   "dma20": 1226.41,
-   "slip": 0.0005
-  },
-  {
    "sym": "SYRMA",
    "fo": true,
    "close": 1615.2,
    "turnover_cr": 157.4,
    "or_vol_norm": 99014.7,
    "dma20": 1653.9,
+   "slip": 0.0005
+  },
+  {
+   "sym": "LODHA",
+   "fo": true,
+   "close": 1245.0,
+   "turnover_cr": 157.0,
+   "or_vol_norm": 79337.9,
+   "dma20": 1226.41,
    "slip": 0.0005
   },
   {
@@ -1278,15 +1278,6 @@
    "slip": 0.0005
   },
   {
-   "sym": "ZYDUSLIFE",
-   "fo": true,
-   "close": 1303.0,
-   "turnover_cr": 124.6,
-   "or_vol_norm": 45977.95,
-   "dma20": 1279.83,
-   "slip": 0.0005
-  },
-  {
    "sym": "SBILIFE",
    "fo": true,
    "close": 1677.7,
@@ -1311,6 +1302,15 @@
    "turnover_cr": 124.0,
    "or_vol_norm": 137851.05,
    "dma20": 323.76,
+   "slip": 0.0005
+  },
+  {
+   "sym": "ZYDUSLIFE",
+   "fo": true,
+   "close": 1303.0,
+   "turnover_cr": 123.8,
+   "or_vol_norm": 45977.95,
+   "dma20": 1279.83,
    "slip": 0.0005
   },
   {
@@ -1551,7 +1551,7 @@
    "sym": "AMBUJACEM",
    "fo": true,
    "close": 321.85,
-   "turnover_cr": 99.9,
+   "turnover_cr": 99.8,
    "or_vol_norm": 196936.7,
    "dma20": 344.64,
    "slip": 0.0005
@@ -1884,7 +1884,7 @@
    "sym": "ABCAPITAL",
    "fo": true,
    "close": 411.85,
-   "turnover_cr": 76.6,
+   "turnover_cr": 76.4,
    "or_vol_norm": 77863.8,
    "dma20": 408.49,
    "slip": 0.0005
@@ -2010,7 +2010,7 @@
    "sym": "IRFC",
    "fo": true,
    "close": 75.0,
-   "turnover_cr": 66.7,
+   "turnover_cr": 66.6,
    "or_vol_norm": 866317.2,
    "dma20": 77.46,
    "slip": 0.0005
