@@ -1,5 +1,5 @@
 {
- "checked_utc": "2027-01-01T19:00:23+00:00",
+ "checked_utc": "2027-01-01T21:42:49+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
@@ -185,10 +185,20 @@
      "closed": 0,
      "late": false,
      "state": "no_candidates"
+    },
+    {
+     "date": "2026-12-31",
+     "ran": true,
+     "candidates": 0,
+     "debated": 0,
+     "twin": 0,
+     "closed": 0,
+     "late": false,
+     "state": "no_candidates"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-30",
+   "last_ok": "2026-12-31",
    "last_learned": null
   }
  },
