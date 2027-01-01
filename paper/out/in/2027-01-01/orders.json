@@ -1,0 +1,121 @@
+{
+ "decided": "2027-01-01T04:04:26+00:00",
+ "note": "Live paper day.",
+ "mechanical": [
+  {
+   "sym": "PATANJALI",
+   "side": "short",
+   "trigger": 234.28,
+   "stop": 253.45,
+   "target": 195.95,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "TORNTPOWER",
+   "side": "long",
+   "trigger": 1268.63,
+   "stop": 1239.2,
+   "target": 1327.5,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "judge": [
+  {
+   "sym": "PATANJALI",
+   "side": "short",
+   "trigger": 233.6,
+   "stop": 238.2,
+   "target": 225.5,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.0005
+  },
+  {
+   "sym": "TORNTPOWER",
+   "side": "long",
+   "trigger": 1268.7,
+   "stop": 1258.0,
+   "target": 1290.0,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  },
+  {
+   "sym": "SUMICHEM",
+   "side": "long",
+   "trigger": 346.9,
+   "stop": 341.8,
+   "target": 354.6,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  },
+  {
+   "sym": "APTUS",
+   "side": "long",
+   "trigger": 166.19,
+   "stop": 164.3,
+   "target": 169.2,
+   "conviction": 2,
+   "leverage": 1,
+   "latest_entry": "14:00",
+   "cutoff": "15:15",
+   "slip": 0.002
+  }
+ ],
+ "replayed": false,
+ "pools": {
+  "f80": [
+   {
+    "sym": "MARUTI",
+    "side": "short",
+    "trigger": 12857.57,
+    "stop": 13020.0,
+    "target": 12532.7,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   },
+   {
+    "sym": "SBILIFE",
+    "side": "short",
+    "trigger": 1692.65,
+    "stop": 1712.6,
+    "target": 1652.76,
+    "latest_entry": "14:00",
+    "cutoff": "15:15"
+   }
+  ],
+  "wide": [
+   {
+    "sym": "PATANJALI",
+    "side": "short",
+    "trigger": 234.28,
+    "stop": 253.45,
+    "target": 195.95,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.0005
+   },
+   {
+    "sym": "TORNTPOWER",
+    "side": "long",
+    "trigger": 1268.63,
+    "stop": 1239.2,
+    "target": 1327.5,
+    "latest_entry": "14:00",
+    "cutoff": "15:15",
+    "slip": 0.002
+   }
+  ]
+ }
+}
