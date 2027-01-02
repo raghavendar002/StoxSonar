@@ -1,5 +1,5 @@
 {
- "checked_utc": "2027-01-01T22:45:34+00:00",
+ "checked_utc": "2027-01-02T06:43:23+00:00",
  "categories": {
   "in-intra": {
    "name": "India intraday",
@@ -47,11 +47,22 @@
      "twin_trades": 1,
      "judge_trades": 0,
      "state": "learned"
+    },
+    {
+     "date": "2027-01-01",
+     "scanned": true,
+     "replayed": false,
+     "candidates": 4,
+     "settled": true,
+     "scored": 4,
+     "twin_trades": 0,
+     "judge_trades": 0,
+     "state": "learned"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-31",
-   "last_learned": "2026-12-31"
+   "last_ok": "2027-01-01",
+   "last_learned": "2027-01-01"
   },
   "us-intra": {
    "name": "US intraday",
@@ -147,10 +158,20 @@
      "closed": 4,
      "late": false,
      "state": "no_candidates"
+    },
+    {
+     "date": "2027-01-01",
+     "ran": true,
+     "candidates": 0,
+     "debated": 0,
+     "twin": 0,
+     "closed": 3,
+     "late": false,
+     "state": "no_candidates"
     }
    ],
    "calendar": "exchange",
-   "last_ok": "2026-12-31",
+   "last_ok": "2027-01-01",
    "last_learned": "2026-12-30"
   },
   "us-mid": {
